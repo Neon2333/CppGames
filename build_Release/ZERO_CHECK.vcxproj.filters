@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="E:\WorkSpace\Coding\CppGames\build_Release\CMakeFiles\883e149c56e0dbddc04690337588ba0f\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{D3F663C0-E30A-3BB5-B8AE-679FC4C1BF92}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

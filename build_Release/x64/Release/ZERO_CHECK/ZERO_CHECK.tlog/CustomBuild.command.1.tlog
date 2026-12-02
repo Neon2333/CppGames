@@ -1,0 +1,10 @@
+^E:\WORKSPACE\CODING\CPPGAMES\BUILD_RELEASE\CMAKEFILES\883E149C56E0DBDDC04690337588BA0F\GENERATE.STAMP.RULE
+setlocal
+D:\Cmake\bin\cmake.exe -SE:/WorkSpace/Coding/CppGames -BE:/WorkSpace/Coding/CppGames/build_Release --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file E:/WorkSpace/Coding/CppGames/build_Release/CppGames.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

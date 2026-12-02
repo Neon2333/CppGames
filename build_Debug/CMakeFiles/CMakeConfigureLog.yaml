@@ -1,0 +1,1627 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeDetermineSystem.cmake:220 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Windows - 10.0.19045 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:541 (find_file)"
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:583 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "D:/Cmake/share/cmake-4.5/Modules/"
+    found: "D:/Cmake/share/cmake-4.5/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\Administrator\\bin"
+        - "D:\\Git\\Git\\mingw64\\bin"
+        - "D:\\Git\\Git\\usr\\local\\bin"
+        - "D:\\Git\\Git\\usr\\bin"
+        - "D:\\Git\\Git\\usr\\bin"
+        - "D:\\Git\\Git\\mingw64\\bin"
+        - "D:\\Git\\Git\\usr\\bin"
+        - "C:\\Users\\Administrator\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\Administrator\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "D:\\vmware\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "D:\\Git\\Git\\cmd"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "D:\\Microsoft VS Code\\bin"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "D:\\Bandizip"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn"
+        - "C:\\Program Files\\dotnet"
+        - "D:\\python3\\Scripts"
+        - "D:\\python3"
+        - "D:\\Git\\Git\\cmd"
+        - "D:\\Microsoft VS Code\\bin"
+        - "D:\\nodejs"
+        - "D:\\OpenSSL-Win64\\bin"
+        - "D:\\Qt\\6.8.1\\msvc2022_64\\bin"
+        - "D:\\Qt\\Tools\\mingw1310_64\\bin"
+        - "D:\\Cmake\\bin"
+        - "C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Administrator\\.dotnet\\tools"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WinGet\\Packages\\astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\Administrator\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+        - "D:\\Git\\Git\\usr\\bin\\vendor_perl"
+        - "D:\\Git\\Git\\usr\\bin\\core_perl"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      閫傜敤浜?.NET Framework MSBuild 鐗堟湰 18.13.1-1.26561.2+ed0dd0e9b
+      鐢熸垚鍚姩鏃堕棿涓?2026/12/1 23:59:33銆?
+      
+      鑺傜偣 1 涓婄殑椤圭洰鈥淓:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\4.5.1\\CompilerIdC\\CompilerIdC.vcxproj鈥?榛樿鐩爣)銆?
+      PrepareForBuild:
+        姝ｅ湪鍒涘缓鐩綍鈥淒ebug\\鈥濄€?
+        宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
+        姝ｅ湪鍒涘缓鐩綍鈥淒ebug\\CompilerIdC.tlog\\鈥濄€?
+      InitializeBuildStatus:
+        姝ｅ湪鍒涘缓鈥淒ebug\\CompilerIdC.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+        姝ｅ湪瀵光€淒ebug\\CompilerIdC.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+      ClCompile:
+        D:\\Microsoft Visual Studio\\2026\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc145.pdb" /external:W0 /Gd /TC /FC /errorReport:queue CMakeCCompilerId.c
+        CMakeCCompilerId.c
+      Link:
+        D:\\Microsoft Visual Studio\\2026\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdC.lib" /MACHINE:X64 Debug\\CMakeCCompilerId.obj
+        CompilerIdC.vcxproj -> E:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\4.5.1\\CompilerIdC\\CompilerIdC.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_C_COMPILER=D:\\Microsoft Visual Studio\\2026\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        姝ｅ湪鍒犻櫎鏂囦欢鈥淒ebug\\CompilerIdC.tlog\\unsuccessfulbuild鈥濄€?
+        姝ｅ湪瀵光€淒ebug\\CompilerIdC.tlog\\CompilerIdC.lastbuildstate鈥濇墽琛?Touch 浠诲姟銆?
+      宸插畬鎴愮敓鎴愰」鐩€淓:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\4.5.1\\CompilerIdC\\CompilerIdC.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
+      
+      宸叉垚鍔熺敓鎴愩€?
+          0 涓鍛?
+          0 涓敊璇?
+      
+      宸茬敤鏃堕棿 00:00:00.68
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
+      
+      The C compiler identification is MSVC, found in:
+        E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/4.5.1/CompilerIdC/CompilerIdC.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:64 (__resolve_tool_path)"
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "D:/Microsoft Visual Studio/2026/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/"
+      - "C:/Users/Administrator/bin/"
+      - "D:/Git/Git/mingw64/bin/"
+      - "D:/Git/Git/usr/local/bin/"
+      - "D:/Git/Git/usr/bin/"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "D:/vmware/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "D:/Git/Git/cmd/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "D:/Microsoft VS Code/bin/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "D:/Bandizip/"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Program Files/dotnet/"
+      - "D:/python3/Scripts/"
+      - "D:/python3/"
+      - "D:/nodejs/"
+      - "D:/OpenSSL-Win64/bin/"
+      - "D:/Qt/6.8.1/msvc2022_64/bin/"
+      - "D:/Qt/Tools/mingw1310_64/bin/"
+      - "D:/Cmake/bin/"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Administrator/.dotnet/tools/"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WinGet/Packages/astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Users/Administrator/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
+      - "D:/Git/Git/usr/bin/vendor_perl/"
+      - "D:/Git/Git/usr/bin/core_perl/"
+    searched_directories:
+      - "D:/Microsoft Visual Studio/2026/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/link.com"
+    found: "D:/Microsoft Visual Studio/2026/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\Administrator\\bin"
+        - "D:\\Git\\Git\\mingw64\\bin"
+        - "D:\\Git\\Git\\usr\\local\\bin"
+        - "D:\\Git\\Git\\usr\\bin"
+        - "D:\\Git\\Git\\usr\\bin"
+        - "D:\\Git\\Git\\mingw64\\bin"
+        - "D:\\Git\\Git\\usr\\bin"
+        - "C:\\Users\\Administrator\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\Administrator\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "D:\\vmware\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "D:\\Git\\Git\\cmd"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "D:\\Microsoft VS Code\\bin"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "D:\\Bandizip"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn"
+        - "C:\\Program Files\\dotnet"
+        - "D:\\python3\\Scripts"
+        - "D:\\python3"
+        - "D:\\Git\\Git\\cmd"
+        - "D:\\Microsoft VS Code\\bin"
+        - "D:\\nodejs"
+        - "D:\\OpenSSL-Win64\\bin"
+        - "D:\\Qt\\6.8.1\\msvc2022_64\\bin"
+        - "D:\\Qt\\Tools\\mingw1310_64\\bin"
+        - "D:\\Cmake\\bin"
+        - "C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Administrator\\.dotnet\\tools"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WinGet\\Packages\\astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\Administrator\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+        - "D:\\Git\\Git\\usr\\bin\\vendor_perl"
+        - "D:\\Git\\Git\\usr\\bin\\core_perl"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:64 (__resolve_tool_path)"
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:105 (__resolve_linker_path)"
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "D:/Microsoft Visual Studio/2026/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/"
+      - "C:/Users/Administrator/bin/"
+      - "D:/Git/Git/mingw64/bin/"
+      - "D:/Git/Git/usr/local/bin/"
+      - "D:/Git/Git/usr/bin/"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "D:/vmware/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "D:/Git/Git/cmd/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "D:/Microsoft VS Code/bin/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "D:/Bandizip/"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Program Files/dotnet/"
+      - "D:/python3/Scripts/"
+      - "D:/python3/"
+      - "D:/nodejs/"
+      - "D:/OpenSSL-Win64/bin/"
+      - "D:/Qt/6.8.1/msvc2022_64/bin/"
+      - "D:/Qt/Tools/mingw1310_64/bin/"
+      - "D:/Cmake/bin/"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Administrator/.dotnet/tools/"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WinGet/Packages/astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Users/Administrator/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
+      - "D:/Git/Git/usr/bin/vendor_perl/"
+      - "D:/Git/Git/usr/bin/core_perl/"
+    searched_directories:
+      - "D:/Microsoft Visual Studio/2026/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/lld-link.com"
+      - "D:/Microsoft Visual Studio/2026/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/lld-link.exe"
+      - "D:/Microsoft Visual Studio/2026/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/lld-link"
+      - "C:/Users/Administrator/bin/lld-link.com"
+      - "C:/Users/Administrator/bin/lld-link.exe"
+      - "C:/Users/Administrator/bin/lld-link"
+      - "D:/Git/Git/mingw64/bin/lld-link.com"
+      - "D:/Git/Git/mingw64/bin/lld-link.exe"
+      - "D:/Git/Git/mingw64/bin/lld-link"
+      - "D:/Git/Git/usr/local/bin/lld-link.com"
+      - "D:/Git/Git/usr/local/bin/lld-link.exe"
+      - "D:/Git/Git/usr/local/bin/lld-link"
+      - "D:/Git/Git/usr/bin/lld-link.com"
+      - "D:/Git/Git/usr/bin/lld-link.exe"
+      - "D:/Git/Git/usr/bin/lld-link"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link.com"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link.exe"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lld-link.com"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lld-link.exe"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lld-link"
+      - "D:/vmware/bin/lld-link.com"
+      - "D:/vmware/bin/lld-link.exe"
+      - "D:/vmware/bin/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "D:/Git/Git/cmd/lld-link.com"
+      - "D:/Git/Git/cmd/lld-link.exe"
+      - "D:/Git/Git/cmd/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/lld-link"
+      - "D:/Microsoft VS Code/bin/lld-link.com"
+      - "D:/Microsoft VS Code/bin/lld-link.exe"
+      - "D:/Microsoft VS Code/bin/lld-link"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link"
+      - "D:/Bandizip/lld-link.com"
+      - "D:/Bandizip/lld-link.exe"
+      - "D:/Bandizip/lld-link"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/lld-link.com"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/lld-link.exe"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/lld-link"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/lld-link.com"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/lld-link.exe"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "D:/python3/Scripts/lld-link.com"
+      - "D:/python3/Scripts/lld-link.exe"
+      - "D:/python3/Scripts/lld-link"
+      - "D:/python3/lld-link.com"
+      - "D:/python3/lld-link.exe"
+      - "D:/python3/lld-link"
+      - "D:/nodejs/lld-link.com"
+      - "D:/nodejs/lld-link.exe"
+      - "D:/nodejs/lld-link"
+      - "D:/OpenSSL-Win64/bin/lld-link.com"
+      - "D:/OpenSSL-Win64/bin/lld-link.exe"
+      - "D:/OpenSSL-Win64/bin/lld-link"
+      - "D:/Qt/6.8.1/msvc2022_64/bin/lld-link.com"
+      - "D:/Qt/6.8.1/msvc2022_64/bin/lld-link.exe"
+      - "D:/Qt/6.8.1/msvc2022_64/bin/lld-link"
+      - "D:/Qt/Tools/mingw1310_64/bin/lld-link.com"
+      - "D:/Qt/Tools/mingw1310_64/bin/lld-link.exe"
+      - "D:/Qt/Tools/mingw1310_64/bin/lld-link"
+      - "D:/Cmake/bin/lld-link.com"
+      - "D:/Cmake/bin/lld-link.exe"
+      - "D:/Cmake/bin/lld-link"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/lld-link.com"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/lld-link.exe"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/Administrator/.dotnet/tools/lld-link.com"
+      - "C:/Users/Administrator/.dotnet/tools/lld-link.exe"
+      - "C:/Users/Administrator/.dotnet/tools/lld-link"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WinGet/Packages/astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe/lld-link.com"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WinGet/Packages/astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe/lld-link.exe"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WinGet/Packages/astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe/lld-link"
+      - "C:/Users/Administrator/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/lld-link.com"
+      - "C:/Users/Administrator/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/lld-link.exe"
+      - "C:/Users/Administrator/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/lld-link"
+      - "D:/Git/Git/usr/bin/vendor_perl/lld-link.com"
+      - "D:/Git/Git/usr/bin/vendor_perl/lld-link.exe"
+      - "D:/Git/Git/usr/bin/vendor_perl/lld-link"
+      - "D:/Git/Git/usr/bin/core_perl/lld-link.com"
+      - "D:/Git/Git/usr/bin/core_perl/lld-link.exe"
+      - "D:/Git/Git/usr/bin/core_perl/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\Administrator\\bin"
+        - "D:\\Git\\Git\\mingw64\\bin"
+        - "D:\\Git\\Git\\usr\\local\\bin"
+        - "D:\\Git\\Git\\usr\\bin"
+        - "D:\\Git\\Git\\usr\\bin"
+        - "D:\\Git\\Git\\mingw64\\bin"
+        - "D:\\Git\\Git\\usr\\bin"
+        - "C:\\Users\\Administrator\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\Administrator\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "D:\\vmware\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "D:\\Git\\Git\\cmd"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "D:\\Microsoft VS Code\\bin"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "D:\\Bandizip"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn"
+        - "C:\\Program Files\\dotnet"
+        - "D:\\python3\\Scripts"
+        - "D:\\python3"
+        - "D:\\Git\\Git\\cmd"
+        - "D:\\Microsoft VS Code\\bin"
+        - "D:\\nodejs"
+        - "D:\\OpenSSL-Win64\\bin"
+        - "D:\\Qt\\6.8.1\\msvc2022_64\\bin"
+        - "D:\\Qt\\Tools\\mingw1310_64\\bin"
+        - "D:\\Cmake\\bin"
+        - "C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Administrator\\.dotnet\\tools"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WinGet\\Packages\\astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\Administrator\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+        - "D:\\Git\\Git\\usr\\bin\\vendor_perl"
+        - "D:\\Git\\Git\\usr\\bin\\core_perl"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "D:/Microsoft Visual Studio/2026/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/"
+      - "C:/Users/Administrator/bin/"
+      - "D:/Git/Git/mingw64/bin/"
+      - "D:/Git/Git/usr/local/bin/"
+      - "D:/Git/Git/usr/bin/"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "D:/vmware/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "D:/Git/Git/cmd/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "D:/Microsoft VS Code/bin/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "D:/Bandizip/"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Program Files/dotnet/"
+      - "D:/python3/Scripts/"
+      - "D:/python3/"
+      - "D:/nodejs/"
+      - "D:/OpenSSL-Win64/bin/"
+      - "D:/Qt/6.8.1/msvc2022_64/bin/"
+      - "D:/Qt/Tools/mingw1310_64/bin/"
+      - "D:/Cmake/bin/"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Administrator/.dotnet/tools/"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WinGet/Packages/astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Users/Administrator/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
+      - "D:/Git/Git/usr/bin/vendor_perl/"
+      - "D:/Git/Git/usr/bin/core_perl/"
+    searched_directories:
+      - "D:/Microsoft Visual Studio/2026/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/link.com"
+    found: "D:/Microsoft Visual Studio/2026/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\Administrator\\bin"
+        - "D:\\Git\\Git\\mingw64\\bin"
+        - "D:\\Git\\Git\\usr\\local\\bin"
+        - "D:\\Git\\Git\\usr\\bin"
+        - "D:\\Git\\Git\\usr\\bin"
+        - "D:\\Git\\Git\\mingw64\\bin"
+        - "D:\\Git\\Git\\usr\\bin"
+        - "C:\\Users\\Administrator\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\Administrator\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "D:\\vmware\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "D:\\Git\\Git\\cmd"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "D:\\Microsoft VS Code\\bin"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "D:\\Bandizip"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn"
+        - "C:\\Program Files\\dotnet"
+        - "D:\\python3\\Scripts"
+        - "D:\\python3"
+        - "D:\\Git\\Git\\cmd"
+        - "D:\\Microsoft VS Code\\bin"
+        - "D:\\nodejs"
+        - "D:\\OpenSSL-Win64\\bin"
+        - "D:\\Qt\\6.8.1\\msvc2022_64\\bin"
+        - "D:\\Qt\\Tools\\mingw1310_64\\bin"
+        - "D:\\Cmake\\bin"
+        - "C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Administrator\\.dotnet\\tools"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WinGet\\Packages\\astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\Administrator\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+        - "D:\\Git\\Git\\usr\\bin\\vendor_perl"
+        - "D:\\Git\\Git\\usr\\bin\\core_perl"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_MT"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mt"
+    candidate_directories:
+      - "D:/Microsoft Visual Studio/2026/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/"
+      - "C:/Users/Administrator/bin/"
+      - "D:/Git/Git/mingw64/bin/"
+      - "D:/Git/Git/usr/local/bin/"
+      - "D:/Git/Git/usr/bin/"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "D:/vmware/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "D:/Git/Git/cmd/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "D:/Microsoft VS Code/bin/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "D:/Bandizip/"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Program Files/dotnet/"
+      - "D:/python3/Scripts/"
+      - "D:/python3/"
+      - "D:/nodejs/"
+      - "D:/OpenSSL-Win64/bin/"
+      - "D:/Qt/6.8.1/msvc2022_64/bin/"
+      - "D:/Qt/Tools/mingw1310_64/bin/"
+      - "D:/Cmake/bin/"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Administrator/.dotnet/tools/"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WinGet/Packages/astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Users/Administrator/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
+      - "D:/Git/Git/usr/bin/vendor_perl/"
+      - "D:/Git/Git/usr/bin/core_perl/"
+    searched_directories:
+      - "D:/Microsoft Visual Studio/2026/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/mt.com"
+      - "D:/Microsoft Visual Studio/2026/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/mt.exe"
+      - "D:/Microsoft Visual Studio/2026/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/mt"
+      - "C:/Users/Administrator/bin/mt.com"
+      - "C:/Users/Administrator/bin/mt.exe"
+      - "C:/Users/Administrator/bin/mt"
+      - "D:/Git/Git/mingw64/bin/mt.com"
+      - "D:/Git/Git/mingw64/bin/mt.exe"
+      - "D:/Git/Git/mingw64/bin/mt"
+      - "D:/Git/Git/usr/local/bin/mt.com"
+      - "D:/Git/Git/usr/local/bin/mt.exe"
+      - "D:/Git/Git/usr/local/bin/mt"
+      - "D:/Git/Git/usr/bin/mt.com"
+      - "D:/Git/Git/usr/bin/mt.exe"
+      - "D:/Git/Git/usr/bin/mt"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/mt.com"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/mt.exe"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/mt"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/mt.com"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/mt.exe"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/mt"
+      - "D:/vmware/bin/mt.com"
+      - "D:/vmware/bin/mt.exe"
+      - "D:/vmware/bin/mt"
+      - "C:/Windows/System32/mt.com"
+      - "C:/Windows/System32/mt.exe"
+      - "C:/Windows/System32/mt"
+      - "C:/Windows/mt.com"
+      - "C:/Windows/mt.exe"
+      - "C:/Windows/mt"
+      - "C:/Windows/System32/wbem/mt.com"
+      - "C:/Windows/System32/wbem/mt.exe"
+      - "C:/Windows/System32/wbem/mt"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt"
+      - "C:/Windows/System32/OpenSSH/mt.com"
+      - "C:/Windows/System32/OpenSSH/mt.exe"
+      - "C:/Windows/System32/OpenSSH/mt"
+      - "D:/Git/Git/cmd/mt.com"
+      - "D:/Git/Git/cmd/mt.exe"
+      - "D:/Git/Git/cmd/mt"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/mt.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/mt.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/mt"
+      - "D:/Microsoft VS Code/bin/mt.com"
+      - "D:/Microsoft VS Code/bin/mt.exe"
+      - "D:/Microsoft VS Code/bin/mt"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt"
+      - "D:/Bandizip/mt.com"
+      - "D:/Bandizip/mt.exe"
+      - "D:/Bandizip/mt"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/mt.com"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/mt.exe"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/mt"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/mt.com"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/mt.exe"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/mt"
+      - "C:/Program Files/dotnet/mt.com"
+      - "C:/Program Files/dotnet/mt.exe"
+      - "C:/Program Files/dotnet/mt"
+      - "D:/python3/Scripts/mt.com"
+      - "D:/python3/Scripts/mt.exe"
+      - "D:/python3/Scripts/mt"
+      - "D:/python3/mt.com"
+      - "D:/python3/mt.exe"
+      - "D:/python3/mt"
+      - "D:/nodejs/mt.com"
+      - "D:/nodejs/mt.exe"
+      - "D:/nodejs/mt"
+      - "D:/OpenSSL-Win64/bin/mt.com"
+      - "D:/OpenSSL-Win64/bin/mt.exe"
+      - "D:/OpenSSL-Win64/bin/mt"
+      - "D:/Qt/6.8.1/msvc2022_64/bin/mt.com"
+      - "D:/Qt/6.8.1/msvc2022_64/bin/mt.exe"
+      - "D:/Qt/6.8.1/msvc2022_64/bin/mt"
+      - "D:/Qt/Tools/mingw1310_64/bin/mt.com"
+      - "D:/Qt/Tools/mingw1310_64/bin/mt.exe"
+      - "D:/Qt/Tools/mingw1310_64/bin/mt"
+      - "D:/Cmake/bin/mt.com"
+      - "D:/Cmake/bin/mt.exe"
+      - "D:/Cmake/bin/mt"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/mt.com"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/mt.exe"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/mt"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/mt.com"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/mt.exe"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/mt"
+      - "C:/Users/Administrator/.dotnet/tools/mt.com"
+      - "C:/Users/Administrator/.dotnet/tools/mt.exe"
+      - "C:/Users/Administrator/.dotnet/tools/mt"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WinGet/Packages/astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe/mt.com"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WinGet/Packages/astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe/mt.exe"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WinGet/Packages/astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe/mt"
+      - "C:/Users/Administrator/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/mt.com"
+      - "C:/Users/Administrator/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/mt.exe"
+      - "C:/Users/Administrator/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/mt"
+      - "D:/Git/Git/usr/bin/vendor_perl/mt.com"
+      - "D:/Git/Git/usr/bin/vendor_perl/mt.exe"
+      - "D:/Git/Git/usr/bin/vendor_perl/mt"
+      - "D:/Git/Git/usr/bin/core_perl/mt.com"
+      - "D:/Git/Git/usr/bin/core_perl/mt.exe"
+      - "D:/Git/Git/usr/bin/core_perl/mt"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\Administrator\\bin"
+        - "D:\\Git\\Git\\mingw64\\bin"
+        - "D:\\Git\\Git\\usr\\local\\bin"
+        - "D:\\Git\\Git\\usr\\bin"
+        - "D:\\Git\\Git\\usr\\bin"
+        - "D:\\Git\\Git\\mingw64\\bin"
+        - "D:\\Git\\Git\\usr\\bin"
+        - "C:\\Users\\Administrator\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\Administrator\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "D:\\vmware\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "D:\\Git\\Git\\cmd"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "D:\\Microsoft VS Code\\bin"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "D:\\Bandizip"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn"
+        - "C:\\Program Files\\dotnet"
+        - "D:\\python3\\Scripts"
+        - "D:\\python3"
+        - "D:\\Git\\Git\\cmd"
+        - "D:\\Microsoft VS Code\\bin"
+        - "D:\\nodejs"
+        - "D:\\OpenSSL-Win64\\bin"
+        - "D:\\Qt\\6.8.1\\msvc2022_64\\bin"
+        - "D:\\Qt\\Tools\\mingw1310_64\\bin"
+        - "D:\\Cmake\\bin"
+        - "C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Administrator\\.dotnet\\tools"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WinGet\\Packages\\astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\Administrator\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+        - "D:\\Git\\Git\\usr\\bin\\vendor_perl"
+        - "D:\\Git\\Git\\usr\\bin\\core_perl"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lib"
+    candidate_directories:
+      - "D:/Microsoft Visual Studio/2026/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/"
+      - "C:/Users/Administrator/bin/"
+      - "D:/Git/Git/mingw64/bin/"
+      - "D:/Git/Git/usr/local/bin/"
+      - "D:/Git/Git/usr/bin/"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "D:/vmware/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "D:/Git/Git/cmd/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "D:/Microsoft VS Code/bin/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "D:/Bandizip/"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Program Files/dotnet/"
+      - "D:/python3/Scripts/"
+      - "D:/python3/"
+      - "D:/nodejs/"
+      - "D:/OpenSSL-Win64/bin/"
+      - "D:/Qt/6.8.1/msvc2022_64/bin/"
+      - "D:/Qt/Tools/mingw1310_64/bin/"
+      - "D:/Cmake/bin/"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Administrator/.dotnet/tools/"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WinGet/Packages/astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Users/Administrator/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
+      - "D:/Git/Git/usr/bin/vendor_perl/"
+      - "D:/Git/Git/usr/bin/core_perl/"
+    searched_directories:
+      - "D:/Microsoft Visual Studio/2026/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/lib.com"
+    found: "D:/Microsoft Visual Studio/2026/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/lib.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\Administrator\\bin"
+        - "D:\\Git\\Git\\mingw64\\bin"
+        - "D:\\Git\\Git\\usr\\local\\bin"
+        - "D:\\Git\\Git\\usr\\bin"
+        - "D:\\Git\\Git\\usr\\bin"
+        - "D:\\Git\\Git\\mingw64\\bin"
+        - "D:\\Git\\Git\\usr\\bin"
+        - "C:\\Users\\Administrator\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\Administrator\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "D:\\vmware\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "D:\\Git\\Git\\cmd"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "D:\\Microsoft VS Code\\bin"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "D:\\Bandizip"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn"
+        - "C:\\Program Files\\dotnet"
+        - "D:\\python3\\Scripts"
+        - "D:\\python3"
+        - "D:\\Git\\Git\\cmd"
+        - "D:\\Microsoft VS Code\\bin"
+        - "D:\\nodejs"
+        - "D:\\OpenSSL-Win64\\bin"
+        - "D:\\Qt\\6.8.1\\msvc2022_64\\bin"
+        - "D:\\Qt\\Tools\\mingw1310_64\\bin"
+        - "D:\\Cmake\\bin"
+        - "C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Administrator\\.dotnet\\tools"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WinGet\\Packages\\astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\Administrator\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+        - "D:\\Git\\Git\\usr\\bin\\vendor_perl"
+        - "D:\\Git\\Git\\usr\\bin\\core_perl"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:541 (find_file)"
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:583 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "D:/Cmake/share/cmake-4.5/Modules/"
+    found: "D:/Cmake/share/cmake-4.5/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\Administrator\\bin"
+        - "D:\\Git\\Git\\mingw64\\bin"
+        - "D:\\Git\\Git\\usr\\local\\bin"
+        - "D:\\Git\\Git\\usr\\bin"
+        - "D:\\Git\\Git\\usr\\bin"
+        - "D:\\Git\\Git\\mingw64\\bin"
+        - "D:\\Git\\Git\\usr\\bin"
+        - "C:\\Users\\Administrator\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\Administrator\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "D:\\vmware\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "D:\\Git\\Git\\cmd"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "D:\\Microsoft VS Code\\bin"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "D:\\Bandizip"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn"
+        - "C:\\Program Files\\dotnet"
+        - "D:\\python3\\Scripts"
+        - "D:\\python3"
+        - "D:\\Git\\Git\\cmd"
+        - "D:\\Microsoft VS Code\\bin"
+        - "D:\\nodejs"
+        - "D:\\OpenSSL-Win64\\bin"
+        - "D:\\Qt\\6.8.1\\msvc2022_64\\bin"
+        - "D:\\Qt\\Tools\\mingw1310_64\\bin"
+        - "D:\\Cmake\\bin"
+        - "C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Administrator\\.dotnet\\tools"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WinGet\\Packages\\astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\Administrator\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+        - "D:\\Git\\Git\\usr\\bin\\vendor_perl"
+        - "D:\\Git\\Git\\usr\\bin\\core_perl"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      閫傜敤浜?.NET Framework MSBuild 鐗堟湰 18.13.1-1.26561.2+ed0dd0e9b
+      鐢熸垚鍚姩鏃堕棿涓?2026/12/1 23:59:34銆?
+      
+      鑺傜偣 1 涓婄殑椤圭洰鈥淓:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\4.5.1\\CompilerIdCXX\\CompilerIdCXX.vcxproj鈥?榛樿鐩爣)銆?
+      PrepareForBuild:
+        姝ｅ湪鍒涘缓鐩綍鈥淒ebug\\鈥濄€?
+        宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
+        姝ｅ湪鍒涘缓鐩綍鈥淒ebug\\CompilerIdCXX.tlog\\鈥濄€?
+      InitializeBuildStatus:
+        姝ｅ湪鍒涘缓鈥淒ebug\\CompilerIdCXX.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+        姝ｅ湪瀵光€淒ebug\\CompilerIdCXX.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+      ClCompile:
+        D:\\Microsoft Visual Studio\\2026\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc145.pdb" /external:W0 /Gd /TP /FC /errorReport:queue CMakeCXXCompilerId.cpp
+        CMakeCXXCompilerId.cpp
+      Link:
+        D:\\Microsoft Visual Studio\\2026\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
+        CompilerIdCXX.vcxproj -> E:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\4.5.1\\CompilerIdCXX\\CompilerIdCXX.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_CXX_COMPILER=D:\\Microsoft Visual Studio\\2026\\VC\\Tools\\MSVC\\14.52.37025\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        姝ｅ湪鍒犻櫎鏂囦欢鈥淒ebug\\CompilerIdCXX.tlog\\unsuccessfulbuild鈥濄€?
+        姝ｅ湪瀵光€淒ebug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate鈥濇墽琛?Touch 浠诲姟銆?
+      宸插畬鎴愮敓鎴愰」鐩€淓:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\4.5.1\\CompilerIdCXX\\CompilerIdCXX.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
+      
+      宸叉垚鍔熺敓鎴愩€?
+          0 涓鍛?
+          0 涓敊璇?
+      
+      宸茬敤鏃堕棿 00:00:00.66
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
+      
+      The CXX compiler identification is MSVC, found in:
+        E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/4.5.1/CompilerIdCXX/CompilerIdCXX.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:64 (__resolve_tool_path)"
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:105 (__resolve_linker_path)"
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "D:/Microsoft Visual Studio/2026/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/"
+      - "C:/Users/Administrator/bin/"
+      - "D:/Git/Git/mingw64/bin/"
+      - "D:/Git/Git/usr/local/bin/"
+      - "D:/Git/Git/usr/bin/"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "D:/vmware/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "D:/Git/Git/cmd/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "D:/Microsoft VS Code/bin/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "D:/Bandizip/"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Program Files/dotnet/"
+      - "D:/python3/Scripts/"
+      - "D:/python3/"
+      - "D:/nodejs/"
+      - "D:/OpenSSL-Win64/bin/"
+      - "D:/Qt/6.8.1/msvc2022_64/bin/"
+      - "D:/Qt/Tools/mingw1310_64/bin/"
+      - "D:/Cmake/bin/"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Administrator/.dotnet/tools/"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WinGet/Packages/astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Users/Administrator/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
+      - "D:/Git/Git/usr/bin/vendor_perl/"
+      - "D:/Git/Git/usr/bin/core_perl/"
+    searched_directories:
+      - "D:/Microsoft Visual Studio/2026/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/lld-link.com"
+      - "D:/Microsoft Visual Studio/2026/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/lld-link.exe"
+      - "D:/Microsoft Visual Studio/2026/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/lld-link"
+      - "C:/Users/Administrator/bin/lld-link.com"
+      - "C:/Users/Administrator/bin/lld-link.exe"
+      - "C:/Users/Administrator/bin/lld-link"
+      - "D:/Git/Git/mingw64/bin/lld-link.com"
+      - "D:/Git/Git/mingw64/bin/lld-link.exe"
+      - "D:/Git/Git/mingw64/bin/lld-link"
+      - "D:/Git/Git/usr/local/bin/lld-link.com"
+      - "D:/Git/Git/usr/local/bin/lld-link.exe"
+      - "D:/Git/Git/usr/local/bin/lld-link"
+      - "D:/Git/Git/usr/bin/lld-link.com"
+      - "D:/Git/Git/usr/bin/lld-link.exe"
+      - "D:/Git/Git/usr/bin/lld-link"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link.com"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link.exe"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/lld-link"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lld-link.com"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lld-link.exe"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/lld-link"
+      - "D:/vmware/bin/lld-link.com"
+      - "D:/vmware/bin/lld-link.exe"
+      - "D:/vmware/bin/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "D:/Git/Git/cmd/lld-link.com"
+      - "D:/Git/Git/cmd/lld-link.exe"
+      - "D:/Git/Git/cmd/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/lld-link"
+      - "D:/Microsoft VS Code/bin/lld-link.com"
+      - "D:/Microsoft VS Code/bin/lld-link.exe"
+      - "D:/Microsoft VS Code/bin/lld-link"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link"
+      - "D:/Bandizip/lld-link.com"
+      - "D:/Bandizip/lld-link.exe"
+      - "D:/Bandizip/lld-link"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/lld-link.com"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/lld-link.exe"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/lld-link"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/lld-link.com"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/lld-link.exe"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "D:/python3/Scripts/lld-link.com"
+      - "D:/python3/Scripts/lld-link.exe"
+      - "D:/python3/Scripts/lld-link"
+      - "D:/python3/lld-link.com"
+      - "D:/python3/lld-link.exe"
+      - "D:/python3/lld-link"
+      - "D:/nodejs/lld-link.com"
+      - "D:/nodejs/lld-link.exe"
+      - "D:/nodejs/lld-link"
+      - "D:/OpenSSL-Win64/bin/lld-link.com"
+      - "D:/OpenSSL-Win64/bin/lld-link.exe"
+      - "D:/OpenSSL-Win64/bin/lld-link"
+      - "D:/Qt/6.8.1/msvc2022_64/bin/lld-link.com"
+      - "D:/Qt/6.8.1/msvc2022_64/bin/lld-link.exe"
+      - "D:/Qt/6.8.1/msvc2022_64/bin/lld-link"
+      - "D:/Qt/Tools/mingw1310_64/bin/lld-link.com"
+      - "D:/Qt/Tools/mingw1310_64/bin/lld-link.exe"
+      - "D:/Qt/Tools/mingw1310_64/bin/lld-link"
+      - "D:/Cmake/bin/lld-link.com"
+      - "D:/Cmake/bin/lld-link.exe"
+      - "D:/Cmake/bin/lld-link"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/lld-link.com"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/lld-link.exe"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/Administrator/.dotnet/tools/lld-link.com"
+      - "C:/Users/Administrator/.dotnet/tools/lld-link.exe"
+      - "C:/Users/Administrator/.dotnet/tools/lld-link"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WinGet/Packages/astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe/lld-link.com"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WinGet/Packages/astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe/lld-link.exe"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WinGet/Packages/astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe/lld-link"
+      - "C:/Users/Administrator/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/lld-link.com"
+      - "C:/Users/Administrator/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/lld-link.exe"
+      - "C:/Users/Administrator/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/lld-link"
+      - "D:/Git/Git/usr/bin/vendor_perl/lld-link.com"
+      - "D:/Git/Git/usr/bin/vendor_perl/lld-link.exe"
+      - "D:/Git/Git/usr/bin/vendor_perl/lld-link"
+      - "D:/Git/Git/usr/bin/core_perl/lld-link.com"
+      - "D:/Git/Git/usr/bin/core_perl/lld-link.exe"
+      - "D:/Git/Git/usr/bin/core_perl/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\Administrator\\bin"
+        - "D:\\Git\\Git\\mingw64\\bin"
+        - "D:\\Git\\Git\\usr\\local\\bin"
+        - "D:\\Git\\Git\\usr\\bin"
+        - "D:\\Git\\Git\\usr\\bin"
+        - "D:\\Git\\Git\\mingw64\\bin"
+        - "D:\\Git\\Git\\usr\\bin"
+        - "C:\\Users\\Administrator\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\Administrator\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "D:\\vmware\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "D:\\Git\\Git\\cmd"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "D:\\Microsoft VS Code\\bin"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "D:\\Bandizip"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn"
+        - "C:\\Program Files\\dotnet"
+        - "D:\\python3\\Scripts"
+        - "D:\\python3"
+        - "D:\\Git\\Git\\cmd"
+        - "D:\\Microsoft VS Code\\bin"
+        - "D:\\nodejs"
+        - "D:\\OpenSSL-Win64\\bin"
+        - "D:\\Qt\\6.8.1\\msvc2022_64\\bin"
+        - "D:\\Qt\\Tools\\mingw1310_64\\bin"
+        - "D:\\Cmake\\bin"
+        - "C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Administrator\\.dotnet\\tools"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WinGet\\Packages\\astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\Administrator\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+        - "D:\\Git\\Git\\usr\\bin\\vendor_perl"
+        - "D:\\Git\\Git\\usr\\bin\\core_perl"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
+      - "D:/Cmake/share/cmake-4.5/Modules/Platform/Windows-MSVC.cmake:596 (enable_language)"
+      - "D:/Cmake/share/cmake-4.5/Modules/Platform/Windows-MSVC.cmake:569 (__windows_compiler_msvc_enable_rc)"
+      - "D:/Cmake/share/cmake-4.5/Modules/Platform/Windows-MSVC-C.cmake:5 (__windows_compiler_msvc)"
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeCInformation.cmake:48 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RC_COMPILER"
+    description: "RC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rc"
+    candidate_directories:
+      - "C:/Users/Administrator/bin/"
+      - "D:/Git/Git/mingw64/bin/"
+      - "D:/Git/Git/usr/local/bin/"
+      - "D:/Git/Git/usr/bin/"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "D:/vmware/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "D:/Git/Git/cmd/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "D:/Microsoft VS Code/bin/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "D:/Bandizip/"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Program Files/dotnet/"
+      - "D:/python3/Scripts/"
+      - "D:/python3/"
+      - "D:/nodejs/"
+      - "D:/OpenSSL-Win64/bin/"
+      - "D:/Qt/6.8.1/msvc2022_64/bin/"
+      - "D:/Qt/Tools/mingw1310_64/bin/"
+      - "D:/Cmake/bin/"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Administrator/.dotnet/tools/"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WinGet/Packages/astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Users/Administrator/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/"
+      - "D:/Git/Git/usr/bin/vendor_perl/"
+      - "D:/Git/Git/usr/bin/core_perl/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "D:/Cmake/bin/"
+      - "D:/Cmake/sbin/"
+      - "D:/Cmake/"
+      - "C:/Program Files/CppGames/bin/"
+      - "C:/Program Files/CppGames/sbin/"
+      - "C:/Program Files/CppGames/"
+    searched_directories:
+      - "C:/Users/Administrator/bin/rc.com"
+      - "C:/Users/Administrator/bin/rc.exe"
+      - "C:/Users/Administrator/bin/rc"
+      - "D:/Git/Git/mingw64/bin/rc.com"
+      - "D:/Git/Git/mingw64/bin/rc.exe"
+      - "D:/Git/Git/mingw64/bin/rc"
+      - "D:/Git/Git/usr/local/bin/rc.com"
+      - "D:/Git/Git/usr/local/bin/rc.exe"
+      - "D:/Git/Git/usr/local/bin/rc"
+      - "D:/Git/Git/usr/bin/rc.com"
+      - "D:/Git/Git/usr/bin/rc.exe"
+      - "D:/Git/Git/usr/bin/rc"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/rc.com"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/rc.exe"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/rc"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/rc.com"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/rc.exe"
+      - "C:/Users/Administrator/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/rc"
+      - "D:/vmware/bin/rc.com"
+      - "D:/vmware/bin/rc.exe"
+      - "D:/vmware/bin/rc"
+      - "C:/Windows/System32/rc.com"
+      - "C:/Windows/System32/rc.exe"
+      - "C:/Windows/System32/rc"
+      - "C:/Windows/rc.com"
+      - "C:/Windows/rc.exe"
+      - "C:/Windows/rc"
+      - "C:/Windows/System32/wbem/rc.com"
+      - "C:/Windows/System32/wbem/rc.exe"
+      - "C:/Windows/System32/wbem/rc"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc"
+      - "C:/Windows/System32/OpenSSH/rc.com"
+      - "C:/Windows/System32/OpenSSH/rc.exe"
+      - "C:/Windows/System32/OpenSSH/rc"
+      - "D:/Git/Git/cmd/rc.com"
+      - "D:/Git/Git/cmd/rc.exe"
+      - "D:/Git/Git/cmd/rc"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/rc.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/rc.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/rc"
+      - "D:/Microsoft VS Code/bin/rc.com"
+      - "D:/Microsoft VS Code/bin/rc.exe"
+      - "D:/Microsoft VS Code/bin/rc"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc"
+      - "D:/Bandizip/rc.com"
+      - "D:/Bandizip/rc.exe"
+      - "D:/Bandizip/rc"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/rc.com"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/rc.exe"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/rc"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/rc.com"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/rc.exe"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/rc"
+      - "C:/Program Files/dotnet/rc.com"
+      - "C:/Program Files/dotnet/rc.exe"
+      - "C:/Program Files/dotnet/rc"
+      - "D:/python3/Scripts/rc.com"
+      - "D:/python3/Scripts/rc.exe"
+      - "D:/python3/Scripts/rc"
+      - "D:/python3/rc.com"
+      - "D:/python3/rc.exe"
+      - "D:/python3/rc"
+      - "D:/nodejs/rc.com"
+      - "D:/nodejs/rc.exe"
+      - "D:/nodejs/rc"
+      - "D:/OpenSSL-Win64/bin/rc.com"
+      - "D:/OpenSSL-Win64/bin/rc.exe"
+      - "D:/OpenSSL-Win64/bin/rc"
+      - "D:/Qt/6.8.1/msvc2022_64/bin/rc.com"
+      - "D:/Qt/6.8.1/msvc2022_64/bin/rc.exe"
+      - "D:/Qt/6.8.1/msvc2022_64/bin/rc"
+      - "D:/Qt/Tools/mingw1310_64/bin/rc.com"
+      - "D:/Qt/Tools/mingw1310_64/bin/rc.exe"
+      - "D:/Qt/Tools/mingw1310_64/bin/rc"
+      - "D:/Cmake/bin/rc.com"
+      - "D:/Cmake/bin/rc.exe"
+      - "D:/Cmake/bin/rc"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/rc.com"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/rc.exe"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/rc"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/rc.com"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/rc.exe"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/rc"
+      - "C:/Users/Administrator/.dotnet/tools/rc.com"
+      - "C:/Users/Administrator/.dotnet/tools/rc.exe"
+      - "C:/Users/Administrator/.dotnet/tools/rc"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WinGet/Packages/astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe/rc.com"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WinGet/Packages/astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe/rc.exe"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WinGet/Packages/astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe/rc"
+      - "C:/Users/Administrator/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/rc.com"
+      - "C:/Users/Administrator/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/rc.exe"
+      - "C:/Users/Administrator/.vscode/extensions/ms-python.debugpy-2026.6.0-win32-x64/bundled/scripts/noConfigScripts/rc"
+      - "D:/Git/Git/usr/bin/vendor_perl/rc.com"
+      - "D:/Git/Git/usr/bin/vendor_perl/rc.exe"
+      - "D:/Git/Git/usr/bin/vendor_perl/rc"
+      - "D:/Git/Git/usr/bin/core_perl/rc.com"
+      - "D:/Git/Git/usr/bin/core_perl/rc.exe"
+      - "D:/Git/Git/usr/bin/core_perl/rc"
+      - "C:/Program Files/bin/rc.com"
+      - "C:/Program Files/bin/rc.exe"
+      - "C:/Program Files/bin/rc"
+      - "C:/Program Files/sbin/rc.com"
+      - "C:/Program Files/sbin/rc.exe"
+      - "C:/Program Files/sbin/rc"
+      - "C:/Program Files/rc.com"
+      - "C:/Program Files/rc.exe"
+      - "C:/Program Files/rc"
+      - "C:/Program Files (x86)/bin/rc.com"
+      - "C:/Program Files (x86)/bin/rc.exe"
+      - "C:/Program Files (x86)/bin/rc"
+      - "C:/Program Files (x86)/sbin/rc.com"
+      - "C:/Program Files (x86)/sbin/rc.exe"
+      - "C:/Program Files (x86)/sbin/rc"
+      - "C:/Program Files (x86)/rc.com"
+      - "C:/Program Files (x86)/rc.exe"
+      - "C:/Program Files (x86)/rc"
+      - "D:/Cmake/bin/rc.com"
+      - "D:/Cmake/bin/rc.exe"
+      - "D:/Cmake/bin/rc"
+      - "D:/Cmake/sbin/rc.com"
+      - "D:/Cmake/sbin/rc.exe"
+      - "D:/Cmake/sbin/rc"
+      - "D:/Cmake/rc.com"
+      - "D:/Cmake/rc.exe"
+      - "D:/Cmake/rc"
+      - "C:/Program Files/CppGames/bin/rc.com"
+      - "C:/Program Files/CppGames/bin/rc.exe"
+      - "C:/Program Files/CppGames/bin/rc"
+      - "C:/Program Files/CppGames/sbin/rc.com"
+      - "C:/Program Files/CppGames/sbin/rc.exe"
+      - "C:/Program Files/CppGames/sbin/rc"
+      - "C:/Program Files/CppGames/rc.com"
+      - "C:/Program Files/CppGames/rc.exe"
+      - "C:/Program Files/CppGames/rc"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\Administrator\\bin"
+        - "D:\\Git\\Git\\mingw64\\bin"
+        - "D:\\Git\\Git\\usr\\local\\bin"
+        - "D:\\Git\\Git\\usr\\bin"
+        - "D:\\Git\\Git\\usr\\bin"
+        - "D:\\Git\\Git\\mingw64\\bin"
+        - "D:\\Git\\Git\\usr\\bin"
+        - "C:\\Users\\Administrator\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "C:\\Users\\Administrator\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "D:\\vmware\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "D:\\Git\\Git\\cmd"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "D:\\Microsoft VS Code\\bin"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "D:\\Bandizip"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn"
+        - "C:\\Program Files\\dotnet"
+        - "D:\\python3\\Scripts"
+        - "D:\\python3"
+        - "D:\\Git\\Git\\cmd"
+        - "D:\\Microsoft VS Code\\bin"
+        - "D:\\nodejs"
+        - "D:\\OpenSSL-Win64\\bin"
+        - "D:\\Qt\\6.8.1\\msvc2022_64\\bin"
+        - "D:\\Qt\\Tools\\mingw1310_64\\bin"
+        - "D:\\Cmake\\bin"
+        - "C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Administrator\\.dotnet\\tools"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WinGet\\Packages\\astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\Administrator\\.vscode\\extensions\\ms-python.debugpy-2026.6.0-win32-x64\\bundled\\scripts\\noConfigScripts"
+        - "D:\\Git\\Git\\usr\\bin\\vendor_perl"
+        - "D:\\Git\\Git\\usr\\bin\\core_perl"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files/CppGames"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "D:/Cmake"
+        - "C:/Program Files/CppGames"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-l2clwc"
+      binary: "E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-l2clwc"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: false
+      stdout: |
+        Change Dir: 'E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-l2clwc'
+        
+        Run Build Command(s): "D:/Microsoft Visual Studio/2026/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_2a848.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        閫傜敤浜?.NET Framework MSBuild 鐗堟湰 18.13.1-1.26561.2+ed0dd0e9b
+        鐢熸垚鍚姩鏃堕棿涓?2026/12/1 23:59:35銆?
+        
+        鑺傜偣 1 涓婄殑椤圭洰鈥淓:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-l2clwc\\cmTC_2a848.vcxproj鈥?榛樿鐩爣)銆?
+        PrepareForBuild:
+          宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
+          姝ｅ湪鍒涘缓鐩綍鈥淓:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-l2clwc\\Debug\\鈥濄€?
+          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_2a848.dir\\Debug\\cmTC_2a848.tlog\\鈥濄€?
+        InitializeBuildStatus:
+          姝ｅ湪鍒涘缓鈥渃mTC_2a848.dir\\Debug\\cmTC_2a848.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+          姝ｅ湪瀵光€渃mTC_2a848.dir\\Debug\\cmTC_2a848.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+        ClCompile:
+          D:\\Microsoft Visual Studio\\2026\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_2a848.dir\\Debug\\\\" /Fd"cmTC_2a848.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "D:\\Cmake\\share\\cmake-4.5\\Modules\\CMakeCCompilerABI.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.52.37032 for x64
+          鐗堟潈鎵€鏈?C) Microsoft Corporation銆備繚鐣欐墍鏈夋潈鍒┿€?
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_2a848.dir\\Debug\\\\" /Fd"cmTC_2a848.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "D:\\Cmake\\share\\cmake-4.5\\Modules\\CMakeCCompilerABI.c"
+          CMakeCCompilerABI.c
+        Link:
+          D:\\Microsoft Visual Studio\\2026\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /OUT:"E:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-l2clwc\\Debug\\cmTC_2a848.exe" /INCREMENTAL /ILK:"cmTC_2a848.dir\\Debug\\cmTC_2a848.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-l2clwc/Debug/cmTC_2a848.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-l2clwc/Debug/cmTC_2a848.lib" /MACHINE:X64  /machine:x64 cmTC_2a848.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_2a848.vcxproj -> E:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-l2clwc\\Debug\\cmTC_2a848.exe
+        FinalizeBuildStatus:
+          姝ｅ湪鍒犻櫎鏂囦欢鈥渃mTC_2a848.dir\\Debug\\cmTC_2a848.tlog\\unsuccessfulbuild鈥濄€?
+          姝ｅ湪瀵光€渃mTC_2a848.dir\\Debug\\cmTC_2a848.tlog\\cmTC_2a848.lastbuildstate鈥濇墽琛?Touch 浠诲姟銆?
+        宸插畬鎴愮敓鎴愰」鐩€淓:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-l2clwc\\cmTC_2a848.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
+        
+        宸叉垚鍔熺敓鎴愩€?
+            0 涓鍛?
+            0 涓敊璇?
+        
+        宸茬敤鏃堕棿 00:00:00.65
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        link line: [  D:\\Microsoft Visual Studio\\2026\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /OUT:"E:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-l2clwc\\Debug\\cmTC_2a848.exe" /INCREMENTAL /ILK:"cmTC_2a848.dir\\Debug\\cmTC_2a848.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-l2clwc/Debug/cmTC_2a848.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-l2clwc/Debug/cmTC_2a848.lib" /MACHINE:X64  /machine:x64 cmTC_2a848.dir\\Debug\\CMakeCCompilerABI.obj] ==> linker [D:\\Microsoft Visual Studio\\2026\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe]
+        linker tool for 'C': D:/Microsoft Visual Studio/2026/VC/Tools/MSVC/14.52.37025/bin/HostX64/x64/link.exe 
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/Cmake/share/cmake-4.5/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the C compiler's linker: "D:/Microsoft Visual Studio/2026/VC/Tools/MSVC/14.52.37025/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.52.37032.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-hil019"
+      binary: "E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-hil019"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: false
+      stdout: |
+        Change Dir: 'E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-hil019'
+        
+        Run Build Command(s): "D:/Microsoft Visual Studio/2026/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_153c6.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        閫傜敤浜?.NET Framework MSBuild 鐗堟湰 18.13.1-1.26561.2+ed0dd0e9b
+        鐢熸垚鍚姩鏃堕棿涓?2026/12/1 23:59:37銆?
+        
+        鑺傜偣 1 涓婄殑椤圭洰鈥淓:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-hil019\\cmTC_153c6.vcxproj鈥?榛樿鐩爣)銆?
+        PrepareForBuild:
+          宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
+          姝ｅ湪鍒涘缓鐩綍鈥淓:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-hil019\\Debug\\鈥濄€?
+          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_153c6.dir\\Debug\\cmTC_153c6.tlog\\鈥濄€?
+        InitializeBuildStatus:
+          姝ｅ湪鍒涘缓鈥渃mTC_153c6.dir\\Debug\\cmTC_153c6.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+          姝ｅ湪瀵光€渃mTC_153c6.dir\\Debug\\cmTC_153c6.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+        ClCompile:
+          D:\\Microsoft Visual Studio\\2026\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_153c6.dir\\Debug\\\\" /Fd"cmTC_153c6.dir\\Debug\\vc145.pdb" /external:W1 /TP /errorReport:queue "D:\\Cmake\\share\\cmake-4.5\\Modules\\CMakeCXXCompilerABI.cpp"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.52.37032 for x64
+          鐗堟潈鎵€鏈?C) Microsoft Corporation銆備繚鐣欐墍鏈夋潈鍒┿€?
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_153c6.dir\\Debug\\\\" /Fd"cmTC_153c6.dir\\Debug\\vc145.pdb" /external:W1 /TP /errorReport:queue "D:\\Cmake\\share\\cmake-4.5\\Modules\\CMakeCXXCompilerABI.cpp"
+          CMakeCXXCompilerABI.cpp
+        Link:
+          D:\\Microsoft Visual Studio\\2026\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /OUT:"E:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-hil019\\Debug\\cmTC_153c6.exe" /INCREMENTAL /ILK:"cmTC_153c6.dir\\Debug\\cmTC_153c6.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-hil019/Debug/cmTC_153c6.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-hil019/Debug/cmTC_153c6.lib" /MACHINE:X64  /machine:x64 cmTC_153c6.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_153c6.vcxproj -> E:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-hil019\\Debug\\cmTC_153c6.exe
+        FinalizeBuildStatus:
+          姝ｅ湪鍒犻櫎鏂囦欢鈥渃mTC_153c6.dir\\Debug\\cmTC_153c6.tlog\\unsuccessfulbuild鈥濄€?
+          姝ｅ湪瀵光€渃mTC_153c6.dir\\Debug\\cmTC_153c6.tlog\\cmTC_153c6.lastbuildstate鈥濇墽琛?Touch 浠诲姟銆?
+        宸插畬鎴愮敓鎴愰」鐩€淓:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-hil019\\cmTC_153c6.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
+        
+        宸叉垚鍔熺敓鎴愩€?
+            0 涓鍛?
+            0 涓敊璇?
+        
+        宸茬敤鏃堕棿 00:00:00.65
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        link line: [  D:\\Microsoft Visual Studio\\2026\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /OUT:"E:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-hil019\\Debug\\cmTC_153c6.exe" /INCREMENTAL /ILK:"cmTC_153c6.dir\\Debug\\cmTC_153c6.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-hil019/Debug/cmTC_153c6.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-hil019/Debug/cmTC_153c6.lib" /MACHINE:X64  /machine:x64 cmTC_153c6.dir\\Debug\\CMakeCXXCompilerABI.obj] ==> linker [D:\\Microsoft Visual Studio\\2026\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe]
+        linker tool for 'CXX': D:/Microsoft Visual Studio/2026/VC/Tools/MSVC/14.52.37025/bin/HostX64/x64/link.exe 
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/Cmake/share/cmake-4.5/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "D:/Cmake/share/cmake-4.5/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "D:/Microsoft Visual Studio/2026/VC/Tools/MSVC/14.52.37025/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.52.37032.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+...
