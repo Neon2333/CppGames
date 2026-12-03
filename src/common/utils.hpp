@@ -7,6 +7,7 @@
 #include <chrono>
 #include <fstream>
 #include <iterator>
+#include <assert.h>
 
 inline std::optional<std::string> GetTimeStampLocal()
 {

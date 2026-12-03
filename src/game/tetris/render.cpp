@@ -36,6 +36,25 @@ std::array<Vector2,6> Render::CalculateShapeCordinates(Vector2 pos, float size, 
     return cordinatesTmp;
 }
 
+void Render::RenderGrid(int windowWidth, int windowHeight, int gridSize, Color color)
+{
+    int gridHY=0;
+    int gridVX=0;
+    for(int i=0;i<windowHeight;++i)
+    {
+        for(int j=0;j<windowWidth;++j)
+        {
+            DrawLine(0, gridHY, windowWidth, gridHY, color);    //横线
+            DrawLine(gridVX, 0, gridVX, windowHeight, color);    //竖线
+            if(gridHY < windowHeight)
+                gridHY += gridSize;
+            if(gridVX < windowWidth)
+                gridVX += gridSize;
+        }
+    }
+}
+
+
 void Render::RenderShape(Vector2 pos, const std::array<uint8_t, 5>& shapes, int index, 
     float size, Color color)
 {

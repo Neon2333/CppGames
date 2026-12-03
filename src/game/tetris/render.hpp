@@ -11,6 +11,7 @@ public:
     Render()=default;
     ~Render()=default;
 
+    void RenderGrid(int windowWidth, int windowHeight, int gridSize, Color color);
     void RenderShape(Vector2 pos, const std::array<uint8_t, 5>& shapes, int index, 
         float size, Color color);
 private:
