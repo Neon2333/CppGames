@@ -36,8 +36,8 @@ std::array<Vector2,6> Render::CalculateShapeCordinates(Vector2 pos, float size, 
     return cordinatesTmp;
 }
 
-void Render::RenderShape(const std::array<uint8_t, 5>& shapes, int index, 
-    Vector2 pos, float size, Color color)
+void Render::RenderShape(Vector2 pos, const std::array<uint8_t, 5>& shapes, int index, 
+    float size, Color color)
 {
     if(index>=5)
         return;

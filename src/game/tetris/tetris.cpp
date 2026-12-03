@@ -14,10 +14,17 @@ std::unordered_map<KeyboardKey,int> mapKey2Shape
    {KEY_FIVE, 4},
 };
 
+const int FPS = 2;
+const float delta = 1.0f/FPS;
+const float velocity = 100.0f;
+
 void TetrisMainLoop()
 {
-   InitWindow(800,600,"title");
+   SetTargetFPS(FPS);
+   InitWindow(1080,720,"title");
+   
    int shapeIndex=0;
+   Vector2 pos{400.0f, 0.0f};
    while(!WindowShouldClose())
    {
       //绘图
@@ -30,9 +37,11 @@ void TetrisMainLoop()
          shapeIndex = mapKey2Shape[(KeyboardKey)keyTmp];
       }
 
+      pos.y+=delta*velocity;
+
 
       Render render;
-      render.RenderShape(shapes, shapeIndex, Vector2{200, 200}, 50, BLUE);
+      render.RenderShape(pos, shapes, shapeIndex, 50, BLUE);
 
 
       EndDrawing();

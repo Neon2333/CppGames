@@ -11,8 +11,8 @@ public:
     Render()=default;
     ~Render()=default;
 
-    void RenderShape(const std::array<uint8_t, 5>& shapes, int index, 
-        Vector2 pos, float size, Color color);
+    void RenderShape(Vector2 pos, const std::array<uint8_t, 5>& shapes, int index, 
+        float size, Color color);
 private:
     std::array<Vector2,6> CalculateShapeCordinates(Vector2 pos, float size, bool isShapeVertical);
 };
