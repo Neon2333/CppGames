@@ -7,6 +7,9 @@
     <ClCompile Include="E:\WorkSpace\Coding\CppGames\src\game\tetris\tetris.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="E:\WorkSpace\Coding\CppGames\src\game\tetris\render.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="E:\WorkSpace\Coding\CppGames\3rdParty\raylib_msvc16\include\raylib.h">
@@ -22,6 +25,12 @@
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="E:\WorkSpace\Coding\CppGames\src\game\tetris\tetris.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\WorkSpace\Coding\CppGames\src\game\tetris\render.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\WorkSpace\Coding\CppGames\src\game\tetris\assets.hpp">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>

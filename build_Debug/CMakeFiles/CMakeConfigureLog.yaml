@@ -92,7 +92,7 @@ events:
       The output was:
       0
       閫傜敤浜?.NET Framework MSBuild 鐗堟湰 18.13.1-1.26561.2+ed0dd0e9b
-      鐢熸垚鍚姩鏃堕棿涓?2026/12/1 23:59:33銆?
+      鐢熸垚鍚姩鏃堕棿涓?2026/12/4 13:19:51銆?
       
       鑺傜偣 1 涓婄殑椤圭洰鈥淓:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\4.5.1\\CompilerIdC\\CompilerIdC.vcxproj鈥?榛樿鐩爣)銆?
       PrepareForBuild:
@@ -121,7 +121,7 @@ events:
           0 涓鍛?
           0 涓敊璇?
       
-      宸茬敤鏃堕棿 00:00:00.68
+      宸茬敤鏃堕棿 00:00:02.12
       
       
       Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
@@ -943,7 +943,7 @@ events:
       The output was:
       0
       閫傜敤浜?.NET Framework MSBuild 鐗堟湰 18.13.1-1.26561.2+ed0dd0e9b
-      鐢熸垚鍚姩鏃堕棿涓?2026/12/1 23:59:34銆?
+      鐢熸垚鍚姩鏃堕棿涓?2026/12/4 13:19:54銆?
       
       鑺傜偣 1 涓婄殑椤圭洰鈥淓:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\4.5.1\\CompilerIdCXX\\CompilerIdCXX.vcxproj鈥?榛樿鐩爣)銆?
       PrepareForBuild:
@@ -972,7 +972,7 @@ events:
           0 涓鍛?
           0 涓敊璇?
       
-      宸茬敤鏃堕棿 00:00:00.66
+      宸茬敤鏃堕棿 00:00:01.17
       
       
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
@@ -1464,8 +1464,8 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-l2clwc"
-      binary: "E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-l2clwc"
+      source: "E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-655ywy"
+      binary: "E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-655ywy"
     cmakeVariables:
       CMAKE_CXX_STDLIB_MODULES_JSON: ""
       CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
@@ -1475,39 +1475,39 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: false
       stdout: |
-        Change Dir: 'E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-l2clwc'
+        Change Dir: 'E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-655ywy'
         
-        Run Build Command(s): "D:/Microsoft Visual Studio/2026/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_2a848.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        Run Build Command(s): "D:/Microsoft Visual Studio/2026/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_a1b1f.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
         閫傜敤浜?.NET Framework MSBuild 鐗堟湰 18.13.1-1.26561.2+ed0dd0e9b
-        鐢熸垚鍚姩鏃堕棿涓?2026/12/1 23:59:35銆?
+        鐢熸垚鍚姩鏃堕棿涓?2026/12/4 13:19:56銆?
         
-        鑺傜偣 1 涓婄殑椤圭洰鈥淓:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-l2clwc\\cmTC_2a848.vcxproj鈥?榛樿鐩爣)銆?
+        鑺傜偣 1 涓婄殑椤圭洰鈥淓:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-655ywy\\cmTC_a1b1f.vcxproj鈥?榛樿鐩爣)銆?
         PrepareForBuild:
           宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
-          姝ｅ湪鍒涘缓鐩綍鈥淓:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-l2clwc\\Debug\\鈥濄€?
-          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_2a848.dir\\Debug\\cmTC_2a848.tlog\\鈥濄€?
+          姝ｅ湪鍒涘缓鐩綍鈥淓:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-655ywy\\Debug\\鈥濄€?
+          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_a1b1f.dir\\Debug\\cmTC_a1b1f.tlog\\鈥濄€?
         InitializeBuildStatus:
-          姝ｅ湪鍒涘缓鈥渃mTC_2a848.dir\\Debug\\cmTC_2a848.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
-          姝ｅ湪瀵光€渃mTC_2a848.dir\\Debug\\cmTC_2a848.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+          姝ｅ湪鍒涘缓鈥渃mTC_a1b1f.dir\\Debug\\cmTC_a1b1f.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+          姝ｅ湪瀵光€渃mTC_a1b1f.dir\\Debug\\cmTC_a1b1f.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
         ClCompile:
-          D:\\Microsoft Visual Studio\\2026\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_2a848.dir\\Debug\\\\" /Fd"cmTC_2a848.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "D:\\Cmake\\share\\cmake-4.5\\Modules\\CMakeCCompilerABI.c"
+          D:\\Microsoft Visual Studio\\2026\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_a1b1f.dir\\Debug\\\\" /Fd"cmTC_a1b1f.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "D:\\Cmake\\share\\cmake-4.5\\Modules\\CMakeCCompilerABI.c"
           Microsoft (R) C/C++ Optimizing Compiler Version 19.52.37032 for x64
           鐗堟潈鎵€鏈?C) Microsoft Corporation銆備繚鐣欐墍鏈夋潈鍒┿€?
-          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_2a848.dir\\Debug\\\\" /Fd"cmTC_2a848.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "D:\\Cmake\\share\\cmake-4.5\\Modules\\CMakeCCompilerABI.c"
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_a1b1f.dir\\Debug\\\\" /Fd"cmTC_a1b1f.dir\\Debug\\vc145.pdb" /external:W1 /TC /errorReport:queue "D:\\Cmake\\share\\cmake-4.5\\Modules\\CMakeCCompilerABI.c"
           CMakeCCompilerABI.c
         Link:
-          D:\\Microsoft Visual Studio\\2026\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /OUT:"E:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-l2clwc\\Debug\\cmTC_2a848.exe" /INCREMENTAL /ILK:"cmTC_2a848.dir\\Debug\\cmTC_2a848.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-l2clwc/Debug/cmTC_2a848.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-l2clwc/Debug/cmTC_2a848.lib" /MACHINE:X64  /machine:x64 cmTC_2a848.dir\\Debug\\CMakeCCompilerABI.obj
-          cmTC_2a848.vcxproj -> E:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-l2clwc\\Debug\\cmTC_2a848.exe
+          D:\\Microsoft Visual Studio\\2026\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /OUT:"E:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-655ywy\\Debug\\cmTC_a1b1f.exe" /INCREMENTAL /ILK:"cmTC_a1b1f.dir\\Debug\\cmTC_a1b1f.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-655ywy/Debug/cmTC_a1b1f.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-655ywy/Debug/cmTC_a1b1f.lib" /MACHINE:X64  /machine:x64 cmTC_a1b1f.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_a1b1f.vcxproj -> E:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-655ywy\\Debug\\cmTC_a1b1f.exe
         FinalizeBuildStatus:
-          姝ｅ湪鍒犻櫎鏂囦欢鈥渃mTC_2a848.dir\\Debug\\cmTC_2a848.tlog\\unsuccessfulbuild鈥濄€?
-          姝ｅ湪瀵光€渃mTC_2a848.dir\\Debug\\cmTC_2a848.tlog\\cmTC_2a848.lastbuildstate鈥濇墽琛?Touch 浠诲姟銆?
-        宸插畬鎴愮敓鎴愰」鐩€淓:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-l2clwc\\cmTC_2a848.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
+          姝ｅ湪鍒犻櫎鏂囦欢鈥渃mTC_a1b1f.dir\\Debug\\cmTC_a1b1f.tlog\\unsuccessfulbuild鈥濄€?
+          姝ｅ湪瀵光€渃mTC_a1b1f.dir\\Debug\\cmTC_a1b1f.tlog\\cmTC_a1b1f.lastbuildstate鈥濇墽琛?Touch 浠诲姟銆?
+        宸插畬鎴愮敓鎴愰」鐩€淓:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-655ywy\\cmTC_a1b1f.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
         
         宸叉垚鍔熺敓鎴愩€?
             0 涓鍛?
             0 涓敊璇?
         
-        宸茬敤鏃堕棿 00:00:00.65
+        宸茬敤鏃堕棿 00:00:01.71
         
       exitCode: 0
   -
@@ -1520,7 +1520,7 @@ events:
       Parsed C implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
-        link line: [  D:\\Microsoft Visual Studio\\2026\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /OUT:"E:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-l2clwc\\Debug\\cmTC_2a848.exe" /INCREMENTAL /ILK:"cmTC_2a848.dir\\Debug\\cmTC_2a848.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-l2clwc/Debug/cmTC_2a848.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-l2clwc/Debug/cmTC_2a848.lib" /MACHINE:X64  /machine:x64 cmTC_2a848.dir\\Debug\\CMakeCCompilerABI.obj] ==> linker [D:\\Microsoft Visual Studio\\2026\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe]
+        link line: [  D:\\Microsoft Visual Studio\\2026\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /OUT:"E:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-655ywy\\Debug\\cmTC_a1b1f.exe" /INCREMENTAL /ILK:"cmTC_a1b1f.dir\\Debug\\cmTC_a1b1f.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-655ywy/Debug/cmTC_a1b1f.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-655ywy/Debug/cmTC_a1b1f.lib" /MACHINE:X64  /machine:x64 cmTC_a1b1f.dir\\Debug\\CMakeCCompilerABI.obj] ==> linker [D:\\Microsoft Visual Studio\\2026\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe]
         linker tool for 'C': D:/Microsoft Visual Studio/2026/VC/Tools/MSVC/14.52.37025/bin/HostX64/x64/link.exe 
         implicit libs: []
         implicit objs: []
@@ -1548,8 +1548,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-hil019"
-      binary: "E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-hil019"
+      source: "E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-40v8tb"
+      binary: "E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-40v8tb"
     cmakeVariables:
       CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /GR /EHsc"
       CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
@@ -1560,39 +1560,39 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: false
       stdout: |
-        Change Dir: 'E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-hil019'
+        Change Dir: 'E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-40v8tb'
         
-        Run Build Command(s): "D:/Microsoft Visual Studio/2026/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_153c6.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        Run Build Command(s): "D:/Microsoft Visual Studio/2026/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_d4bd5.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
         閫傜敤浜?.NET Framework MSBuild 鐗堟湰 18.13.1-1.26561.2+ed0dd0e9b
-        鐢熸垚鍚姩鏃堕棿涓?2026/12/1 23:59:37銆?
+        鐢熸垚鍚姩鏃堕棿涓?2026/12/4 13:19:58銆?
         
-        鑺傜偣 1 涓婄殑椤圭洰鈥淓:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-hil019\\cmTC_153c6.vcxproj鈥?榛樿鐩爣)銆?
+        鑺傜偣 1 涓婄殑椤圭洰鈥淓:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-40v8tb\\cmTC_d4bd5.vcxproj鈥?榛樿鐩爣)銆?
         PrepareForBuild:
           宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
-          姝ｅ湪鍒涘缓鐩綍鈥淓:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-hil019\\Debug\\鈥濄€?
-          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_153c6.dir\\Debug\\cmTC_153c6.tlog\\鈥濄€?
+          姝ｅ湪鍒涘缓鐩綍鈥淓:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-40v8tb\\Debug\\鈥濄€?
+          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_d4bd5.dir\\Debug\\cmTC_d4bd5.tlog\\鈥濄€?
         InitializeBuildStatus:
-          姝ｅ湪鍒涘缓鈥渃mTC_153c6.dir\\Debug\\cmTC_153c6.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
-          姝ｅ湪瀵光€渃mTC_153c6.dir\\Debug\\cmTC_153c6.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+          姝ｅ湪鍒涘缓鈥渃mTC_d4bd5.dir\\Debug\\cmTC_d4bd5.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+          姝ｅ湪瀵光€渃mTC_d4bd5.dir\\Debug\\cmTC_d4bd5.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
         ClCompile:
-          D:\\Microsoft Visual Studio\\2026\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_153c6.dir\\Debug\\\\" /Fd"cmTC_153c6.dir\\Debug\\vc145.pdb" /external:W1 /TP /errorReport:queue "D:\\Cmake\\share\\cmake-4.5\\Modules\\CMakeCXXCompilerABI.cpp"
+          D:\\Microsoft Visual Studio\\2026\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_d4bd5.dir\\Debug\\\\" /Fd"cmTC_d4bd5.dir\\Debug\\vc145.pdb" /external:W1 /TP /errorReport:queue "D:\\Cmake\\share\\cmake-4.5\\Modules\\CMakeCXXCompilerABI.cpp"
           Microsoft (R) C/C++ Optimizing Compiler Version 19.52.37032 for x64
           鐗堟潈鎵€鏈?C) Microsoft Corporation銆備繚鐣欐墍鏈夋潈鍒┿€?
-          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_153c6.dir\\Debug\\\\" /Fd"cmTC_153c6.dir\\Debug\\vc145.pdb" /external:W1 /TP /errorReport:queue "D:\\Cmake\\share\\cmake-4.5\\Modules\\CMakeCXXCompilerABI.cpp"
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_d4bd5.dir\\Debug\\\\" /Fd"cmTC_d4bd5.dir\\Debug\\vc145.pdb" /external:W1 /TP /errorReport:queue "D:\\Cmake\\share\\cmake-4.5\\Modules\\CMakeCXXCompilerABI.cpp"
           CMakeCXXCompilerABI.cpp
         Link:
-          D:\\Microsoft Visual Studio\\2026\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /OUT:"E:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-hil019\\Debug\\cmTC_153c6.exe" /INCREMENTAL /ILK:"cmTC_153c6.dir\\Debug\\cmTC_153c6.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-hil019/Debug/cmTC_153c6.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-hil019/Debug/cmTC_153c6.lib" /MACHINE:X64  /machine:x64 cmTC_153c6.dir\\Debug\\CMakeCXXCompilerABI.obj
-          cmTC_153c6.vcxproj -> E:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-hil019\\Debug\\cmTC_153c6.exe
+          D:\\Microsoft Visual Studio\\2026\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /OUT:"E:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-40v8tb\\Debug\\cmTC_d4bd5.exe" /INCREMENTAL /ILK:"cmTC_d4bd5.dir\\Debug\\cmTC_d4bd5.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-40v8tb/Debug/cmTC_d4bd5.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-40v8tb/Debug/cmTC_d4bd5.lib" /MACHINE:X64  /machine:x64 cmTC_d4bd5.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_d4bd5.vcxproj -> E:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-40v8tb\\Debug\\cmTC_d4bd5.exe
         FinalizeBuildStatus:
-          姝ｅ湪鍒犻櫎鏂囦欢鈥渃mTC_153c6.dir\\Debug\\cmTC_153c6.tlog\\unsuccessfulbuild鈥濄€?
-          姝ｅ湪瀵光€渃mTC_153c6.dir\\Debug\\cmTC_153c6.tlog\\cmTC_153c6.lastbuildstate鈥濇墽琛?Touch 浠诲姟銆?
-        宸插畬鎴愮敓鎴愰」鐩€淓:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-hil019\\cmTC_153c6.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
+          姝ｅ湪鍒犻櫎鏂囦欢鈥渃mTC_d4bd5.dir\\Debug\\cmTC_d4bd5.tlog\\unsuccessfulbuild鈥濄€?
+          姝ｅ湪瀵光€渃mTC_d4bd5.dir\\Debug\\cmTC_d4bd5.tlog\\cmTC_d4bd5.lastbuildstate鈥濇墽琛?Touch 浠诲姟銆?
+        宸插畬鎴愮敓鎴愰」鐩€淓:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-40v8tb\\cmTC_d4bd5.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
         
         宸叉垚鍔熺敓鎴愩€?
             0 涓鍛?
             0 涓敊璇?
         
-        宸茬敤鏃堕棿 00:00:00.65
+        宸茬敤鏃堕棿 00:00:00.80
         
       exitCode: 0
   -
@@ -1605,7 +1605,7 @@ events:
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
-        link line: [  D:\\Microsoft Visual Studio\\2026\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /OUT:"E:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-hil019\\Debug\\cmTC_153c6.exe" /INCREMENTAL /ILK:"cmTC_153c6.dir\\Debug\\cmTC_153c6.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-hil019/Debug/cmTC_153c6.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-hil019/Debug/cmTC_153c6.lib" /MACHINE:X64  /machine:x64 cmTC_153c6.dir\\Debug\\CMakeCXXCompilerABI.obj] ==> linker [D:\\Microsoft Visual Studio\\2026\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe]
+        link line: [  D:\\Microsoft Visual Studio\\2026\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe /OUT:"E:\\WorkSpace\\Coding\\CppGames\\build_Debug\\CMakeFiles\\CMakeScratch\\TryCompile-40v8tb\\Debug\\cmTC_d4bd5.exe" /INCREMENTAL /ILK:"cmTC_d4bd5.dir\\Debug\\cmTC_d4bd5.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-40v8tb/Debug/cmTC_d4bd5.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"E:/WorkSpace/Coding/CppGames/build_Debug/CMakeFiles/CMakeScratch/TryCompile-40v8tb/Debug/cmTC_d4bd5.lib" /MACHINE:X64  /machine:x64 cmTC_d4bd5.dir\\Debug\\CMakeCXXCompilerABI.obj] ==> linker [D:\\Microsoft Visual Studio\\2026\\VC\\Tools\\MSVC\\14.52.37025\\bin\\HostX64\\x64\\link.exe]
         linker tool for 'CXX': D:/Microsoft Visual Studio/2026/VC/Tools/MSVC/14.52.37025/bin/HostX64/x64/link.exe 
         implicit libs: []
         implicit objs: []

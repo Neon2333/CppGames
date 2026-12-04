@@ -55,4 +55,9 @@ inline bool GetBit(uint8_t value, uint8_t index)
     return index < 8 && (value >> (7-index)) & 0x1u;
 }
 
+inline bool GetBit(uint16_t value, uint8_t index) 
+{
+    return index < 16 && (value >> (15-index)) & 0x1u;
+}
+
 #endif
