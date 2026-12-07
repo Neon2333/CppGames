@@ -8,6 +8,11 @@
 #include <fstream>
 #include <iterator>
 #include <assert.h>
+#include <filesystem>
+
+namespace fs=std::filesystem;
+fs::path GetCurrentPath();
+void Assert(bool exp, const std::string_view& asserMsg);
 
 inline std::optional<std::string> GetTimeStampLocal()
 {
@@ -50,12 +55,12 @@ inline std::optional<std::string> ReadTextFile(const std::string& path)
     return content;
 }
 
-inline bool GetBit(uint8_t value, uint8_t index) 
+inline bool IsBit1(uint8_t value, uint8_t index) 
 {
     return index < 8 && (value >> (7-index)) & 0x1u;
 }
 
-inline bool GetBit(uint16_t value, uint8_t index) 
+inline bool IsBit1(uint16_t value, uint8_t index) 
 {
     return index < 16 && (value >> (15-index)) & 0x1u;
 }

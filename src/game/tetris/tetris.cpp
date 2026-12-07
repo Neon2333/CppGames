@@ -1,119 +1,117 @@
 #include "tetris.hpp"
 #include <raylib.h>
-#include "assets.hpp"
-#include "render.hpp"
 #include <assert.h>
 #include <iostream>
 #include "config.hpp"
-#include "collision.hpp"
+#include "assets.hpp"
 #include "grid.hpp"
+#include "render.hpp"
 
-extern std::vector<bool> gridsCollision;
+std::unordered_map<KeyboardKey,int> Dir 
+{
+    {KEY_W,0},
+    {KEY_A,1},
+    {KEY_D,2},
+    {KEY_S,3},
+};
 
-// std::unordered_map<KeyboardKey,int> mapKeyShape
-// {
-// };
 
+void InitTetris()
+{
+   Grid::InitGrid(configTetris::WINDOW_HEIGHT_GRID_COUNT, configTetris::WINDOW_WIDTH_GRID_COUNT, configTetris::GRIDSIZE);
+   auto grid = Grid::GetInstance();
+}
 
 void TetrisMainLoop()
 {
    SetTargetFPS(configTetris::FPS);
-   InitWindow(configTetris::WINDOW_WIDTH, configTetris::WINDOW_HEIGHT, "CppGames");
+   const int windowWidth = configTetris::WINDOW_WIDTH_GRID_COUNT*configTetris::GRIDSIZE;
+   const int windowHeight = configTetris::WINDOW_HEIGHT_GRID_COUNT*configTetris::GRIDSIZE;
+   InitWindow(windowWidth, windowHeight, "CppGames");
    
-   int shapeIndex=0;
-   Vector2 pos{400.0f, 0.0f};
+   Vector2 startPos{configTetris::STARTPOSX, configTetris::STARTPOSY};
+   Vector2 posTmp{0.0f, 0.0f};
 
-   float posYTmp=0.0f;
-   float posXTmp=0.0f;
+   Shape shape{startPos, Shape::ShapeType::T, 0};
 
    while(!WindowShouldClose())
    {
       BeginDrawing();
       ClearBackground(WHITE); 
-
-
-
-      DrawFPS(configTetris::WINDOW_WIDTH-100, configTetris::WINDOW_HEIGHT-100);
-      // auto keyTmp = mapKey2Shape[(KeyboardKey)GetKeyPressed()];
+      DrawFPS(windowWidth-100, windowHeight-100);
 
       
       
 
       /*
-       * 控制移动
+       * moving control 
        */
       switch(GetKeyPressed())
       {
-         case KEY_W:
-            shapeIndex=(shapeIndex + 1)%5;
+         case KEY_W://rotate
+            shape.TryRotate90();
             break;
          case KEY_S:
             configTetris::dropVelocity*=20;
             break;
          default:
             break;
-      }
-      posYTmp+=configTetris::DELTA*configTetris::dropVelocity;
-      if(posYTmp>=configTetris::GRIDSIZE)
-      {
-         pos.y+=configTetris::GRIDSIZE;
-         posYTmp=0.0f;
-      }
-      if(pos.y > configTetris::WINDOW_WIDTH)
-         pos.y=0;
-
+      } 
 
       if(IsKeyDown((int)KEY_A))
       {
-         posXTmp+=configTetris::DELTA*configTetris::moveVelocity;
-         if(posXTmp>=configTetris::GRIDSIZE)
+         posTmp.x+=configTetris::DELTA*configTetris::moveVelocity;
+         if(posTmp.x>=configTetris::GRIDSIZE)
          {
-            pos.x-=configTetris::GRIDSIZE;
-            posXTmp=0.0f;
+            // pos.x-=configTetris::GRIDSIZE;
+            shape.TryStep(Grid::GetInstance(), 0);
+            posTmp.x=0.0f;
          }
       }
       else if(IsKeyDown((int)KEY_D))
       {
-         posXTmp+=configTetris::DELTA*configTetris::moveVelocity;
-         if(posXTmp>=configTetris::GRIDSIZE)
+         posTmp.x+=configTetris::DELTA*configTetris::moveVelocity;
+         if(posTmp.x>=configTetris::GRIDSIZE)
          {
-            pos.x+=configTetris::GRIDSIZE;
-            posXTmp=0.0f;
+            // pos.x+=configTetris::GRIDSIZE;
+            shape.TryStep(Grid::GetInstance(), 1);
+            posTmp.x=0.0f;
          }
       }
-      if(pos.x<0)
-      {
-         pos.x = 0;
-      }
-      else if(pos.x>configTetris::WINDOW_WIDTH-2*configTetris::GRIDSIZE)
-      {
-         pos.x = configTetris::WINDOW_WIDTH-2*configTetris::GRIDSIZE;
-      }
-
-
-      /*
-      * 渲染图形 
-      */
-      Render render;
-      // render.RenderGrid(WINDOW_WIDTH, WINDOW_HEIGHT, GRIDSIZE, GRAY);
-      render.RenderShape(pos, shapes.at(shapeIndex), configTetris::GRIDSIZE, BLUE);
-      render.RenderGrid(Grid::GetInstance(), BLACK);
-
       
 
-      /*
-       * 碰撞检测
-       */
-      InitCollision();
-      auto grids = Grid::GetInstance().GetGrids();
-      for(int i=0;i<configTetris::rowCount*configTetris::colCount;++i)
+      // if(pos.x<0)
+      // {
+      //    pos.x = 0;
+      // }
+      // else if(pos.x>windowWidth-2*configTetris::GRIDSIZE)
+      // {
+      //    pos.x = windowWidth-2*configTetris::GRIDSIZE;
+      // }
+      posTmp.y+=configTetris::DELTA*configTetris::dropVelocity;
+      if(posTmp.y>=configTetris::GRIDSIZE)
       {
-         if(gridsCollision.at(i))
-         {
-            auto [posGrid, status] = grids.at(i);
-            DrawRectangle(posGrid.x, posGrid.y, configTetris::GRIDSIZE, configTetris::GRIDSIZE, LIGHTGRAY);
-         }
+         // pos.y+=configTetris::GRIDSIZE;
+         shape.TryStep(Grid::GetInstance(), 2);
+         posTmp.y=0.0f;
       }
+      // if(pos.y > windowHeight)
+      // {
+      //    pos.y=0.0f;
+      //    shape.TryMove(Grid::GetInstance(), pos);
+      // }
+
+
+
+
+      /*
+      *  render
+      */
+      Render render;
+      render.RenderGrid(Grid::GetInstance(), PINK);
+      render.RenderShape(shape, configTetris::GRIDSIZE, BLUE);
+
+
 
       EndDrawing();
       //事件注册

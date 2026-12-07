@@ -6,7 +6,6 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 set(RAYLIB_DIR ${CMAKE_CURRENT_SOURCE_DIR}/3rdParty/raylib_msvc16)
 
-# 添加可执行文件
 add_executable(${PROJECT_NAME} ./src/main.cpp)
 
 target_sources(${PROJECT_NAME} PRIVATE
@@ -14,7 +13,9 @@ target_sources(${PROJECT_NAME} PRIVATE
     3rdParty/spdlog/include/spdlog/spdlog.h
 
     src/common/logger.hpp
+    src/common/logger.cpp
     src/common/utils.hpp
+    src/common/utils.cpp
 
     src/game/tetris/tetris.hpp
     src/game/tetris/tetris.cpp

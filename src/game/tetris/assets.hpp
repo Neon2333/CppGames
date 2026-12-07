@@ -1,38 +1,167 @@
 #ifndef ASSETS_HPP
 #define ASSETS_HPP
+
+
+#include <raylib.h>
+#include "grid.hpp"
+#include <assert.h>
+#include <unordered_map>
 #include <array>
+#include "./common/utils.hpp"
 
-#define ELEMENT_VERTICAL_WIDTH 2
-#define ELEMENT_VERTICAL_HEIGHT 3 
-#define ELEMENT_HORIZONTAL_WIDTH 3
-#define ELEMENT_HORIZONTAL_HEIGHT 2
 
-// inline const std::array<uint8_t,5> shapes
-// {
-//     // {1, 1, 0, 1, 0, 1, 1, 0},
-//     // {0, 0, 1, 1, 1, 1, 1, 0},
-//     // {0, 1, 0, 1, 1, 1, 0, 0},
-//     // {0, 1, 0, 1, 0, 1, 1, 0},
-//     // {0, 1, 1, 1, 1, 0, 1, 0}
-//     0xD6,
-//     0x3E,
-//     0x5C,
-//     0x56,
-//     0x7A
-// };
+class Grid;
 
-inline const std::array<uint16_t,5> shapes
+class Shape
 {
-    // {1100010001000000}
-    // {1100011000000000}
-    // {0100111000000000}
-    // {1000100010001000}
-    // {1100001100000000}
-    0xC440,
-    0xCC00,
-    0x4E00,
-    0x8888,
-    0xC600
-};
+public:
+    enum class ShapeType
+    {
+        L=0,
+        O,
+        T,
+        I,
+        Z
+    };
 
+    Shape()=default;
+
+    Shape(Vector2 pos, ShapeType type, int rotationAngle):
+        type_(type),
+        rotationAngle_(rotationAngle%360),
+        pos_(pos)
+    {
+        for(int i=0;i<(rotationAngle_)/90;++i)
+        {
+            TryRotate90();
+        }
+        shape_ = shapes_.at(type_).at(rotationAngle_/90);
+    }
+
+    ~Shape(){}
+
+    std::optional<bool> Collided(const Grid& grid)
+    {
+        // check horizontal collision and reach bottom
+        // if(pos_.x<0 || pos_.x>grid.GetGridWidth()-4*grid.GetGridSize() || pos_.y > grid.GetGridHeight())
+        //     return true;
+
+        if(!grid.GetGridIndex(pos_).has_value())    //0网格坐标超出屏幕，和屏幕边框发生了碰撞
+            return true;
+
+        const int topLeftGridIndex = grid.GetGridIndex(pos_).value();
+        // traverse 4*4 matrix
+        for(int i=0;i<4;++i)
+        {
+            for(int j=0;j<4;++j)
+            {
+                int indexInShape = i*4+j;
+                if(IsBit1(GetShape(), indexInShape))
+                {
+                    // window border collision
+                    Vector2 gridPos = {pos_.x+j*grid.GetGridSize(), pos_.y+i*grid.GetGridSize()};
+                    if(gridPos.x < 0 || gridPos.x >= grid.GetGridWidth() 
+                    || gridPos.y >= grid.GetGridHeight())
+                    {
+                            std::cout<<"border collision..\n";
+                            return true;
+                    }
+                    // block sollision
+                    auto gridStatus = grid.GetGridStatus(topLeftGridIndex+indexInShape);
+                    if(!gridStatus.has_value())
+                        return std::nullopt;
+                    if(gridStatus.value())
+                    {
+                        return true;
+                    }
+                }
+            }
+        }
+        return false;
+    }
+
+    bool TryRotate90()
+    {
+        SetRotationAngle(rotationAngle_+90);
+        shape_ = shapes_.at(type_).at((rotationAngle_)/90);
+        return true;
+    }
+
+    bool TryStep(const Grid& grid, int dir)
+    {
+        Vector2 posTmp{pos_};
+        
+        switch(dir)
+        {
+        case 0: //left
+            pos_.x-=grid.GetGridSize();
+            break;
+        case 1: //right
+            pos_.x+=grid.GetGridSize();
+            break;
+        case 2: //down
+            pos_.y+=grid.GetGridSize();
+            break;
+        default:
+            assert(false);
+        }
+
+
+        auto collided = Collided(grid);
+        if(collided.has_value() && collided.value()) 
+        {
+            std::cout<<"collision.."<<" pos_=("<<pos_.x<<","<<pos_.y<<")--->("<<posTmp.x<<","<<posTmp.y<<")\n";
+            pos_=posTmp;
+            return false;
+        }
+
+
+        return true;
+    }
+public:
+    ShapeType GetType() const { return type_; }
+    Vector2 GetPos() const { return pos_; }
+    int GetRotateAngle() const { return rotationAngle_; }
+    uint16_t GetShape() const 
+    {
+        return shapes_.at(type_).at(rotationAngle_/90);
+    }
+
+    // std::optional<int> ToGridIndex(const int indexInShape, const Grid& grid)
+    // {
+    //     if(indexInShape<0 || indexInShape>15)
+    //         return std::nullopt;
+
+    //     auto leftTopIndexInGrids = grid.GetGridIndex(pos_);  
+    //     if(!leftTopIndexInGrids.has_value())
+    //         return std::nullopt;
+    //     int rowCInShape = indexInShape / 4;
+    //     int colCInShape = indexInShape % 4;
+    //     std::cout<<"ToGridIndex:    "<<"posX="<<pos_.x<<", posY="<<pos_.y<<", rowCInShape="<<rowCInShape
+    //     <<", colCInShape="<<colCInShape<<std::endl;
+    //     return leftTopIndexInGrids.value()+rowCInShape*grid.GetColCount()+colCInShape;
+    // }
+    
+private:
+    void SetRotationAngle(int angle)
+    {
+        rotationAngle_=angle;
+        rotationAngle_%=360;
+    }
+private:
+    ShapeType type_{ShapeType::L};
+    Vector2 pos_{0.0f,0.0f};
+    int rotationAngle_{0};
+    uint16_t shape_{0xC440};
+
+    const std::unordered_map<ShapeType,std::array<uint16_t,4>> shapes_
+    {
+        {ShapeType::L, {0xC440, 0xE800, 0x88C0, 0x02E0}},
+        {ShapeType::O, {0xCC00, 0xCC00, 0xCC00, 0xCC00}},
+        {ShapeType::T, {0x4E00, 0x4640, 0x0E40, 0x4C40}},
+        {ShapeType::I, {0x8888, 0x0F00, 0x2222, 0x00F0}},
+        {ShapeType::Z, {0xC600, 0x2640, 0x0C60, 0x4620}}
+    };
+
+};
 #endif // ASSETS_HPP

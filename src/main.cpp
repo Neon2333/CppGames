@@ -6,8 +6,9 @@ int main()
 {
     InitSpdlog();
 
-    LOG_INFO << "system initialize complete..\n";
+    LOGGER_INFO << "system initialize complete..\n";
 
+    InitTetris();
     TetrisMainLoop();
 
     return 0;

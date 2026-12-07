@@ -4,6 +4,12 @@
     <ClCompile Include="E:\WorkSpace\Coding\CppGames\src\main.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="E:\WorkSpace\Coding\CppGames\src\common\logger.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="E:\WorkSpace\Coding\CppGames\src\common\utils.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
     <ClCompile Include="E:\WorkSpace\Coding\CppGames\src\game\tetris\tetris.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>

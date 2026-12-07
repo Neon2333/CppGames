@@ -1,11 +1,12 @@
-#ifndef CONFIG_HPP
-#define CONFIG_HPP
-
-
-#include <filesystem>
+#include "utils.hpp"
 #include <windows.h>
+#include "logger.hpp"
 
-namespace fs=std::filesystem;
+void Assert(bool exp, const std::string_view& asserMsg)
+{
+    LOGGER_INFO << asserMsg;
+    assert(exp);
+}
 
 fs::path GetCurrentPath()
 {
@@ -14,6 +15,3 @@ fs::path GetCurrentPath()
     fs::path currentPath(buffer);
     return currentPath.parent_path();
 }
-
-
-#endif // CONFIG_HPP

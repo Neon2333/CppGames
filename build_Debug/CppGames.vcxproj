@@ -425,7 +425,9 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
     <ClInclude Include="E:\WorkSpace\Coding\CppGames\3rdParty\raylib_msvc16\include\raylib.h" />
     <ClInclude Include="E:\WorkSpace\Coding\CppGames\3rdParty\spdlog\include\spdlog\spdlog.h" />
     <ClInclude Include="E:\WorkSpace\Coding\CppGames\src\common\logger.hpp" />
+    <ClCompile Include="E:\WorkSpace\Coding\CppGames\src\common\logger.cpp" />
     <ClInclude Include="E:\WorkSpace\Coding\CppGames\src\common\utils.hpp" />
+    <ClCompile Include="E:\WorkSpace\Coding\CppGames\src\common\utils.cpp" />
     <ClInclude Include="E:\WorkSpace\Coding\CppGames\src\game\tetris\tetris.hpp" />
     <ClCompile Include="E:\WorkSpace\Coding\CppGames\src\game\tetris\tetris.cpp" />
     <ClInclude Include="E:\WorkSpace\Coding\CppGames\src\game\tetris\render.hpp" />
