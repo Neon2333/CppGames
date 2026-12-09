@@ -172,3 +172,1749 @@
 
 [2026-12-08 02:40:25.828] > [info] system initialize complete..
 
+[2026-12-09 02:18:22.614] > [info] system initialize complete..
+
+[2026-12-09 02:21:49.601] > [info] system initialize complete..
+
+[2026-12-09 02:22:12.867] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:22:13.867] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:22:14.867] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:22:15.867] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:22:16.867] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:22:17.867] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:22:18.868] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:22:19.878] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:22:20.878] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:22:21.878] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:26:52.517] > [info] system initialize complete..
+
+[2026-12-09 02:27:15.788] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:16.789] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:16.789] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:17.789] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:17.789] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:18.789] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:18.789] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:19.789] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:19.789] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:19.939] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:19.939] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:19.939] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:20.039] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:20.040] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:20.040] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:20.322] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:20.323] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:20.324] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:20.422] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:20.423] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:20.423] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:20.522] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:20.523] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:20.523] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:20.622] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:20.623] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:20.623] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:20.722] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:20.723] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:20.723] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:20.789] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:20.789] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:21.072] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:21.073] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:21.073] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:21.522] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:21.523] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:21.523] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:21.789] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:21.790] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:22.799] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:22.800] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:22.899] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:22.900] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:22.949] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:22.950] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:22.999] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.000] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.049] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.050] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.099] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.100] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.149] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.150] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.199] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.200] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.249] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.250] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.299] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.300] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.349] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.350] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.399] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.400] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.449] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.450] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.499] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.500] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.549] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.550] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.599] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.600] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.649] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.650] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.699] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.700] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.749] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.750] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.799] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.800] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.849] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.850] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.899] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.900] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.949] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.950] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:23.999] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.000] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.049] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.050] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.099] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.100] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.149] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.150] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.199] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.200] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.249] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.250] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.299] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.300] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.349] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.350] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.399] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.400] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.449] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.450] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.499] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.500] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.549] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.550] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.599] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.600] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.649] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.650] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.699] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.700] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.749] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.750] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.799] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.800] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.849] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.850] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.899] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.900] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.949] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.950] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:24.999] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.000] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.049] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.050] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.099] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.100] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.149] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.150] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.199] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.200] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.249] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.250] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.299] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.300] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.349] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.350] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.399] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.400] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.449] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.450] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.499] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.500] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.549] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.550] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.599] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.600] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.649] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.650] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.699] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.700] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.750] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.750] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.799] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.800] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.850] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.850] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.900] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.900] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.950] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.950] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:25.999] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.000] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.049] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.050] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.100] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.100] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.149] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.150] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.199] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.200] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.250] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.250] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.299] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.300] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.350] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.350] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.400] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.400] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.450] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.450] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.500] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.500] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.550] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.550] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.600] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.600] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.650] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.650] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.700] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.700] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.750] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.750] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.800] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.800] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.850] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.850] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.900] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.900] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.950] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:26.950] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.000] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.000] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.050] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.050] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.099] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.100] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.150] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.150] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.200] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.200] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.250] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.250] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.300] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.300] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.350] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.350] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.400] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.400] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.450] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.450] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.500] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.500] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.550] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.550] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.600] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.600] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.650] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.650] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.700] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.700] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.750] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.750] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.800] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.800] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.850] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.850] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.900] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.900] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.950] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:27.950] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.000] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.000] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.050] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.050] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.100] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.100] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.150] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.150] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.200] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.200] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.250] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.250] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.300] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.300] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.350] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.350] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.400] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.400] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.450] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.450] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.500] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.500] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.550] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.550] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.600] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.600] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.650] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.650] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.700] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.700] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.750] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.750] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.800] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.800] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.850] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.850] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.900] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.900] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.950] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:28.950] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.000] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.000] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.050] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.050] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.100] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.100] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.150] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.150] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.200] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.200] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.250] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.250] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.300] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.300] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.350] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.350] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.400] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.400] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.450] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.450] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.500] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.500] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.550] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.550] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.600] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.600] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.650] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.650] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.700] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.700] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.750] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.750] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.800] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.800] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.850] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.850] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.900] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.900] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.950] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:29.950] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:30.000] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:30.000] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:30.050] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:30.050] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:30.100] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:30.100] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:30.150] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:30.150] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:30.200] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:30.200] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:30.250] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:30.250] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:30.300] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:30.300] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:30.350] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:30.350] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:30.400] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:30.400] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:27:56.304] > [info] system initialize complete..
+
+[2026-12-09 02:28:01.516] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:01.566] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:01.567] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:01.616] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:01.617] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:01.667] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:01.667] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:01.716] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:01.717] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:01.767] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:01.767] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:01.817] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:01.817] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:01.867] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:01.867] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:01.916] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:01.917] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:01.966] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:01.967] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.017] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.017] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.066] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.067] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.116] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.117] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.167] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.167] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.217] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.217] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.267] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.267] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.317] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.317] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.367] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.367] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.417] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.417] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.467] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.467] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.517] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.517] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.567] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.567] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.617] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.617] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.667] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.667] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.717] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.717] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.767] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.767] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.817] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.865] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.900] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.901] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.950] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:02.951] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.000] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.001] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.050] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.051] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.100] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.101] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.150] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.151] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.200] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.201] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.250] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.251] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.300] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.301] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.350] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.351] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.400] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.401] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.450] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.451] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.500] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.501] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.550] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.551] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.600] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.601] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.650] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.651] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.700] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.701] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.750] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.751] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.800] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.801] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.850] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.851] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.900] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.901] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.950] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:03.951] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:04.000] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:04.001] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:04.050] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:04.051] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:04.100] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:04.101] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:04.150] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:04.151] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:04.200] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:04.201] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:04.250] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:04.251] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:04.300] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:04.301] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:04.350] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:04.351] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:04.400] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:04.401] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:04.450] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:04.451] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:04.500] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:04.501] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:04.550] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:04.551] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:04.600] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:04.601] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:04.650] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:04.651] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:50.832] > [info] system initialize complete..
+
+[2026-12-09 02:28:55.381] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:55.431] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:55.431] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:55.480] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:55.481] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:55.531] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:55.531] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:55.581] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:55.581] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:55.631] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:55.631] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:55.681] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:55.681] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:55.731] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:55.731] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:55.781] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:55.781] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:55.831] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:55.831] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:55.881] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:55.881] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:55.931] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:55.931] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:55.981] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:55.981] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.031] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.031] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.081] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.082] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.131] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.131] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.181] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.181] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.231] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.231] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.281] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.281] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.331] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.331] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.381] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.382] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.431] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.431] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.481] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.481] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.531] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.532] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.581] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.581] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.631] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.631] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.681] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.707] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.742] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.743] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.792] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.793] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.842] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.843] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.892] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.893] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.942] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.943] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.992] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:56.993] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.043] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.043] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.092] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.093] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.142] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.143] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.193] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.193] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.242] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.243] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.293] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.293] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.345] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.345] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.393] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.393] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.442] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.443] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.493] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.493] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.543] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.543] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.593] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.593] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.643] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.643] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.693] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.693] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.743] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.743] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.793] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.793] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.843] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.843] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.893] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.893] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.943] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.944] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.993] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:57.993] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:58.043] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:58.043] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:58.094] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:58.094] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:58.143] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:58.143] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:58.193] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:58.193] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:58.243] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:58.243] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:58.293] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:58.293] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:58.343] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:58.343] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:58.393] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:58.393] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:58.443] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:58.443] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:58.493] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:58.493] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:58.543] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:58.543] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:58.593] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:58.593] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:58.643] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:58.643] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:58.693] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:58.693] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:58.743] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 02:28:58.743] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:07:31.889] > [info] system initialize complete..
+
+[2026-12-09 14:07:55.525] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:07:55.525] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:07:55.525] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:07:55.525] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:08:17.526] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:08:17.527] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:08:17.527] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:08:17.527] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:08:38.527] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:08:38.527] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:08:38.527] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:08:38.527] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:08:58.527] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:08:58.528] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:08:58.528] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:08:58.528] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:09:10.108] > [info] system initialize complete..
+
+[2026-12-09 14:09:14.143] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:09:14.144] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:09:14.144] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:09:14.144] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:09:15.243] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:09:15.243] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:09:15.244] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:09:15.244] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:09:16.342] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:09:16.343] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:09:16.343] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:09:16.344] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:09:17.443] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:09:17.443] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:09:17.443] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:09:17.444] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:09:18.543] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:09:18.543] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:09:18.544] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:09:18.544] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:09:19.593] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:09:19.594] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:09:19.594] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:09:19.594] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:09:20.643] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:09:20.644] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:09:20.644] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 14:09:20.644] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:44:55.616] > [info] system initialize complete..
+
+[2026-12-09 16:49:15.253] > [info] system initialize complete..
+
+[2026-12-09 16:49:21.555] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:21.555] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:21.555] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:21.556] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:21.655] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:21.655] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:21.655] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:21.656] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:21.754] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:21.754] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:21.755] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:21.755] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:21.854] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:21.854] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:21.854] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:21.855] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:21.954] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:21.954] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:21.955] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:21.955] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.055] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.055] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.055] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.056] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.154] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.155] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.155] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.155] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.254] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.254] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.255] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.255] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.354] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.355] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.355] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.355] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.455] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.455] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.455] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.455] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.554] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.555] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.555] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.555] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.654] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.654] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.655] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.655] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.754] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.755] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.755] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.755] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.877] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.877] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.878] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.878] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.977] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.977] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.977] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:22.978] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.077] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.077] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.077] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.077] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.177] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.177] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.177] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.178] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.277] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.278] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.278] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.278] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.377] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.378] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.378] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.378] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.477] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.478] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.478] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.478] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.577] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.578] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.578] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.578] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.677] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.677] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.677] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.678] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.777] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.777] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.777] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.777] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.877] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.878] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.878] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.878] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.977] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.977] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.977] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:23.978] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.077] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.078] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.078] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.078] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.177] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.177] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.177] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.177] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.277] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.278] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.278] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.278] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.377] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.378] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.378] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.378] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.477] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.477] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.478] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.478] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.578] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.578] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.578] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.578] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.677] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.677] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.677] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.678] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.777] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.777] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.777] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.778] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.877] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.877] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.878] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.977] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.977] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:24.978] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:25.077] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:25.077] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:25.077] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:25.177] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:25.177] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:25.178] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:25.277] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:25.277] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:25.278] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:25.377] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:25.377] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:25.377] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:25.477] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:25.478] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:25.478] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:25.578] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:25.578] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:25.578] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:25.677] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:25.678] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:25.678] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:25.777] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:25.778] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:25.778] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:25.877] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:25.877] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:25.878] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:25.977] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:25.978] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:25.978] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:26.077] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:26.077] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:26.077] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:26.177] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:26.177] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:26.177] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:26.277] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:26.278] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:26.278] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:26.377] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:26.377] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:26.378] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:26.477] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:26.478] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:26.478] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:26.577] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:26.577] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:26.577] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:26.677] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:26.678] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:26.678] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:26.777] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:26.777] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:26.778] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:26.877] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:26.878] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:26.878] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:26.977] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:26.978] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:26.978] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:27.077] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:27.077] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:27.077] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:27.177] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:27.178] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:27.178] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:27.277] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:27.277] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:27.278] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:27.378] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:27.378] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:27.378] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:27.477] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:27.478] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:27.478] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:27.577] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:27.577] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:27.577] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:27.678] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:27.678] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:27.678] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:27.778] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:27.778] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:27.778] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:27.878] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:27.878] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:27.878] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:27.978] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:27.979] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:27.979] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:28.078] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:28.078] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:28.078] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:28.178] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:28.178] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:28.178] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:28.278] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:28.278] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:28.278] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:28.377] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:28.377] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:28.378] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:28.477] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:28.478] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:28.478] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:28.577] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:28.577] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:28.578] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:28.677] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:28.678] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:28.678] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:28.777] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:28.777] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 16:49:28.778] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:02:53.449] > [info] system initialize complete..
+
+[2026-12-09 17:03:02.992] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:03:02.993] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:03:02.993] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:03:02.993] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:03:05.192] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:03:05.193] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:03:05.193] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:03:05.193] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:03:07.392] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:03:07.392] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:03:07.392] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:03:07.393] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:03:09.592] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:03:09.592] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:03:09.592] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:03:09.593] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:05:53.591] > [info] system initialize complete..
+
+[2026-12-09 17:06:02.990] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:06:02.990] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:06:02.991] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:06:02.991] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:06:09.274] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:06:09.274] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:06:09.274] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:06:09.274] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:06:15.424] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:06:15.424] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:06:15.425] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:06:15.425] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:35:05.986] > [info] system initialize complete..
+
+[2026-12-09 17:35:17.578] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:35:17.579] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:35:17.579] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:35:17.579] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:36:38.377] > [info] system initialize complete..
+
+[2026-12-09 17:36:43.764] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:36:43.765] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:36:43.765] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:36:43.765] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:36:47.914] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:36:47.915] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:36:47.915] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:36:47.915] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:36:54.215] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:36:54.216] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:36:54.216] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:36:54.216] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:38:54.488] > [info] system initialize complete..
+
+[2026-12-09 17:39:00.350] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:39:00.350] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:39:00.351] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:39:00.351] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:41:04.232] > [info] system initialize complete..
+
+[2026-12-09 17:41:09.526] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:41:09.527] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:41:09.527] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:41:09.527] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:41:12.977] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:41:12.977] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:41:12.977] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:41:12.977] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:41:24.694] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:41:24.694] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:41:24.695] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:41:24.695] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:56:08.169] > [info] system initialize complete..
+
+[2026-12-09 17:56:15.160] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:56:15.161] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:56:15.161] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:56:15.161] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:56:25.027] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:56:25.028] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:56:25.028] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 17:56:25.028] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:10:20.935] > [info] system initialize complete..
+
+[2026-12-09 18:11:16.320] > [info] system initialize complete..
+
+[2026-12-09 18:12:00.173] > [info] system initialize complete..
+
+[2026-12-09 18:12:22.475] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:12:22.476] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:12:22.476] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:12:22.476] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:12:54.831] > [info] system initialize complete..
+
+[2026-12-09 18:13:15.998] > [info] system initialize complete..
+
+[2026-12-09 18:13:38.150] > [info] system initialize complete..
+
+[2026-12-09 18:14:00.492] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:14:00.492] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:14:00.492] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:14:00.493] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:14:14.245] > [info] system initialize complete..
+
+[2026-12-09 18:16:39.557] > [info] system initialize complete..
+
+[2026-12-09 18:17:04.594] > [info] system initialize complete..
+
+[2026-12-09 18:17:35.545] > [info] system initialize complete..
+
+[2026-12-09 18:17:41.915] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:17:41.915] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:17:41.915] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:17:41.916] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:17:48.266] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:17:48.266] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:17:48.266] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:17:48.266] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:17:53.365] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:17:53.365] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:17:53.366] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:17:53.366] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:17:59.715] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:17:59.715] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:17:59.716] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:17:59.716] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:18:05.332] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:18:05.332] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:18:05.333] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:18:05.333] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:18:26.342] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:18:26.342] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:18:26.342] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:18:26.342] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:18:43.946] > [info] system initialize complete..
+
+[2026-12-09 18:19:00.734] > [info] system initialize complete..
+
+[2026-12-09 18:20:13.956] > [info] system initialize complete..
+
+[2026-12-09 18:20:18.471] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:18.472] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:18.472] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:18.472] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:18.854] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:18.854] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:18.855] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:18.855] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:19.221] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:19.221] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:19.221] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:19.221] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:19.571] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:19.572] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:19.572] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:19.572] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:19.904] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:19.905] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:19.905] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:19.905] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:20.222] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:20.222] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:20.223] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:20.223] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:20.522] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:20.522] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:20.522] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:20.522] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:20.805] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:20.805] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:20.805] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:20.806] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:21.072] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:21.072] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:21.072] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:21.073] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:21.321] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:21.322] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:21.322] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:21.322] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:21.555] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:21.555] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:21.555] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:21.556] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:21.771] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:21.772] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:21.772] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:21.773] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:21.971] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:21.972] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:21.972] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:21.972] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:22.162] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:22.162] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:22.162] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 18:20:22.163] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:05:34.074] > [info] system initialize complete..
+
+[2026-12-09 21:05:41.535] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:05:41.535] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:05:41.535] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:05:41.536] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:05:52.923] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:05:52.924] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:05:52.924] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:05:52.924] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:06:06.020] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:06:06.020] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:06:06.020] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:06:06.021] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:06:37.385] > [info] system initialize complete..
+
+[2026-12-09 21:06:59.660] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:06:59.660] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:06:59.660] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:06:59.660] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:10:30.026] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:10:30.026] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:10:30.026] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:10:30.026] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:43:50.453] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:43:50.453] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:43:50.454] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:43:50.454] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:59:30.549] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:59:30.550] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:59:30.550] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:59:30.550] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:59:32.750] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:59:32.750] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:59:32.750] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:59:32.750] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:59:44.200] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:59:44.200] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:59:44.200] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:59:44.200] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:59:47.766] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:59:47.767] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:59:47.767] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:59:47.767] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:59:51.633] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:59:51.633] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:59:51.634] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:59:51.634] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:59:55.884] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:59:55.884] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:59:55.884] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 21:59:55.884] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:01.350] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:01.350] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:01.350] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:01.350] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:10.816] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:10.817] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:10.817] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:10.817] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:16.367] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:16.367] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:16.367] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:16.367] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:19.883] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:19.884] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:19.884] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:19.884] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:24.567] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:24.567] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:24.568] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:24.568] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:28.334] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:28.334] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:28.334] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:28.335] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:32.950] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:32.951] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:32.951] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:32.951] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:37.267] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:37.268] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:37.268] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:37.268] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:39.951] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:39.951] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:39.951] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:39.952] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:43.167] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:43.168] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:43.168] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:43.168] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:46.818] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:46.818] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:46.818] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:46.819] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:55.851] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:55.852] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:55.852] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:00:55.852] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:01:03.185] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:01:03.185] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:01:03.185] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:01:03.185] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:01:09.986] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:01:09.986] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:01:09.986] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:01:09.986] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:01:12.719] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:01:12.720] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:01:12.720] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:01:12.720] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:01:18.920] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:01:18.920] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:01:18.920] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:01:18.920] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:01:22.369] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:01:22.370] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:01:22.370] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:01:22.370] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:41:21.513] > [info] system initialize complete..
+
+[2026-12-09 22:41:26.332] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:41:26.333] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:41:26.333] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:41:26.333] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:41:28.532] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:41:28.533] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:41:28.533] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:41:28.533] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:41:32.516] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:41:32.517] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:41:32.517] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:41:32.517] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:54:20.144] > [info] system initialize complete..
+
+[2026-12-09 22:54:25.719] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:54:25.719] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:54:25.720] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:54:25.720] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:54:29.669] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:54:29.669] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:54:29.670] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:54:29.670] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:54:33.636] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:54:33.637] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:54:33.637] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:54:33.637] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:54:53.982] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:54:53.982] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:54:53.982] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:54:53.982] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:54:58.932] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:54:58.933] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:54:58.933] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:54:58.933] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:55:01.233] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:55:01.233] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:55:01.234] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 22:55:01.234] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:08:25.515] > [info] system initialize complete..
+
+[2026-12-09 23:08:40.977] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:08:40.977] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:08:40.978] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:08:40.978] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:08:44.611] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:08:44.611] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:08:44.611] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:08:44.612] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:08:49.694] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:08:49.695] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:08:49.695] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:08:49.695] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:08:54.128] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:08:54.128] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:08:54.128] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:08:54.129] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:08:58.541] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:08:58.541] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:08:58.541] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:08:58.542] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:02.041] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:02.041] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:02.042] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:02.042] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:05.141] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:05.141] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:05.141] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:05.142] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:08.708] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:08.708] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:08.708] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:08.709] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:10.375] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:10.375] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:10.375] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:10.376] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:16.208] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:16.208] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:16.208] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:16.209] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:19.391] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:19.391] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:19.392] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:19.392] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:23.374] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:23.375] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:23.375] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:23.375] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:28.476] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:28.476] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:28.476] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:28.477] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:33.609] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:33.609] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:33.609] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:33.610] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:38.043] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:38.043] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:38.044] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:38.044] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:43.410] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:43.410] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:43.410] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:43.411] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:46.860] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:46.860] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:46.860] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:46.860] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:52.879] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:52.879] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:52.880] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:52.880] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:58.080] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:58.081] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:58.081] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:09:58.081] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:10:08.780] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:10:08.780] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:10:08.781] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:10:08.781] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:10:15.197] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:10:15.198] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:10:15.198] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:10:15.198] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:10:31.198] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:10:31.199] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:10:31.199] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:10:31.199] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:10:35.832] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:10:35.832] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:10:35.832] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:10:35.833] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:11:10.009] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:11:10.010] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:11:10.010] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:11:10.011] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:11:38.008] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:11:38.009] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:11:38.009] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:11:38.009] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:11:51.564] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:11:51.564] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:11:51.564] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:11:51.565] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:02.215] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:02.215] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:02.215] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:02.216] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:06.415] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:06.415] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:06.415] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:06.416] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:11.632] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:11.632] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:11.633] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:11.633] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:15.432] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:15.432] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:15.432] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:15.433] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:22.716] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:22.716] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:22.716] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:22.717] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:25.767] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:25.767] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:25.767] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:25.767] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:31.716] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:31.717] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:31.717] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:31.717] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:46.717] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:46.718] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:46.718] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:46.718] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:55.717] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:55.718] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:55.718] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:12:55.718] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:13:01.435] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:13:01.435] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:13:01.435] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:13:01.435] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:13:05.069] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:13:05.069] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:13:05.069] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:13:05.069] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:13:09.935] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:13:09.936] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:13:09.936] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:13:09.936] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:13:11.752] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:13:11.752] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:13:11.752] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:13:11.753] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:13:15.752] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:13:15.752] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:13:15.753] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:13:15.753] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:13:19.102] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:13:19.103] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:13:19.103] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:13:19.103] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:13:24.252] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:13:24.253] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:13:24.253] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:13:24.253] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:13:28.953] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:13:28.954] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:13:28.954] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:13:28.954] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:59:16.719] > [info] system initialize complete..
+
+[2026-12-09 23:59:22.486] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:59:22.487] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:59:22.487] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:59:22.487] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:59:23.422] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:59:23.423] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:59:23.423] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:59:23.423] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:59:24.289] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:59:24.289] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:59:24.289] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:59:24.289] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:59:25.372] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:59:25.372] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:59:25.372] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-09 23:59:25.372] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:00:48.371] > [info] system initialize complete..
+
+[2026-12-10 00:00:51.808] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:00:51.808] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:00:51.809] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:00:51.809] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:00:52.924] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:00:52.925] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:00:52.925] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:00:52.925] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:00:53.958] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:00:53.958] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:00:53.958] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:00:53.958] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:00:54.841] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:00:54.841] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:00:54.841] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:00:54.842] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:00:55.758] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:00:55.758] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:00:55.758] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:00:55.758] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:00:56.624] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:00:56.624] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:00:56.625] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:00:56.625] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:07:08.112] > [info] system initialize complete..
+
+[2026-12-10 00:07:10.207] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:07:10.207] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:07:10.207] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:07:10.207] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:07:12.557] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:07:12.557] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:07:12.557] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:07:12.557] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:07:41.368] > [info] system initialize complete..
+
+[2026-12-10 00:08:01.337] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:08:01.337] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:08:01.338] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:08:01.338] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:08:04.004] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:08:04.004] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:08:04.004] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:08:04.005] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:09:29.836] > [info] system initialize complete..
+
+[2026-12-10 00:09:35.200] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:09:35.200] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:09:35.200] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:09:35.200] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:09:38.283] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:09:38.283] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:09:38.283] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:09:38.284] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:09:42.233] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:09:42.233] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:09:42.234] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:09:42.234] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:09:46.184] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:09:46.184] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:09:46.184] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:09:46.184] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:09:50.250] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:09:50.250] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:09:50.251] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:09:50.251] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:09:54.250] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:09:54.251] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:09:54.251] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:09:54.251] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:09:57.867] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:09:57.867] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:09:57.867] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:09:57.868] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:10:10.179] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:10:10.179] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:10:10.179] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:10:10.179] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:10:13.779] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:10:13.780] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:10:13.780] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:10:13.780] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:10:15.945] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:10:15.946] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:10:15.946] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:10:15.946] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:10:18.629] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:10:18.629] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:10:18.630] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:10:18.630] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:10:29.630] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:10:29.630] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:10:29.630] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:10:29.630] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:10:38.630] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:10:38.630] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:10:38.631] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:10:38.631] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 00:14:13.803] > [info] system initialize complete..
+
+[2026-12-10 00:36:54.702] > [info] system initialize complete..
+
+[2026-12-10 00:57:09.634] > [info] system initialize complete..
+
+[2026-12-10 01:00:23.083] > [info] system initialize complete..
+
+[2026-12-10 01:03:40.429] > [info] system initialize complete..
+
+[2026-12-10 01:03:58.769] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:03:58.770] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:03:58.770] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:03:58.770] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:04:14.779] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:04:14.779] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:04:14.780] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:04:14.780] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:04:26.779] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:04:26.780] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:04:26.780] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:04:26.780] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:04:34.780] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:04:34.781] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:04:34.781] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:04:34.781] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:04:41.780] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:04:41.781] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:04:41.781] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:04:41.781] > [info] [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:05:47.980][info]   > system initialize complete..
+
+[2026-12-10 01:05:56.853][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:05:56.853][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:05:56.854][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:05:56.854][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:09:41.146][info]   > system initialize complete..
+
+[2026-12-10 01:10:06.446][info]   > system initialize complete..
+
+[2026-12-10 01:18:12.718][info]   > system initialize complete..
+
+[2026-12-10 01:18:13.025][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:18:43.360][info]   > system initialize complete..
+
+[2026-12-10 01:18:43.661][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:18:44.658][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:18:44.658][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:18:45.660][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:18:45.660][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:18:46.658][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:18:47.658][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:18:47.658][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:18:47.659][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:18:47.659][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:18:48.658][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:18:49.658][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:18:49.659][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:18:50.658][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:18:51.658][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:18:51.758][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:18:52.758][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:18:55.659][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:18:56.658][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:18:56.659][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:18:56.659][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:18:56.659][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:18:56.908][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:18:57.908][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:18:57.909][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:18:58.908][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:18:59.909][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:01.909][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:02.908][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:03.559][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:04.042][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:04.043][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:06.042][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:06.042][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:06.509][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:06.509][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:06.509][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:06.510][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:06.759][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:06.759][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:07.492][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:07.493][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:08.192][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:08.193][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:08.426][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:08.426][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:08.609][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:09.609][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:18.912][info]   > system initialize complete..
+
+[2026-12-10 01:19:19.195][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:20.191][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:20.191][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:21.190][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:21.190][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:22.191][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:22.191][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:22.191][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:22.191][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:23.190][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:23.191][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:24.191][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:24.191][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:24.191][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:24.191][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:25.190][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:26.190][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:26.191][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:27.191][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:27.191][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:27.191][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:27.191][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:28.191][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:28.191][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:29.191][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:30.191][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 01:19:31.191][info]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 02:00:31.667][info]   > system initialize complete..
+
+[2026-12-10 02:09:25.047][info]   > system initialize complete..
+
+[2026-12-10 02:11:48.700][info]   > system initialize complete..
+
+[2026-12-10 02:12:36.593][info]   > system initialize complete..
+
+[2026-12-10 02:16:53.362][info]   > system initialize complete..
+
+[2026-12-10 02:17:04.742][error]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 02:17:04.742][error]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 02:17:04.742][error]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 02:17:04.743][error]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 02:17:10.474][error]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 02:17:10.475][error]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 02:17:10.475][error]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 02:17:10.475][error]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 02:17:15.292][error]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 02:17:15.292][error]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 02:17:15.292][error]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 02:17:15.293][error]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 02:24:18.520][info]   > system initialize complete..
+
+[2026-12-10 02:25:58.399][info]   > system initialize complete..
+
+[2026-12-10 02:26:28.380][info]   > system initialize complete..
+
+[2026-12-10 02:30:43.445][info]   > system initialize complete..
+
+[2026-12-10 02:31:00.980][info]   > system initialize complete..
+
+[2026-12-10 02:31:10.096][error]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 02:31:10.096][error]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 02:31:10.096][error]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 02:31:10.097][error]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 02:31:14.579][error]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 02:31:14.579][error]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 02:31:14.580][error]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 02:31:14.580][error]   > [SetGridStatus]  gridIndex out of range..
+[2026-12-10 02:35:38.730][info]   > system initialize complete..
+
+[2026-12-10 02:41:43.354][info]   > system initialize complete..
+
+[2026-12-10 02:49:48.155][info]   > system initialize complete..
+
+[2026-12-10 02:51:45.524][info]   > system initialize complete..
+

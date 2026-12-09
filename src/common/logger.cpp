@@ -29,7 +29,7 @@ void InitSpdlog(std::string logfilePath)
     auto logger = std::make_shared<spdlog::logger>("multi_logger", sinks.begin(), sinks.end());
 
     logger->set_level(spdlog::level::info);
-    logger->set_formatter(std::make_unique<spdlog::pattern_formatter>("[%Y-%m-%d %H:%M:%S.%e] > [%^%l%$] %v"));
+    logger->set_formatter(std::make_unique<spdlog::pattern_formatter>("[%Y-%m-%d %H:%M:%S.%e][%^%l%$]   > %v"));
     spdlog::set_default_logger(logger);
     spdlog::flush_every(std::chrono::seconds(10));
 

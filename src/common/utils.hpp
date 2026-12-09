@@ -7,12 +7,19 @@
 #include <chrono>
 #include <fstream>
 #include <iterator>
-#include <assert.h>
 #include <filesystem>
+#include <random>
 
 namespace fs=std::filesystem;
 fs::path GetCurrentPath();
 void Assert(bool exp, const std::string_view& asserMsg);
+
+inline unsigned int GenerateRandom(unsigned int min, unsigned int max)
+{
+    std::mt19937 gen((unsigned int)time(NULL));
+    std::uniform_int_distribution<unsigned int> distrib(min, max);	//设置随机数范围MIN~MAX
+    return distrib(gen);
+}
 
 inline std::optional<std::string> GetTimeStampLocal()
 {

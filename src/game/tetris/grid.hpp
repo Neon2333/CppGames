@@ -17,13 +17,14 @@ public:
         return ins;
     }
 
-    static void InitGrid(int rowCount, int colCount, float gridSize)
+    static void InitGrid(Vector2 pos,int rowCount, int colCount, float gridSize)
     {
         assert(rowCount>0&&colCount&&gridSize>0);
 
         auto& grid  = GetInstance();
         if(grid.GetInitDone())
             return;
+        grid.SetPos(pos);
         grid.SetRowCount(rowCount);
         grid.SetColCount(colCount);
         grid.SetGridSize(gridSize);
@@ -32,7 +33,7 @@ public:
         {
             for(int j=0;j<colCount;++j)
             {
-                grid.grids_.emplace_back(std::make_tuple(Vector2{gridSize*j,gridSize*i},false));
+                grid.grids_.emplace_back(std::make_tuple(Vector2{pos.x+gridSize*j,pos.y+gridSize*i},false));
             }
         }
         grid.SetInitDone(true);
@@ -51,7 +52,6 @@ public:
 
         int rowC = gridIndex / colCount_;
         int colC = gridIndex % colCount_;
-        std::cout<<"GetGridPos: "<<"rowCount= "<<rowCount_<<", rowC="<<rowC<<", colC="<<colC<<std::endl;
         return Vector2{gridSize_*colC, gridSize_*rowC};
     }
 
@@ -61,11 +61,11 @@ public:
         {
             Assert(false, "Grid doesn't initialize..\n");
         }
-        if(pos.x<0||pos.y<0||pos.x>=gridSize_*colCount_||pos.y>=gridSize_*rowCount_)
+        if(pos.x<pos_.x||pos.y<pos_.y||pos.x>=pos_.x+gridSize_*colCount_||pos.y>=pos_.y+gridSize_*rowCount_)
             return std::nullopt;
 
-        int rowC = pos.y / gridSize_;
-        int colC = pos.x / gridSize_;
+        int rowC = (pos.y-pos_.y) / gridSize_;
+        int colC = (pos.x-pos_.x) / gridSize_;
         return colCount_*rowC+colC; 
     }
 
@@ -76,9 +76,16 @@ public:
         auto [index,gridStatus] = grids_.at(gridIndex);
         return gridStatus;
     }
+
+    void SetGridStatus(int gridIndex, bool status)
+    {
+        Assert(gridIndex>=0 && gridIndex<rowCount_*colCount_, "[SetGridStatus]  gridIndex out of range..");
+        std::get<1>(grids_.at(gridIndex)) = status;
+    }
 public:
     void SetInitDone(bool isDone){initDone_=isDone;}
     bool GetInitDone() const{return initDone_;}
+    Vector2 GetPos() const{return pos_;}
     int GetRowCount() const{return rowCount_;}
     int GetColCount() const{return colCount_;}
     float GetGridSize() const{return gridSize_;}
@@ -88,12 +95,14 @@ public:
 
 private:
     Grid()=default;
+    void SetPos(Vector2 pos) {pos_=pos;}
     void SetRowCount(int rowCount) {rowCount_=rowCount;}
     void SetColCount(int colCount) {colCount_=colCount;}
     void SetGridSize(float gridSize){gridSize_=gridSize;}
 
 private:
     bool initDone_{false};
+    Vector2 pos_{0.0f,0.0f};
     int rowCount_{-1};
     int colCount_{-1};
     float gridSize_{-1.0f};

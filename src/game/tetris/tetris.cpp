@@ -6,6 +6,7 @@
 #include "assets.hpp"
 #include "grid.hpp"
 #include "render.hpp"
+#include "./common/utils.hpp"
 
 std::unordered_map<KeyboardKey,int> Dir 
 {
@@ -18,27 +19,45 @@ std::unordered_map<KeyboardKey,int> Dir
 
 void InitTetris()
 {
-   Grid::InitGrid(configTetris::WINDOW_HEIGHT_GRID_COUNT, configTetris::WINDOW_WIDTH_GRID_COUNT, configTetris::GRIDSIZE);
+   Grid::InitGrid(Vector2{configTetris::GAMEAREA_POSX,configTetris::GAMEAREA_POSY}, 
+      configTetris::GAMEAREA_HEIGHT_GRID_COUNT, configTetris::GAMEAREA_WIDTH_GRID_COUNT, configTetris::GRIDSIZE);
    auto grid = Grid::GetInstance();
 }
 
 void TetrisMainLoop()
 {
    SetTargetFPS(configTetris::FPS);
-   const int windowWidth = configTetris::WINDOW_WIDTH_GRID_COUNT*configTetris::GRIDSIZE;
-   const int windowHeight = configTetris::WINDOW_HEIGHT_GRID_COUNT*configTetris::GRIDSIZE;
-   InitWindow(windowWidth, windowHeight, "CppGames");
+   InitWindow(configTetris::WINDOW_WIDTH, configTetris::WINDOW_HEIGHT, "CppGames");
    
+   // first shape
    Vector2 startPos{configTetris::STARTPOSX, configTetris::STARTPOSY};
-   Vector2 posTmp{0.0f, 0.0f};
+   Vector2 posTmp=startPos;
+   Shape shape{Grid::GetInstance(), startPos};
+   float dropVelocity = configTetris::dropVelocity; 
 
-   Shape shape{startPos, Shape::ShapeType::T, 0};
+   // next shape
+   Vector2 nextShapePos{configTetris::NEXTSHAPEPOSX, configTetris::NEXTSHAPEPOSY};
+   Shape shapeNext{Grid::GetInstance(), nextShapePos};
+
+   Shape::ShapeType nextShapeType = (Shape::ShapeType)GenerateRandom(0,4);
+   shape.RegisterResetCallback([&shape, &shapeNext, &nextShapeType, &dropVelocity]{
+      shape.Reset(Vector2{configTetris::STARTPOSX, configTetris::STARTPOSY}, nextShapeType);
+      dropVelocity=configTetris::dropVelocity;
+
+      nextShapeType = (Shape::ShapeType)GenerateRandom(0,4);
+      shapeNext.SetType(nextShapeType);
+   });
 
    while(!WindowShouldClose())
    {
       BeginDrawing();
       ClearBackground(WHITE); 
-      DrawFPS(windowWidth-100, windowHeight-100);
+
+      // UI
+      DrawFPS(configTetris::FPSPOSX, configTetris::FPSPOSY);
+      DrawRectangleLines(configTetris::NEXTSHAPEPOSX-100, configTetris::NEXTSHAPEPOSY-50, 300, 200, GREEN);
+      DrawText("Next:", configTetris::NEXTSHAPEPOSX-70, configTetris::NEXTSHAPEPOSY, 20, ORANGE);        
+
 
       
       
@@ -49,10 +68,10 @@ void TetrisMainLoop()
       switch(GetKeyPressed())
       {
          case KEY_W://rotate
-            shape.TryRotate90();
+            shape.TryRotate90(Grid::GetInstance());
             break;
          case KEY_S:
-            configTetris::dropVelocity*=20;
+            dropVelocity*=10;
             break;
          default:
             break;
@@ -88,7 +107,7 @@ void TetrisMainLoop()
       // {
       //    pos.x = windowWidth-2*configTetris::GRIDSIZE;
       // }
-      posTmp.y+=configTetris::DELTA*configTetris::dropVelocity;
+      posTmp.y+=configTetris::DELTA*dropVelocity;
       if(posTmp.y>=configTetris::GRIDSIZE)
       {
          // pos.y+=configTetris::GRIDSIZE;
@@ -108,8 +127,9 @@ void TetrisMainLoop()
       *  render
       */
       Render render;
-      render.RenderGrid(Grid::GetInstance(), PINK);
+      render.RenderGrid(Grid::GetInstance(), GREEN);
       render.RenderShape(shape, configTetris::GRIDSIZE, BLUE);
+      render.RenderShape(shapeNext, configTetris::GRIDSIZE, BLUE);
 
 
 

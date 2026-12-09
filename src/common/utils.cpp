@@ -1,10 +1,13 @@
 #include "utils.hpp"
 #include <windows.h>
 #include "logger.hpp"
+#include <assert.h>
 
 void Assert(bool exp, const std::string_view& asserMsg)
 {
-    LOGGER_INFO << asserMsg;
+    if(exp)
+        return;
+    LOGGER_ERROR << asserMsg;
     assert(exp);
 }
 
