@@ -46,6 +46,15 @@ void TetrisMainLoop()
 
       nextShapeType = (Shape::ShapeType)GenerateRandom(0,4);
       shapeNext.SetType(nextShapeType);
+
+      auto rowIndexs = Grid::GetInstance().GetFullRowIndex();
+      if(rowIndexs.has_value())
+      {
+         for(const auto rowIndex : rowIndexs.value())
+         {
+            Grid::GetInstance().ClearRow(rowIndex);
+         }
+      }
    });
 
    while(!WindowShouldClose())
@@ -55,8 +64,8 @@ void TetrisMainLoop()
 
       // UI
       DrawFPS(configTetris::FPSPOSX, configTetris::FPSPOSY);
-      DrawRectangleLines(configTetris::NEXTSHAPEPOSX-100, configTetris::NEXTSHAPEPOSY-50, 300, 200, GREEN);
-      DrawText("Next:", configTetris::NEXTSHAPEPOSX-70, configTetris::NEXTSHAPEPOSY, 20, ORANGE);        
+      DrawRectangleLines(configTetris::NEXTSHAPEPOSX-100, configTetris::NEXTSHAPEPOSY-50, 300, 200, PURPLE);
+      DrawText("Next:", configTetris::NEXTSHAPEPOSX-70, configTetris::NEXTSHAPEPOSY, 20, BLACK);        
 
 
       
@@ -127,7 +136,7 @@ void TetrisMainLoop()
       *  render
       */
       Render render;
-      render.RenderGrid(Grid::GetInstance(), GREEN);
+      render.RenderGrid(Grid::GetInstance(), GREEN, ORANGE);
       render.RenderShape(shape, configTetris::GRIDSIZE, BLUE);
       render.RenderShape(shapeNext, configTetris::GRIDSIZE, BLUE);
 

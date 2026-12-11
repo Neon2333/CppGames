@@ -5,8 +5,7 @@
 #include <vector>
 #include <tuple>
 #include <optional>
-#include <assert.h>
-#include <common/logger.hpp>
+#include "./common/utils.hpp"
 
 class Grid
 {
@@ -19,7 +18,7 @@ public:
 
     static void InitGrid(Vector2 pos,int rowCount, int colCount, float gridSize)
     {
-        assert(rowCount>0&&colCount&&gridSize>0);
+        Assert(rowCount>0&&colCount&&gridSize>0, "[InitGrid]    rowCount/colCount/gridSize illegal..");
 
         auto& grid  = GetInstance();
         if(grid.GetInitDone())
@@ -81,6 +80,43 @@ public:
     {
         Assert(gridIndex>=0 && gridIndex<rowCount_*colCount_, "[SetGridStatus]  gridIndex out of range..");
         std::get<1>(grids_.at(gridIndex)) = status;
+    }
+
+    std::optional<std::vector<int>> GetFullRowIndex() const
+    {
+        std::vector<int> rslt;
+        bool isRowFull = true;
+        for(int rowIndex = 0; rowIndex < rowCount_; ++rowIndex)
+        {
+            isRowFull=true;
+            for(int i = colCount_*rowIndex; i< colCount_*(rowIndex+1); ++i)
+            {
+                auto status = GetGridStatus(i);
+                if(!status.has_value())
+                    Assert(false, "[GetGridStatus]   grid not initialize..");
+                if(!status.value())
+                {
+                    isRowFull=false;
+                    break;
+                }
+            }
+            if(isRowFull)
+                rslt.push_back(rowIndex);
+        }
+        if(rslt.empty())
+            return std::nullopt;
+        return rslt;
+    }
+
+    void ClearRow(int rowIndex)
+    {
+        int startGridIndexInRow = colCount_*rowIndex;
+        int endGridIndexInRow = colCount_*(rowIndex+1);
+        for(int gridIndex=startGridIndexInRow; gridIndex< endGridIndexInRow; ++gridIndex) 
+        {
+            auto& [pos, status] = grids_.at(gridIndex);
+            status = false;
+        }
     }
 public:
     void SetInitDone(bool isDone){initDone_=isDone;}

@@ -3,16 +3,16 @@
 #include "grid.hpp"
 #include "assets.hpp"
 
-void Render::RenderGrid(const Grid& grid, Color color)
+void Render::RenderGrid(const Grid& grid, Color borderColor, Color gridColor)
 {
-    DrawRectangleLines(grid.GetPos().x, grid.GetPos().y, grid.GetGridWidth(), grid.GetGridHeight(), color);
+    DrawRectangleLines(grid.GetPos().x, grid.GetPos().y, grid.GetGridWidth(), grid.GetGridHeight(), borderColor);
     auto grids = grid.GetGrids();
     auto rectSize = grid.GetGridSize();
     for(auto [pos, status] : grids)
     {
         if(status)
         {
-            DrawRectangle(pos.x, pos.y, rectSize, rectSize, color);
+            DrawRectangle(pos.x, pos.y, rectSize, rectSize, gridColor);
         }
     }
 }

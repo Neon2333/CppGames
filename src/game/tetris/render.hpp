@@ -11,7 +11,7 @@ public:
     Render()=default;
     ~Render()=default;
 
-    void RenderGrid(const Grid& grid, Color color);
+    void RenderGrid(const Grid& grid, Color borderColor, Color gridColor);
     void RenderShape(const Shape& shape, float gridSize, Color color);
 };
 

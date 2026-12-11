@@ -4,7 +4,6 @@
 
 #include <raylib.h>
 #include "grid.hpp"
-#include <assert.h>
 #include <unordered_map>
 #include <array>
 #include "./common/utils.hpp"
@@ -150,7 +149,7 @@ public:
             pos_.y+=grid.GetGridSize();
             break;
         default:
-            assert(false);
+            Assert(false, "[TryStep]    dir illegal");
         }
 
 

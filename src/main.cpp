@@ -2,7 +2,7 @@
 #include "./game/tetris/tetris.hpp"
 #include "./common/logger.hpp"
 
-int main()
+int main(int argc, char** argv)
 {
     InitSpdlog();
 
