@@ -38,19 +38,24 @@ void TetrisMainLoop()
   
    int score = 0;
    GameState gameState = GameState::Running;
+   Render render;
 
    // first shape
    Vector2 startPos{configTetris::STARTPOSX, configTetris::STARTPOSY};
    Vector2 posTmp=startPos;
-   Shape shape{Grid::GetInstance(), startPos};
+   Shape::ShapeType shapeType = (Shape::ShapeType)GenerateRandom(0,4);
+   Shape shape{Grid::GetInstance(), startPos, shapeType};
    float dropVelocity = configTetris::dropVelocity; 
 
    // next shape
    Vector2 nextShapePos{configTetris::NEXTSHAPEPOSX, configTetris::NEXTSHAPEPOSY};
-   Shape shapeNext{Grid::GetInstance(), nextShapePos};
-
    Shape::ShapeType nextShapeType = (Shape::ShapeType)GenerateRandom(0,4);
-   shape.RegisterResetCallback([&score, &shape, &shapeNext, &nextShapeType, &dropVelocity]{
+   Shape shapeNext{Grid::GetInstance(), nextShapePos, nextShapeType};
+
+   shape.RegisterResetCallback([&score, &gameState,&shape, &shapeNext, &nextShapeType, &dropVelocity]{
+      // 游戏结束判断
+      if(Grid::GetInstance().TouchTop())
+         gameState = GameState::GameOver;
       // 当前shape重置
       shape.Reset(Vector2{configTetris::STARTPOSX, configTetris::STARTPOSY}, nextShapeType);
       dropVelocity=configTetris::dropVelocity;
@@ -96,6 +101,7 @@ void TetrisMainLoop()
       DrawText("Next: ", configTetris::NEXTSHAPEPOSX-80, configTetris::NEXTSHAPEPOSY+10, 20, BLACK);        
       DrawText("SCORE: ", configTetris::SCOREPOSX-110, configTetris::SCOREPOSY+10, 20, BLACK);        
       DrawText(std::to_string(score).c_str(), configTetris::SCOREPOSX, configTetris::SCOREPOSY, 40, RED);        
+      render.RenderGrid(Grid::GetInstance(), GREEN, ORANGE);
 
 
       // 游戏结束
@@ -173,8 +179,6 @@ void TetrisMainLoop()
       /*
       *  render
       */
-      Render render;
-      render.RenderGrid(Grid::GetInstance(), GREEN, ORANGE);
       render.RenderShape(shape, configTetris::GRIDSIZE, BLUE);
       render.RenderShape(shapeNext, configTetris::GRIDSIZE, BLUE);
 

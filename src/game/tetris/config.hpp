@@ -27,7 +27,7 @@ namespace configTetris
     const float SCOREPOSX = GRIDSIZE * 6;
     const float SCOREPOSY = GRIDSIZE * 7;
 
-    const float GAMESTATEPOSX = WINDOW_WIDTH * 0.5;
+    const float GAMESTATEPOSX = WINDOW_WIDTH * 0.6;
     const float GAMESTATEPOSY = WINDOW_HEIGHT * 0.5;
     
 
