@@ -149,7 +149,8 @@ public:
             pos_.y+=grid.GetGridSize();
             break;
         default:
-            Assert(false, "[TryStep]    dir illegal");
+            Assert(false, "dir illegal");
+            // ASSERT(false, "dir illegal");
         }
 
 

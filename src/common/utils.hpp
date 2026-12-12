@@ -9,10 +9,11 @@
 #include <iterator>
 #include <filesystem>
 #include <random>
+#include <source_location>
 
 namespace fs=std::filesystem;
 fs::path GetCurrentPath();
-void Assert(bool exp, const std::string_view& asserMsg);
+void Assert(bool exp, const std::string_view& asserMsg, const std::source_location& location = std::source_location::current());
 
 inline unsigned int GenerateRandom(unsigned int min, unsigned int max)
 {

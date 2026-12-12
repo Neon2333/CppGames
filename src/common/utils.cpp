@@ -3,13 +3,14 @@
 #include "logger.hpp"
 #include <assert.h>
 
-void Assert(bool exp, const std::string_view& asserMsg)
+void Assert(bool exp, const std::string_view& asserMsg, const std::source_location& location)
 {
-    if(exp)
+    if(!exp)
         return;
-    LOGGER_ERROR << asserMsg;
-    assert(exp);
+    LOGGER_ERROR << "[" << location.function_name() << "]    " << asserMsg;
+    assert(!exp);
 }
+
 
 fs::path GetCurrentPath()
 {

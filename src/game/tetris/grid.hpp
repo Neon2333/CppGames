@@ -18,7 +18,7 @@ public:
 
     static void InitGrid(Vector2 pos,int rowCount, int colCount, float gridSize)
     {
-        Assert(rowCount>0&&colCount&&gridSize>0, "[InitGrid]    rowCount/colCount/gridSize illegal..");
+        Assert(rowCount>0&&colCount&&gridSize>0, "rowCount/colCount/gridSize illegal..");
 
         auto& grid  = GetInstance();
         if(grid.GetInitDone())
@@ -78,7 +78,7 @@ public:
 
     void SetGridStatus(int gridIndex, bool status)
     {
-        Assert(gridIndex>=0 && gridIndex<rowCount_*colCount_, "[SetGridStatus]  gridIndex out of range..");
+        Assert(gridIndex>=0 && gridIndex<rowCount_*colCount_, "gridIndex out of range..");
         std::get<1>(grids_.at(gridIndex)) = status;
     }
 
@@ -93,7 +93,7 @@ public:
             {
                 auto status = GetGridStatus(i);
                 if(!status.has_value())
-                    Assert(false, "[GetGridStatus]   grid not initialize..");
+                    Assert(false, "grid not initialize..");
                 if(!status.value())
                 {
                     isRowFull=false;

@@ -28,7 +28,9 @@ void TetrisMainLoop()
 {
    SetTargetFPS(configTetris::FPS);
    InitWindow(configTetris::WINDOW_WIDTH, configTetris::WINDOW_HEIGHT, "CppGames");
-   
+  
+   int score = 0;
+
    // first shape
    Vector2 startPos{configTetris::STARTPOSX, configTetris::STARTPOSY};
    Vector2 posTmp=startPos;
@@ -40,7 +42,7 @@ void TetrisMainLoop()
    Shape shapeNext{Grid::GetInstance(), nextShapePos};
 
    Shape::ShapeType nextShapeType = (Shape::ShapeType)GenerateRandom(0,4);
-   shape.RegisterResetCallback([&shape, &shapeNext, &nextShapeType, &dropVelocity]{
+   shape.RegisterResetCallback([&score, &shape, &shapeNext, &nextShapeType, &dropVelocity]{
       // 当前shape重置
       shape.Reset(Vector2{configTetris::STARTPOSX, configTetris::STARTPOSY}, nextShapeType);
       dropVelocity=configTetris::dropVelocity;
@@ -57,6 +59,23 @@ void TetrisMainLoop()
          {
             Grid::GetInstance().ClearRow(rowIndex);
          }
+         // 计分
+         // score+=rowIndexs.value().size();
+         switch(score)
+         {
+         case 1:
+            score+=1;
+            break;
+         case 2:
+            score+=3;
+            break;
+         case 3:
+            score+=5;
+            break;
+         default:
+            Assert(false, "wrong score..");
+         }
+
       }
    });
 
@@ -70,7 +89,7 @@ void TetrisMainLoop()
       DrawRectangleLines(configTetris::NEXTSHAPEPOSX-100, configTetris::NEXTSHAPEPOSY-50, 300, 250, PURPLE);
       DrawText("Next: ", configTetris::NEXTSHAPEPOSX-80, configTetris::NEXTSHAPEPOSY+10, 20, BLACK);        
       DrawText("SCORE: ", configTetris::SCOREPOSX-110, configTetris::SCOREPOSY+10, 20, BLACK);        
-      DrawText("1", configTetris::SCOREPOSX, configTetris::SCOREPOSY, 40, BLACK);        
+      DrawText(std::to_string(score).c_str(), configTetris::SCOREPOSX, configTetris::SCOREPOSY, 40, RED);        
 
 
 
