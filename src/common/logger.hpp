@@ -53,15 +53,6 @@ private:
 #define LOGGER_INFO  Logger(Logger::Level::Info)
 #define LOGGER_ERROR Logger(Logger::Level::Error)
 
-// #define ASSERT(exp, assertMsg)\ 
-//     do\
-//     {\
-//         if(!(exp))\
-//         {\
-//             LOGGER_ERROR << "[" << __func__ << "]   assert(" #exp ")    " <<assertMsg;\
-//             assert(exp);\
-//         }\
-//     }while(0)\
 
 
 
