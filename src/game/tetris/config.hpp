@@ -26,6 +26,9 @@ namespace configTetris
     const float NEXTSHAPEPOSX = GRIDSIZE * 5;
     const float NEXTSHAPEPOSY = GRIDSIZE * 3;
 
+    const float SCOREPOSX = GRIDSIZE * 6;
+    const float SCOREPOSY = GRIDSIZE * 7;
+
     const float DELTA = 1.0f/FPS;
     float dropVelocity = GRIDSIZE;
     float moveVelocity = 10*GRIDSIZE;

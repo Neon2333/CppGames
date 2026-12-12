@@ -89,7 +89,7 @@ public:
         for(int rowIndex = 0; rowIndex < rowCount_; ++rowIndex)
         {
             isRowFull=true;
-            for(int i = colCount_*rowIndex; i< colCount_*(rowIndex+1); ++i)
+            for(int i = colCount_*rowIndex; i < colCount_*(rowIndex+1); ++i)
             {
                 auto status = GetGridStatus(i);
                 if(!status.has_value())
@@ -110,12 +110,25 @@ public:
 
     void ClearRow(int rowIndex)
     {
+        //消除指定行
         int startGridIndexInRow = colCount_*rowIndex;
         int endGridIndexInRow = colCount_*(rowIndex+1);
         for(int gridIndex=startGridIndexInRow; gridIndex< endGridIndexInRow; ++gridIndex) 
         {
             auto& [pos, status] = grids_.at(gridIndex);
             status = false;
+        }
+
+        // 之前行下落
+        for(int curRowIndex = rowIndex; curRowIndex > 0; --curRowIndex) 
+        {
+            int preRowIndex = curRowIndex - 1;
+            for(int curGridIndex = curRowIndex*colCount_,preGridIndex = preRowIndex*colCount_; 
+                curGridIndex < (curRowIndex+1)*colCount_&&preGridIndex < (preRowIndex+1)*colCount_; 
+                ++curGridIndex,++preGridIndex)
+            {
+                std::get<1>(grids_.at(curGridIndex)) = std::get<1>(grids_.at(preGridIndex));
+            }
         }
     }
 public:

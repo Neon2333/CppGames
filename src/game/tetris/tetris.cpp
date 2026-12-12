@@ -41,12 +41,15 @@ void TetrisMainLoop()
 
    Shape::ShapeType nextShapeType = (Shape::ShapeType)GenerateRandom(0,4);
    shape.RegisterResetCallback([&shape, &shapeNext, &nextShapeType, &dropVelocity]{
+      // 当前shape重置
       shape.Reset(Vector2{configTetris::STARTPOSX, configTetris::STARTPOSY}, nextShapeType);
       dropVelocity=configTetris::dropVelocity;
 
+      // 下一个shape
       nextShapeType = (Shape::ShapeType)GenerateRandom(0,4);
       shapeNext.SetType(nextShapeType);
 
+      // 消除行
       auto rowIndexs = Grid::GetInstance().GetFullRowIndex();
       if(rowIndexs.has_value())
       {
@@ -64,8 +67,11 @@ void TetrisMainLoop()
 
       // UI
       DrawFPS(configTetris::FPSPOSX, configTetris::FPSPOSY);
-      DrawRectangleLines(configTetris::NEXTSHAPEPOSX-100, configTetris::NEXTSHAPEPOSY-50, 300, 200, PURPLE);
-      DrawText("Next:", configTetris::NEXTSHAPEPOSX-70, configTetris::NEXTSHAPEPOSY, 20, BLACK);        
+      DrawRectangleLines(configTetris::NEXTSHAPEPOSX-100, configTetris::NEXTSHAPEPOSY-50, 300, 250, PURPLE);
+      DrawText("Next: ", configTetris::NEXTSHAPEPOSX-80, configTetris::NEXTSHAPEPOSY+10, 20, BLACK);        
+      DrawText("SCORE: ", configTetris::SCOREPOSX-110, configTetris::SCOREPOSY+10, 20, BLACK);        
+      DrawText("1", configTetris::SCOREPOSX, configTetris::SCOREPOSY, 40, BLACK);        
+
 
 
       

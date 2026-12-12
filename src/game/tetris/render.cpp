@@ -29,10 +29,10 @@ void Render::RenderShape(const Shape& shape, float gridSize, Color color)
             {
                 DrawRectangleV(Vector2{pos.x+j*gridSize, pos.y+i*gridSize}, Vector2{gridSize,gridSize}, color);
             }
-            else
-            {
-                DrawRectangleV(Vector2{pos.x+j*gridSize, pos.y+i*gridSize}, Vector2{gridSize,gridSize}, GRAY);
-            }
+            // else
+            // {
+            //     DrawRectangleV(Vector2{pos.x+j*gridSize, pos.y+i*gridSize}, Vector2{gridSize,gridSize}, GRAY);
+            // }
         }
     }
 }
