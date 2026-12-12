@@ -15,11 +15,9 @@ namespace configTetris
     const float GAMEAREA_POSX=(WINDOW_WIDTH_GRID_COUNT-GAMEAREA_WIDTH_GRID_COUNT-2)*GRIDSIZE;
     const float GAMEAREA_POSY=GRIDSIZE;
 
-
     const int FPS = 60;
     const float FPSPOSX = GRIDSIZE * 3;
     const float FPSPOSY = WINDOW_HEIGHT - GRIDSIZE * 3;
-
 
     const float STARTPOSX = GAMEAREA_POSX+GRIDSIZE;
     const float STARTPOSY = GAMEAREA_POSY;
@@ -29,10 +27,13 @@ namespace configTetris
     const float SCOREPOSX = GRIDSIZE * 6;
     const float SCOREPOSY = GRIDSIZE * 7;
 
+    const float GAMESTATEPOSX = WINDOW_WIDTH * 0.5;
+    const float GAMESTATEPOSY = WINDOW_HEIGHT * 0.5;
+    
+
     const float DELTA = 1.0f/FPS;
     float dropVelocity = GRIDSIZE;
     float moveVelocity = 10*GRIDSIZE;
-
 }
 
 #endif

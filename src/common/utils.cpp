@@ -5,11 +5,11 @@
 
 void Assert(bool exp, const std::string_view& asserMsg, const std::source_location& location)
 {
-    if(!exp)
+    if(exp)
         return;
     LOGGER_ERROR << "[file: " << location.file_name() << "][func: " << location.function_name() << "][line: " 
     << location.line() << "]:   " << asserMsg;
-    assert(!exp);
+    assert(exp);
 }
 
 

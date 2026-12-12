@@ -131,6 +131,18 @@ public:
             }
         }
     }
+
+    bool TouchTop()
+    {
+        for(int gridIndex = 0; gridIndex < colCount_; ++gridIndex)
+        {
+            if(std::get<1>(grids_.at(gridIndex)))
+            {
+                return true;
+            }
+        }
+        return false;
+    }
 public:
     void SetInitDone(bool isDone){initDone_=isDone;}
     bool GetInitDone() const{return initDone_;}

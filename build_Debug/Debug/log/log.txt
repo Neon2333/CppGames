@@ -2,3 +2,40 @@
 
 [2026-12-12 20:06:35.271][info]   > system initialize complete..
 
+[2026-12-12 20:41:34.435][info]   > system initialize complete..
+
+[2026-12-12 20:42:13.773][error]   > [file: E:\WorkSpace\Coding\CppGames\src\game\tetris\tetris.cpp][func: void __cdecl TetrisMainLoop::<lambda_1>::operator ()(void) const][line: 76]:   wrong score..
+[2026-12-12 20:43:20.820][info]   > system initialize complete..
+
+[2026-12-12 20:45:11.610][info]   > system initialize complete..
+
+[2026-12-12 21:01:56.138][info]   > system initialize complete..
+
+[2026-12-12 21:05:27.012][info]   > system initialize complete..
+
+[2026-12-12 21:07:33.927][info]   > system initialize complete..
+
+[2026-12-12 21:09:51.939][info]   > system initialize complete..
+
+[2026-12-12 21:13:15.308][info]   > system initialize complete..
+
+[2026-12-12 21:35:21.190][info]   > system initialize complete..
+
+[2026-12-12 21:37:46.191][info]   > system initialize complete..
+
+[2026-12-12 21:43:33.802][info]   > system initialize complete..
+
+[2026-12-12 21:45:14.219][info]   > system initialize complete..
+
+[2026-12-12 21:46:38.337][info]   > system initialize complete..
+
+[2026-12-12 21:48:31.508][info]   > system initialize complete..
+
+[2026-12-12 21:50:15.025][info]   > system initialize complete..
+
+[2026-12-12 21:50:49.201][info]   > system initialize complete..
+
+[2026-12-12 21:51:02.674][info]   > system initialize complete..
+
+[2026-12-12 21:54:30.943][info]   > system initialize complete..
+

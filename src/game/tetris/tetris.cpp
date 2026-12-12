@@ -16,6 +16,13 @@ std::unordered_map<KeyboardKey,int> Dir
     {KEY_S,3},
 };
 
+enum class GameState
+{
+   Running = 0,
+   Pause,
+   GameOver
+};
+
 
 void InitTetris()
 {
@@ -30,6 +37,7 @@ void TetrisMainLoop()
    InitWindow(configTetris::WINDOW_WIDTH, configTetris::WINDOW_HEIGHT, "CppGames");
   
    int score = 0;
+   GameState gameState = GameState::Running;
 
    // first shape
    Vector2 startPos{configTetris::STARTPOSX, configTetris::STARTPOSY};
@@ -60,8 +68,7 @@ void TetrisMainLoop()
             Grid::GetInstance().ClearRow(rowIndex);
          }
          // 计分
-         // score+=rowIndexs.value().size();
-         switch(score)
+         switch(rowIndexs.value().size())
          {
          case 1:
             score+=1;
@@ -75,7 +82,6 @@ void TetrisMainLoop()
          default:
             Assert(false, "wrong score..");
          }
-
       }
    });
 
@@ -92,69 +98,76 @@ void TetrisMainLoop()
       DrawText(std::to_string(score).c_str(), configTetris::SCOREPOSX, configTetris::SCOREPOSY, 40, RED);        
 
 
-
-      
-      
-
-      /*
-       * moving control 
-       */
-      switch(GetKeyPressed())
+      // 游戏结束
+      if(gameState==GameState::GameOver)
       {
-         case KEY_W://rotate
-            shape.TryRotate90(Grid::GetInstance());
-            break;
-         case KEY_S:
-            dropVelocity*=10;
-            break;
-         default:
-            break;
-      } 
-
-      if(IsKeyDown((int)KEY_A))
-      {
-         posTmp.x+=configTetris::DELTA*configTetris::moveVelocity;
-         if(posTmp.x>=configTetris::GRIDSIZE)
-         {
-            // pos.x-=configTetris::GRIDSIZE;
-            shape.TryStep(Grid::GetInstance(), 0);
-            posTmp.x=0.0f;
-         }
+         DrawText("GAME OVER..", configTetris::GAMESTATEPOSX ,configTetris::GAMESTATEPOSY, 40, RED);
+         EndDrawing();
+         continue;
       }
-      else if(IsKeyDown((int)KEY_D))
+      
+      // 游戏暂停
+      if(IsKeyPressed(KEY_P))
       {
-         posTmp.x+=configTetris::DELTA*configTetris::moveVelocity;
-         if(posTmp.x>=configTetris::GRIDSIZE)
+         if(gameState == GameState::Running)
          {
-            // pos.x+=configTetris::GRIDSIZE;
-            shape.TryStep(Grid::GetInstance(), 1);
-            posTmp.x=0.0f;
+            gameState=GameState::Pause;
+         }
+         else if(gameState == GameState::Pause)
+         {
+            gameState=GameState::Running;
          }
       }
       
-
-      // if(pos.x<0)
-      // {
-      //    pos.x = 0;
-      // }
-      // else if(pos.x>windowWidth-2*configTetris::GRIDSIZE)
-      // {
-      //    pos.x = windowWidth-2*configTetris::GRIDSIZE;
-      // }
-      posTmp.y+=configTetris::DELTA*dropVelocity;
-      if(posTmp.y>=configTetris::GRIDSIZE)
+      // 游戏进行
+      if(gameState==GameState::Running)
       {
-         // pos.y+=configTetris::GRIDSIZE;
-         shape.TryStep(Grid::GetInstance(), 2);
-         posTmp.y=0.0f;
+         /*
+         * moving control 
+         */
+         switch(GetKeyPressed())
+         {
+            case KEY_W://rotate
+               shape.TryRotate90(Grid::GetInstance());
+               break;
+            case KEY_S:
+               dropVelocity*=10;
+               break;
+            default:
+               break;
+         } 
+
+         if(IsKeyDown((int)KEY_A))
+         {
+            posTmp.x+=configTetris::DELTA*configTetris::moveVelocity;
+            if(posTmp.x>=configTetris::GRIDSIZE)
+            {
+               shape.TryStep(Grid::GetInstance(), 0);
+               posTmp.x=0.0f;
+            }
+         }
+         else if(IsKeyDown((int)KEY_D))
+         {
+            posTmp.x+=configTetris::DELTA*configTetris::moveVelocity;
+            if(posTmp.x>=configTetris::GRIDSIZE)
+            {
+               shape.TryStep(Grid::GetInstance(), 1);
+               posTmp.x=0.0f;
+            }
+         }
+
+         posTmp.y+=configTetris::DELTA*dropVelocity;
+         if(posTmp.y>=configTetris::GRIDSIZE)
+         {
+            shape.TryStep(Grid::GetInstance(), 2);
+            posTmp.y=0.0f;
+         }
       }
-      // if(pos.y > windowHeight)
-      // {
-      //    pos.y=0.0f;
-      //    shape.TryMove(Grid::GetInstance(), pos);
-      // }
-
-
+      else if(gameState==GameState::Pause)
+      {
+         DrawText("Pause..", configTetris::GAMESTATEPOSX ,configTetris::GAMESTATEPOSY, 40, RED);
+      }
+      
 
 
       /*
