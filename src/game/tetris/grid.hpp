@@ -42,10 +42,7 @@ public:
 
     std::optional<Vector2> GetGridPos(int gridIndex) const
     {
-        if(!initDone_)
-        {
-            Assert(false, "Grid doesn't initialize..\n");
-        }
+        Assert(initDone_, "Grid doesn't initialize..\n");
         if(gridIndex<0 || gridIndex > rowCount_*colCount_)
             return std::nullopt;
 
@@ -56,10 +53,7 @@ public:
 
     std::optional<int> GetGridIndex(const Vector2& pos) const
     {
-        if(!initDone_)
-        {
-            Assert(false, "Grid doesn't initialize..\n");
-        }
+        Assert(initDone_, "Grid doesn't initialize..\n");
         if(pos.x<pos_.x||pos.y<pos_.y||pos.x>=pos_.x+gridSize_*colCount_||pos.y>=pos_.y+gridSize_*rowCount_)
             return std::nullopt;
 

@@ -1,0 +1,23 @@
+[2026-12-14 11:18:12.633][info]   > system initialize complete..
+
+[2026-12-14 11:18:12.633][error]   > [file: E:\WorkSpace\Coding\CppGames\src\game\tetris\grid.hpp][func: void __cdecl Grid::InitGrid(struct Vector2,int,int,float)][line: 21]:   rowCount/colCount/gridSize illegal..
+[2026-12-14 11:18:12.984][error]   > [file: E:\WorkSpace\Coding\CppGames\src\game\tetris\grid.hpp][func: class std::optional<int> __cdecl Grid::GetGridIndex(const struct Vector2 &) const][line: 56]:   Grid doesn't initialize..
+
+[2026-12-14 11:18:12.984][error]   > [file: E:\WorkSpace\Coding\CppGames\src\game\tetris\grid.hpp][func: class std::optional<int> __cdecl Grid::GetGridIndex(const struct Vector2 &) const][line: 56]:   Grid doesn't initialize..
+
+[2026-12-14 11:18:12.984][error]   > [file: E:\WorkSpace\Coding\CppGames\src\game\tetris\grid.hpp][func: class std::optional<int> __cdecl Grid::GetGridIndex(const struct Vector2 &) const][line: 56]:   Grid doesn't initialize..
+
+[2026-12-14 11:18:12.984][error]   > [file: E:\WorkSpace\Coding\CppGames\src\game\tetris\grid.hpp][func: class std::optional<int> __cdecl Grid::GetGridIndex(const struct Vector2 &) const][line: 56]:   Grid doesn't initialize..
+
+[2026-12-14 11:18:12.984][error]   > [file: E:\WorkSpace\Coding\CppGames\src\game\tetris\grid.hpp][func: class std::optional<int> __cdecl Grid::GetGridIndex(const struct Vector2 &) const][line: 56]:   Grid doesn't initialize..
+
+[2026-12-14 11:18:13.980][error]   > [file: E:\WorkSpace\Coding\CppGames\src\game\tetris\grid.hpp][func: class std::optional<int> __cdecl Grid::GetGridIndex(const struct Vector2 &) const][line: 56]:   Grid doesn't initialize..
+
+[2026-12-14 11:18:13.980][error]   > [file: E:\WorkSpace\Coding\CppGames\src\game\tetris\grid.hpp][func: class std::optional<int> __cdecl Grid::GetGridIndex(const struct Vector2 &) const][line: 56]:   Grid doesn't initialize..
+
+[2026-12-14 11:18:13.980][error]   > [file: E:\WorkSpace\Coding\CppGames\src\game\tetris\grid.hpp][func: class std::optional<int> __cdecl Grid::GetGridIndex(const struct Vector2 &) const][line: 56]:   Grid doesn't initialize..
+
+[2026-12-14 11:18:13.980][error]   > [file: E:\WorkSpace\Coding\CppGames\src\game\tetris\grid.hpp][func: class std::optional<int> __cdecl Grid::GetGridIndex(const struct Vector2 &) const][line: 56]:   Grid doesn't initialize..
+
+[2026-12-14 11:18:13.980][error]   > [file: E:\WorkSpace\Coding\CppGames\src\game\tetris\grid.hpp][func: class std::optional<int> __cdecl Grid::GetGridIndex(const struct Vector2 &) const][line: 56]:   Grid doesn't initialize..
+

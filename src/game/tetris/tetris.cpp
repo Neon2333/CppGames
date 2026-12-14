@@ -28,14 +28,13 @@ void InitTetris()
 {
    Grid::InitGrid(Vector2{configTetris::GAMEAREA_POSX,configTetris::GAMEAREA_POSY}, 
       configTetris::GAMEAREA_HEIGHT_GRID_COUNT, configTetris::GAMEAREA_WIDTH_GRID_COUNT, configTetris::GRIDSIZE);
-   auto grid = Grid::GetInstance();
+
+   SetTargetFPS(configTetris::FPS);
+   InitWindow(configTetris::WINDOW_WIDTH, configTetris::WINDOW_HEIGHT, "CppGames");
 }
 
 void TetrisMainLoop()
 {
-   SetTargetFPS(configTetris::FPS);
-   InitWindow(configTetris::WINDOW_WIDTH, configTetris::WINDOW_HEIGHT, "CppGames");
-  
    int score = 0;
    GameState gameState = GameState::Running;
    Render render;

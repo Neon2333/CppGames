@@ -5,11 +5,13 @@
 int main(int argc, char** argv)
 {
     InitSpdlog();
-
     LOGGER_INFO << "system initialize complete..\n";
 
+    // Tetris
     InitTetris();
     TetrisMainLoop();
+
+    // FPS
 
     return 0;
 }
