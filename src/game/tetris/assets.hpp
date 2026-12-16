@@ -150,7 +150,6 @@ public:
             break;
         default:
             Assert(false, "dir illegal");
-            // ASSERT(false, "dir illegal");
         }
 
 

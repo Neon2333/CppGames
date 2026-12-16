@@ -178,13 +178,54 @@ void TetrisMainLoop()
       /*
       *  render
       */
-      render.RenderShape(shape, configTetris::GRIDSIZE, BLUE);
-      render.RenderShape(shapeNext, configTetris::GRIDSIZE, BLUE);
 
+      Color shapeColor;
+      switch(shape.GetType())
+      {
+      case Shape::ShapeType::L:
+         shapeColor =  BLUE;
+         break;
+      case Shape::ShapeType::I:
+         shapeColor =  GREEN;
+         break;
+      case Shape::ShapeType::O:
+         shapeColor =  BROWN;
+         break;
+      case Shape::ShapeType::T:
+         shapeColor =  PINK;
+         break;
+      case Shape::ShapeType::Z:
+         shapeColor =  YELLOW;
+         break;
+      default:
+         Assert(false,"wrong shape..");
+      }
+      render.RenderShape(shape, configTetris::GRIDSIZE, shapeColor);
 
+      Color nextShapeColor;
+      switch(shapeNext.GetType())
+      {
+      case Shape::ShapeType::L:
+         nextShapeColor=  BLUE;
+         break;
+      case Shape::ShapeType::I:
+         nextShapeColor=  GREEN;
+         break;
+      case Shape::ShapeType::O:
+         nextShapeColor=  BROWN;
+         break;
+      case Shape::ShapeType::T:
+         nextShapeColor=  PINK;
+         break;
+      case Shape::ShapeType::Z:
+         nextShapeColor=  YELLOW;
+         break;
+      default:
+         Assert(false,"wrong shape..");
+      }
+      render.RenderShape(shapeNext, configTetris::GRIDSIZE, nextShapeColor);
 
       EndDrawing();
-      //事件注册
    }
 
 }
