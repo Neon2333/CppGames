@@ -16,8 +16,8 @@ namespace configTetris
     const float GAMEAREA_POSY=GRIDSIZE;
 
     const int FPS = 60;
-    const float FPSPOSX = GRIDSIZE * 3;
-    const float FPSPOSY = WINDOW_HEIGHT - GRIDSIZE * 3;
+    const float FPSPOSX = 5;
+    const float FPSPOSY = 5;
 
     const float STARTPOSX = GAMEAREA_POSX+GRIDSIZE;
     const float STARTPOSY = GAMEAREA_POSY;

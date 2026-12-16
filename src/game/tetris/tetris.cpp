@@ -7,6 +7,7 @@
 #include "grid.hpp"
 #include "render.hpp"
 #include "./common/utils.hpp"
+#include <chrono>
 
 std::unordered_map<KeyboardKey,int> Dir 
 {
@@ -89,13 +90,22 @@ void TetrisMainLoop()
       }
    });
 
+   auto tBeginFPS = std::chrono::steady_clock::now();
+   auto tEndFPS = std::chrono::steady_clock::now();
    while(!WindowShouldClose())
    {
       BeginDrawing();
       ClearBackground(WHITE); 
 
       // UI
-      DrawFPS(configTetris::FPSPOSX, configTetris::FPSPOSY);
+      // DrawFPS(configTetris::FPSPOSX, configTetris::FPSPOSY);
+      tEndFPS =  std::chrono::steady_clock::now();
+      auto elapsedTime = std::chrono::duration_cast<std::chrono::milliseconds>(tEndFPS - tBeginFPS);
+      tBeginFPS = tEndFPS;
+      auto FPS = 1000.0f / elapsedTime.count();
+      DrawText(std::string("fps: ").append(std::to_string(FPS)).c_str() ,configTetris::FPSPOSX,configTetris::FPSPOSY, 10, BLACK);
+
+
       DrawRectangleLines(configTetris::NEXTSHAPEPOSX-100, configTetris::NEXTSHAPEPOSY-50, 300, 250, PURPLE);
       DrawText("Next: ", configTetris::NEXTSHAPEPOSX-80, configTetris::NEXTSHAPEPOSY+10, 20, BLACK);        
       DrawText("SCORE: ", configTetris::SCOREPOSX-110, configTetris::SCOREPOSY+10, 20, BLACK);        
