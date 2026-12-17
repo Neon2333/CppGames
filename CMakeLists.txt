@@ -11,11 +11,13 @@ add_executable(${PROJECT_NAME} ./src/main.cpp)
 target_sources(${PROJECT_NAME} PRIVATE
     3rdParty/raylib_msvc16/include/raylib.h
     3rdParty/spdlog/include/spdlog/spdlog.h
+    3rdParty/raygui/raygui.h
 
     src/common/logger.hpp
     src/common/logger.cpp
     src/common/utils.hpp
     src/common/utils.cpp
+    src/common/raygui_impl.cpp
 
     src/game/tetris/tetris.hpp
     src/game/tetris/tetris.cpp
@@ -41,6 +43,7 @@ target_include_directories(${PROJECT_NAME} PRIVATE
     ${CMAKE_CURRENT_SOURCE_DIR}/src
     ${CMAKE_CURRENT_SOURCE_DIR}/3rdParty/spdlog/include
     ${CMAKE_CURRENT_SOURCE_DIR}/3rdParty/raylib_msvc16/include
+    ${CMAKE_CURRENT_SOURCE_DIR}/3rdParty/raygui
 )
 
 target_link_directories(${PROJECT_NAME} PRIVATE ${RAYLIB_DIR}/lib)

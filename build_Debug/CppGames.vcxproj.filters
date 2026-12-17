@@ -10,6 +10,9 @@
     <ClCompile Include="E:\WorkSpace\Coding\CppGames\src\common\utils.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="E:\WorkSpace\Coding\CppGames\src\common\raygui_impl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
     <ClCompile Include="E:\WorkSpace\Coding\CppGames\src\game\tetris\tetris.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
@@ -22,6 +25,9 @@
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="E:\WorkSpace\Coding\CppGames\3rdParty\spdlog\include\spdlog\spdlog.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\WorkSpace\Coding\CppGames\3rdParty\raygui\raygui.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="E:\WorkSpace\Coding\CppGames\src\common\logger.hpp">

@@ -86,7 +86,7 @@
   </PropertyGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
     <ClCompile>
-      <AdditionalIncludeDirectories>E:\WorkSpace\Coding\CppGames\src;E:\WorkSpace\Coding\CppGames\3rdParty\spdlog\include;E:\WorkSpace\Coding\CppGames\3rdParty\raylib_msvc16\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>E:\WorkSpace\Coding\CppGames\src;E:\WorkSpace\Coding\CppGames\3rdParty\spdlog\include;E:\WorkSpace\Coding\CppGames\3rdParty\raylib_msvc16\include;E:\WorkSpace\Coding\CppGames\3rdParty\raygui;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
       <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
       <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
@@ -113,10 +113,10 @@
     </ClCompile>
     <ResourceCompile>
       <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>E:\WorkSpace\Coding\CppGames\src;E:\WorkSpace\Coding\CppGames\3rdParty\spdlog\include;E:\WorkSpace\Coding\CppGames\3rdParty\raylib_msvc16\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>E:\WorkSpace\Coding\CppGames\src;E:\WorkSpace\Coding\CppGames\3rdParty\spdlog\include;E:\WorkSpace\Coding\CppGames\3rdParty\raylib_msvc16\include;E:\WorkSpace\Coding\CppGames\3rdParty\raygui;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ResourceCompile>
     <Midl>
-      <AdditionalIncludeDirectories>E:\WorkSpace\Coding\CppGames\src;E:\WorkSpace\Coding\CppGames\3rdParty\spdlog\include;E:\WorkSpace\Coding\CppGames\3rdParty\raylib_msvc16\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>E:\WorkSpace\Coding\CppGames\src;E:\WorkSpace\Coding\CppGames\3rdParty\spdlog\include;E:\WorkSpace\Coding\CppGames\3rdParty\raylib_msvc16\include;E:\WorkSpace\Coding\CppGames\3rdParty\raygui;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
       <HeaderFileName>%(Filename).h</HeaderFileName>
       <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
@@ -155,7 +155,7 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
     <ClCompile>
-      <AdditionalIncludeDirectories>E:\WorkSpace\Coding\CppGames\src;E:\WorkSpace\Coding\CppGames\3rdParty\spdlog\include;E:\WorkSpace\Coding\CppGames\3rdParty\raylib_msvc16\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>E:\WorkSpace\Coding\CppGames\src;E:\WorkSpace\Coding\CppGames\3rdParty\spdlog\include;E:\WorkSpace\Coding\CppGames\3rdParty\raylib_msvc16\include;E:\WorkSpace\Coding\CppGames\3rdParty\raygui;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
       <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
       <BasicRuntimeChecks>Default</BasicRuntimeChecks>
@@ -183,10 +183,10 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
     </ClCompile>
     <ResourceCompile>
       <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>E:\WorkSpace\Coding\CppGames\src;E:\WorkSpace\Coding\CppGames\3rdParty\spdlog\include;E:\WorkSpace\Coding\CppGames\3rdParty\raylib_msvc16\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>E:\WorkSpace\Coding\CppGames\src;E:\WorkSpace\Coding\CppGames\3rdParty\spdlog\include;E:\WorkSpace\Coding\CppGames\3rdParty\raylib_msvc16\include;E:\WorkSpace\Coding\CppGames\3rdParty\raygui;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ResourceCompile>
     <Midl>
-      <AdditionalIncludeDirectories>E:\WorkSpace\Coding\CppGames\src;E:\WorkSpace\Coding\CppGames\3rdParty\spdlog\include;E:\WorkSpace\Coding\CppGames\3rdParty\raylib_msvc16\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>E:\WorkSpace\Coding\CppGames\src;E:\WorkSpace\Coding\CppGames\3rdParty\spdlog\include;E:\WorkSpace\Coding\CppGames\3rdParty\raylib_msvc16\include;E:\WorkSpace\Coding\CppGames\3rdParty\raygui;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
       <HeaderFileName>%(Filename).h</HeaderFileName>
       <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
@@ -226,7 +226,7 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
     <ClCompile>
-      <AdditionalIncludeDirectories>E:\WorkSpace\Coding\CppGames\src;E:\WorkSpace\Coding\CppGames\3rdParty\spdlog\include;E:\WorkSpace\Coding\CppGames\3rdParty\raylib_msvc16\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>E:\WorkSpace\Coding\CppGames\src;E:\WorkSpace\Coding\CppGames\3rdParty\spdlog\include;E:\WorkSpace\Coding\CppGames\3rdParty\raylib_msvc16\include;E:\WorkSpace\Coding\CppGames\3rdParty\raygui;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
       <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
       <BasicRuntimeChecks>Default</BasicRuntimeChecks>
@@ -254,10 +254,10 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
     </ClCompile>
     <ResourceCompile>
       <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>E:\WorkSpace\Coding\CppGames\src;E:\WorkSpace\Coding\CppGames\3rdParty\spdlog\include;E:\WorkSpace\Coding\CppGames\3rdParty\raylib_msvc16\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>E:\WorkSpace\Coding\CppGames\src;E:\WorkSpace\Coding\CppGames\3rdParty\spdlog\include;E:\WorkSpace\Coding\CppGames\3rdParty\raylib_msvc16\include;E:\WorkSpace\Coding\CppGames\3rdParty\raygui;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ResourceCompile>
     <Midl>
-      <AdditionalIncludeDirectories>E:\WorkSpace\Coding\CppGames\src;E:\WorkSpace\Coding\CppGames\3rdParty\spdlog\include;E:\WorkSpace\Coding\CppGames\3rdParty\raylib_msvc16\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>E:\WorkSpace\Coding\CppGames\src;E:\WorkSpace\Coding\CppGames\3rdParty\spdlog\include;E:\WorkSpace\Coding\CppGames\3rdParty\raylib_msvc16\include;E:\WorkSpace\Coding\CppGames\3rdParty\raygui;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
       <HeaderFileName>%(Filename).h</HeaderFileName>
       <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
@@ -296,7 +296,7 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
     <ClCompile>
-      <AdditionalIncludeDirectories>E:\WorkSpace\Coding\CppGames\src;E:\WorkSpace\Coding\CppGames\3rdParty\spdlog\include;E:\WorkSpace\Coding\CppGames\3rdParty\raylib_msvc16\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>E:\WorkSpace\Coding\CppGames\src;E:\WorkSpace\Coding\CppGames\3rdParty\spdlog\include;E:\WorkSpace\Coding\CppGames\3rdParty\raylib_msvc16\include;E:\WorkSpace\Coding\CppGames\3rdParty\raygui;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
       <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
       <BasicRuntimeChecks>Default</BasicRuntimeChecks>
@@ -323,10 +323,10 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
     </ClCompile>
     <ResourceCompile>
       <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>E:\WorkSpace\Coding\CppGames\src;E:\WorkSpace\Coding\CppGames\3rdParty\spdlog\include;E:\WorkSpace\Coding\CppGames\3rdParty\raylib_msvc16\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>E:\WorkSpace\Coding\CppGames\src;E:\WorkSpace\Coding\CppGames\3rdParty\spdlog\include;E:\WorkSpace\Coding\CppGames\3rdParty\raylib_msvc16\include;E:\WorkSpace\Coding\CppGames\3rdParty\raygui;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ResourceCompile>
     <Midl>
-      <AdditionalIncludeDirectories>E:\WorkSpace\Coding\CppGames\src;E:\WorkSpace\Coding\CppGames\3rdParty\spdlog\include;E:\WorkSpace\Coding\CppGames\3rdParty\raylib_msvc16\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>E:\WorkSpace\Coding\CppGames\src;E:\WorkSpace\Coding\CppGames\3rdParty\spdlog\include;E:\WorkSpace\Coding\CppGames\3rdParty\raylib_msvc16\include;E:\WorkSpace\Coding\CppGames\3rdParty\raygui;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
       <HeaderFileName>%(Filename).h</HeaderFileName>
       <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
@@ -424,10 +424,12 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
     <ClCompile Include="E:\WorkSpace\Coding\CppGames\src\main.cpp" />
     <ClInclude Include="E:\WorkSpace\Coding\CppGames\3rdParty\raylib_msvc16\include\raylib.h" />
     <ClInclude Include="E:\WorkSpace\Coding\CppGames\3rdParty\spdlog\include\spdlog\spdlog.h" />
+    <ClInclude Include="E:\WorkSpace\Coding\CppGames\3rdParty\raygui\raygui.h" />
     <ClInclude Include="E:\WorkSpace\Coding\CppGames\src\common\logger.hpp" />
     <ClCompile Include="E:\WorkSpace\Coding\CppGames\src\common\logger.cpp" />
     <ClInclude Include="E:\WorkSpace\Coding\CppGames\src\common\utils.hpp" />
     <ClCompile Include="E:\WorkSpace\Coding\CppGames\src\common\utils.cpp" />
+    <ClCompile Include="E:\WorkSpace\Coding\CppGames\src\common\raygui_impl.cpp" />
     <ClInclude Include="E:\WorkSpace\Coding\CppGames\src\game\tetris\tetris.hpp" />
     <ClCompile Include="E:\WorkSpace\Coding\CppGames\src\game\tetris\tetris.cpp" />
     <ClInclude Include="E:\WorkSpace\Coding\CppGames\src\game\tetris\render.hpp" />

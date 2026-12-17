@@ -31,7 +31,7 @@ void InitTetris()
       configTetris::GAMEAREA_HEIGHT_GRID_COUNT, configTetris::GAMEAREA_WIDTH_GRID_COUNT, configTetris::GRIDSIZE);
 
    SetTargetFPS(configTetris::FPS);
-   InitWindow(configTetris::WINDOW_WIDTH, configTetris::WINDOW_HEIGHT, "CppGames");
+   // InitWindow(configTetris::WINDOW_WIDTH, configTetris::WINDOW_HEIGHT, "CppGames");
 }
 
 void TetrisMainLoop()
@@ -116,7 +116,7 @@ void TetrisMainLoop()
       // 游戏结束
       if(gameState==GameState::GameOver)
       {
-         DrawText("GAME OVER..", configTetris::GAMESTATEPOSX ,configTetris::GAMESTATEPOSY, 40, RED);
+         DrawText("GAME OVER..", configTetris::GAMEOVERPOSX ,configTetris::GAMEOVERPOSY, 40, RED);
          EndDrawing();
          continue;
       }
