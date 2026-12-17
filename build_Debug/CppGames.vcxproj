@@ -422,6 +422,7 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="E:\WorkSpace\Coding\CppGames\src\main.cpp" />
+    <ClInclude Include="E:\WorkSpace\Coding\CppGames\src\config.hpp" />
     <ClInclude Include="E:\WorkSpace\Coding\CppGames\3rdParty\raylib_msvc16\include\raylib.h" />
     <ClInclude Include="E:\WorkSpace\Coding\CppGames\3rdParty\spdlog\include\spdlog\spdlog.h" />
     <ClInclude Include="E:\WorkSpace\Coding\CppGames\3rdParty\raygui\raygui.h" />
@@ -430,11 +431,12 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
     <ClInclude Include="E:\WorkSpace\Coding\CppGames\src\common\utils.hpp" />
     <ClCompile Include="E:\WorkSpace\Coding\CppGames\src\common\utils.cpp" />
     <ClCompile Include="E:\WorkSpace\Coding\CppGames\src\common\raygui_impl.cpp" />
-    <ClInclude Include="E:\WorkSpace\Coding\CppGames\src\game\tetris\tetris.hpp" />
-    <ClCompile Include="E:\WorkSpace\Coding\CppGames\src\game\tetris\tetris.cpp" />
+    <ClInclude Include="E:\WorkSpace\Coding\CppGames\src\game\tetris\assets.hpp" />
+    <ClInclude Include="E:\WorkSpace\Coding\CppGames\src\game\tetris\grid.hpp" />
     <ClInclude Include="E:\WorkSpace\Coding\CppGames\src\game\tetris\render.hpp" />
     <ClCompile Include="E:\WorkSpace\Coding\CppGames\src\game\tetris\render.cpp" />
-    <ClInclude Include="E:\WorkSpace\Coding\CppGames\src\game\tetris\assets.hpp" />
+    <ClInclude Include="E:\WorkSpace\Coding\CppGames\src\game\tetris\tetris.hpp" />
+    <ClCompile Include="E:\WorkSpace\Coding\CppGames\src\game\tetris\tetris.cpp" />
   </ItemGroup>
   <ItemGroup />
   <ItemGroup>

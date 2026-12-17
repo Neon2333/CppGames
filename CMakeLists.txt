@@ -9,6 +9,8 @@ set(RAYLIB_DIR ${CMAKE_CURRENT_SOURCE_DIR}/3rdParty/raylib_msvc16)
 add_executable(${PROJECT_NAME} ./src/main.cpp)
 
 target_sources(${PROJECT_NAME} PRIVATE
+    ./src/config.hpp
+
     3rdParty/raylib_msvc16/include/raylib.h
     3rdParty/spdlog/include/spdlog/spdlog.h
     3rdParty/raygui/raygui.h
@@ -19,11 +21,12 @@ target_sources(${PROJECT_NAME} PRIVATE
     src/common/utils.cpp
     src/common/raygui_impl.cpp
 
-    src/game/tetris/tetris.hpp
-    src/game/tetris/tetris.cpp
+    src/game/tetris/assets.hpp
+    src/game/tetris/grid.hpp
     src/game/tetris/render.hpp
     src/game/tetris/render.cpp
-    src/game/tetris/assets.hpp
+    src/game/tetris/tetris.hpp
+    src/game/tetris/tetris.cpp
 
     # src/math/EulerAngle.hpp
     # src/math/MathAlgorithm.cpp

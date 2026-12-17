@@ -2,11 +2,12 @@
 #include "./game/tetris/tetris.hpp"
 #include "./common/logger.hpp"
 #include <raygui.h>
+#include "config.hpp"
 
 int main(int argc, char** argv)
 {
     InitSpdlog();
-    InitWindow(36*30, 36*24, "CppGames");
+    InitWindow(configMain::WINDOW_WIDTH, configMain::WINDOW_HEIGHT, "CppGames");
     LOGGER_INFO << "system initialize complete..\n";
 
     // 子系统选择
@@ -27,9 +28,14 @@ int main(int argc, char** argv)
         GuiSetStyle(DEFAULT, TEXT_SIZE, 22);    // raygui设置全局字体
 
         // 菜单
-        DrawText("Choose Game", 36*15-75, 36*12-300, 20, BLACK);
+        const float halfWidth = configMain::WINDOW_WIDTH*0.5;
+        const float halfHeight = configMain::WINDOW_HEIGHT*0.5;
+        // DrawText("Choose Game", halfWidth-75, halfHeight-300, 20, BLACK);
+        DrawText("Choose Game", configMain::LISTPOSX+configMain::LIST_WIDTH*0.5, configMain::LISTPOSY-50, 20, BLACK);
         int scrollIndex = 0;
-        GuiListView({36*15-140, 36*12-250, 300, 500}, "Tetris;Fps", &scrollIndex, &activeGameIndex);
+        GuiListView(
+            {configMain::LISTPOSX, configMain::LISTPOSY, configMain::LIST_WIDTH, configMain::LIST_HEIGHT}, 
+            "Tetris;Fps", &scrollIndex, &activeGameIndex);
         if(activeGameIndex>=0)
         {
             cursys = (CurSys)activeGameIndex;

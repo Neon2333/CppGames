@@ -2,7 +2,7 @@
 #include <raylib.h>
 #include <assert.h>
 #include <iostream>
-#include "config.hpp"
+#include "../../config.hpp"
 #include "assets.hpp"
 #include "grid.hpp"
 #include "render.hpp"
@@ -28,7 +28,7 @@ enum class GameState
 void InitTetris()
 {
    Grid::InitGrid(Vector2{configTetris::GAMEAREA_POSX,configTetris::GAMEAREA_POSY}, 
-      configTetris::GAMEAREA_HEIGHT_GRID_COUNT, configTetris::GAMEAREA_WIDTH_GRID_COUNT, configTetris::GRIDSIZE);
+      configTetris::GAMEAREA_HEIGHT_GRID_COUNT, configTetris::GAMEAREA_WIDTH_GRID_COUNT, configMain::GRIDSIZE);
 
    SetTargetFPS(configTetris::FPS);
    // InitWindow(configTetris::WINDOW_WIDTH, configTetris::WINDOW_HEIGHT, "CppGames");
@@ -108,7 +108,7 @@ void TetrisMainLoop()
 
       DrawRectangleLines(configTetris::NEXTSHAPEPOSX-100, configTetris::NEXTSHAPEPOSY-50, 300, 250, PURPLE);
       DrawText("Next: ", configTetris::NEXTSHAPEPOSX-80, configTetris::NEXTSHAPEPOSY+10, 20, BLACK);        
-      DrawText("SCORE: ", configTetris::SCOREPOSX-110, configTetris::SCOREPOSY+10, 20, BLACK);        
+      DrawText("Score: ", configTetris::SCOREPOSX-110, configTetris::SCOREPOSY+10, 20, BLACK);        
       DrawText(std::to_string(score).c_str(), configTetris::SCOREPOSX, configTetris::SCOREPOSY, 40, RED);        
       render.RenderGrid(Grid::GetInstance(), GREEN, ORANGE);
 
@@ -160,7 +160,7 @@ void TetrisMainLoop()
          if(IsKeyDown((int)KEY_A))
          {
             posTmp.x+=configTetris::DELTA*configTetris::moveVelocity;
-            if(posTmp.x>=configTetris::GRIDSIZE)
+            if(posTmp.x>=configMain::GRIDSIZE)
             {
                shape.TryStep(Grid::GetInstance(), 0);
                posTmp.x=0.0f;
@@ -169,7 +169,7 @@ void TetrisMainLoop()
          else if(IsKeyDown((int)KEY_D))
          {
             posTmp.x+=configTetris::DELTA*configTetris::moveVelocity;
-            if(posTmp.x>=configTetris::GRIDSIZE)
+            if(posTmp.x>=configMain::GRIDSIZE)
             {
                shape.TryStep(Grid::GetInstance(), 1);
                posTmp.x=0.0f;
@@ -177,7 +177,7 @@ void TetrisMainLoop()
          }
 
          posTmp.y+=configTetris::DELTA*dropVelocity;
-         if(posTmp.y>=configTetris::GRIDSIZE)
+         if(posTmp.y>=configMain::GRIDSIZE)
          {
             shape.TryStep(Grid::GetInstance(), 2);
             posTmp.y=0.0f;
@@ -215,7 +215,7 @@ void TetrisMainLoop()
       default:
          Assert(false,"wrong shape..");
       }
-      render.RenderShape(shape, configTetris::GRIDSIZE, shapeColor);
+      render.RenderShape(shape, configMain::GRIDSIZE, shapeColor);
 
       Color nextShapeColor;
       switch(shapeNext.GetType())
@@ -238,7 +238,7 @@ void TetrisMainLoop()
       default:
          Assert(false,"wrong shape..");
       }
-      render.RenderShape(shapeNext, configTetris::GRIDSIZE, nextShapeColor);
+      render.RenderShape(shapeNext, configMain::GRIDSIZE, nextShapeColor);
 
       EndDrawing();
    }
