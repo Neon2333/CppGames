@@ -1,2 +1,2 @@
-#define RAYGUI_IMPLEMENTATION // 在这里定义宏
+#define RAYGUI_IMPLEMENTATION // 这里放宏，并放置.h库包含的重定义
 #include <raygui.h>

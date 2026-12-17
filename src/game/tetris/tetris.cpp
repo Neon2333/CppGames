@@ -112,6 +112,11 @@ void TetrisMainLoop()
       DrawText(std::to_string(score).c_str(), configTetris::SCOREPOSX, configTetris::SCOREPOSY, 40, RED);        
       render.RenderGrid(Grid::GetInstance(), GREEN, ORANGE);
 
+      // 退出游戏quit
+      if(IsKeyPressed(KEY_Q))
+      {
+         break; 
+      }
 
       // 游戏结束
       if(gameState==GameState::GameOver)
