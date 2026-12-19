@@ -2,7 +2,8 @@
 #include <raylib.h>
 #include <assert.h>
 #include <iostream>
-#include "../../config.hpp"
+// #include "../../config.hpp"
+#include "config.hpp"
 #include "assets.hpp"
 #include "grid.hpp"
 #include "render.hpp"
@@ -28,7 +29,7 @@ enum class GameState
 void InitTetris()
 {
    Grid::InitGrid(Vector2{configTetris::GAMEAREA_POSX,configTetris::GAMEAREA_POSY}, 
-      configTetris::GAMEAREA_HEIGHT_GRID_COUNT, configTetris::GAMEAREA_WIDTH_GRID_COUNT, configMain::GRIDSIZE);
+      configTetris::GAMEAREA_HEIGHT_GRID_COUNT, configTetris::GAMEAREA_WIDTH_GRID_COUNT, configTetris::GRIDSIZE);
 
    SetTargetFPS(configTetris::FPS);
    // InitWindow(configTetris::WINDOW_WIDTH, configTetris::WINDOW_HEIGHT, "CppGames");
@@ -160,7 +161,7 @@ void TetrisMainLoop()
          if(IsKeyDown((int)KEY_A))
          {
             posTmp.x+=configTetris::DELTA*configTetris::moveVelocity;
-            if(posTmp.x>=configMain::GRIDSIZE)
+            if(posTmp.x>=configTetris::GRIDSIZE)
             {
                shape.TryStep(Grid::GetInstance(), 0);
                posTmp.x=0.0f;
@@ -169,7 +170,7 @@ void TetrisMainLoop()
          else if(IsKeyDown((int)KEY_D))
          {
             posTmp.x+=configTetris::DELTA*configTetris::moveVelocity;
-            if(posTmp.x>=configMain::GRIDSIZE)
+            if(posTmp.x>=configTetris::GRIDSIZE)
             {
                shape.TryStep(Grid::GetInstance(), 1);
                posTmp.x=0.0f;
@@ -177,7 +178,7 @@ void TetrisMainLoop()
          }
 
          posTmp.y+=configTetris::DELTA*dropVelocity;
-         if(posTmp.y>=configMain::GRIDSIZE)
+         if(posTmp.y>=configTetris::GRIDSIZE)
          {
             shape.TryStep(Grid::GetInstance(), 2);
             posTmp.y=0.0f;
@@ -215,7 +216,7 @@ void TetrisMainLoop()
       default:
          Assert(false,"wrong shape..");
       }
-      render.RenderShape(shape, configMain::GRIDSIZE, shapeColor);
+      render.RenderShape(shape, configTetris::GRIDSIZE, shapeColor);
 
       Color nextShapeColor;
       switch(shapeNext.GetType())
@@ -238,7 +239,7 @@ void TetrisMainLoop()
       default:
          Assert(false,"wrong shape..");
       }
-      render.RenderShape(shapeNext, configMain::GRIDSIZE, nextShapeColor);
+      render.RenderShape(shapeNext, configTetris::GRIDSIZE, nextShapeColor);
 
       EndDrawing();
    }

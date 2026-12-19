@@ -21,6 +21,9 @@ target_sources(${PROJECT_NAME} PRIVATE
     src/common/utils.cpp
     src/common/raygui_impl.cpp
 
+    src/game/fps/fps.hpp
+    src/game/fps/fps.cpp
+
     src/game/tetris/assets.hpp
     src/game/tetris/grid.hpp
     src/game/tetris/render.hpp

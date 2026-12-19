@@ -1,0 +1,262 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1840 1680" width="1840" height="1680" style="background:#f4f7fb;font-family:'Microsoft YaHei','PingFang SC',sans-serif;">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#333"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#d62728"/>
+    </marker>
+    <marker id="arrPurp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#6d28d9"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#15803d"/>
+    </marker>
+    <style>
+      .panel { fill: #ffffff; stroke: #d9e2ec; stroke-width: 1.5; rx: 10; }
+      .drawbox { fill: #fafcff; stroke: #e2e8f0; stroke-width: 1.2; rx: 6; }
+      .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.3; rx: 6; }
+      .formula-box { fill: #fffdf5; stroke: #f59e0b; stroke-width: 1.5; rx: 8; }
+      .formula-title { font-size: 15.5px; font-weight: bold; fill: #92400e; }
+      .formula-step { font-size: 13.5px; font-weight: bold; fill: #1e293b; }
+      .formula-note { font-size: 12px; fill: #57534e; }
+      .t-title { font-size: 18px; font-weight: bold; fill: #102a43; }
+      .t-sub { font-size: 13px; fill: #486581; }
+      .lbl { font-size: 12.5px; font-weight: bold; paint-order: stroke; stroke: #ffffff; stroke-width: 4.5px; }
+      .lbl-sm { font-size: 11.5px; fill: #334e68; paint-order: stroke; stroke: #ffffff; stroke-width: 4px; }
+      .pt { stroke: #ffffff; stroke-width: 1.8; }
+    </style>
+  </defs>
+
+  <!-- ================= 面板 1：视角正对墙面 (theta = 0°) ================= -->
+  <rect x="20" y="15" width="1800" height="735" class="panel"/>
+  <text x="40" y="46" class="t-title">1. 视角正对墙面（PlayerAngle = 墙法线，偏航角 θ = 0°）：FOV_x、FOV_y 与屏幕宽高比 W/H 推导</text>
+  <text x="40" y="68" class="t-sub">正对时所有射线轴向深度 d_⊥ = d_wall（恒定）；俯视图看水平半宽 W/2，侧视图看垂直半高 H/2</text>
+
+  <!-- 1A 俯视图 -->
+  <rect x="35" y="82" width="610" height="645" class="drawbox"/>
+  <text x="52" y="108" font-size="15" font-weight="bold" fill="#102a43">1A. 俯视图（水平面 X-Z）：求 FOV_x</text>
+
+  <circle cx="100" cy="420" r="6.5" fill="#111" class="pt"/>
+  <text x="52" y="412" class="lbl">O (眼睛)</text>
+
+  <line x1="100" y1="420" x2="560" y2="420" stroke="#d62728" stroke-width="2.6" marker-end="url(#arrRed)"/>
+  <text x="460" y="410" class="lbl" fill="#d62728">光轴 Z 轴</text>
+
+  <line x1="280" y1="290" x2="280" y2="550" stroke="#2ca02c" stroke-width="5"/>
+  <circle cx="280" cy="420" r="5" fill="#2ca02c" class="pt"/>
+  <circle cx="280" cy="290" r="5.5" fill="#2ca02c" class="pt"/>
+  <circle cx="280" cy="550" r="5.5" fill="#2ca02c" class="pt"/>
+
+  <path d="M 268 420 L 268 408 L 280 408" fill="none" stroke="#333" stroke-width="1.4"/>
+  <text x="286" y="436" class="lbl">C (直角)</text>
+  <text x="288" y="280" class="lbl" fill="#15803d">E (屏幕右边缘)</text>
+  <text x="288" y="572" class="lbl" fill="#15803d">E' (屏幕左边缘)</text>
+
+  <line x1="100" y1="420" x2="280" y2="290" stroke="#15803d" stroke-width="2" stroke-dasharray="6 4"/>
+  <line x1="100" y1="420" x2="280" y2="550" stroke="#15803d" stroke-width="1.6" stroke-dasharray="6 4"/>
+
+  <line x1="298" y1="290" x2="298" y2="420" stroke="#15803d" stroke-width="1.8" marker-start="url(#arrGreen)" marker-end="url(#arrGreen)"/>
+  <text x="306" y="360" class="lbl" fill="#15803d">W/2 (半屏宽)</text>
+
+  <line x1="100" y1="595" x2="280" y2="595" stroke="#333" stroke-width="1.8" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text x="175" y="588" class="lbl">f (焦距)</text>
+
+  <path d="M 165 420 A 65 65 0 0 0 155 389" fill="none" stroke="#15803d" stroke-width="2"/>
+  <text x="112" y="372" class="lbl" fill="#15803d">θ_x = FOV_x / 2</text>
+  <text x="52" y="270" class="lbl-sm" fill="#334e68">视线 OE</text>
+
+  <line x1="540" y1="190" x2="540" y2="650" stroke="#1f77b4" stroke-width="5"/>
+  <text x="470" y="180" class="lbl" fill="#1d4ed8">固定墙 (正对垂直)</text>
+
+  <line x1="100" y1="630" x2="540" y2="630" stroke="#0f766e" stroke-width="2" marker-start="url(#arrTeal)" marker-end="url(#arrTeal)"/>
+  <text x="230" y="648" class="lbl" fill="#0f766e">d_wall = d_⊥ (正对恒定)</text>
+
+  <rect x="42" y="128" width="255" height="68" class="formula-box"/>
+  <text x="54" y="152" class="formula-step" fill="#15803d">直角三角形 OCE:</text>
+  <text x="54" y="174" class="formula-step">tan(FOV_x / 2) = (W/2) / f</text>
+  <text x="54" y="190" class="formula-note">θ_x = FOV_x / 2，CE = W/2，OC = f</text>
+
+  <!-- 1B 侧视图 -->
+  <rect x="660" y="82" width="610" height="645" class="drawbox"/>
+  <text x="677" y="108" font-size="15" font-weight="bold" fill="#102a43">1B. 侧视图（垂直面 Y-Z）：求 FOV_y 与墙高相似三角形</text>
+
+  <circle cx="730" cy="420" r="6.5" fill="#111" class="pt"/>
+  <text x="680" y="412" class="lbl">O (眼睛)</text>
+
+  <line x1="730" y1="420" x2="1220" y2="420" stroke="#d62728" stroke-width="2.6" marker-end="url(#arrRed)"/>
+  <text x="1110" y="410" class="lbl" fill="#d62728">光轴 Z 轴</text>
+
+  <line x1="910" y1="260" x2="910" y2="580" stroke="#2ca02c" stroke-width="5"/>
+  <circle cx="910" cy="420" r="5" fill="#2ca02c" class="pt"/>
+  <circle cx="910" cy="260" r="5.5" fill="#2ca02c" class="pt"/>
+  <circle cx="910" cy="580" r="5.5" fill="#2ca02c" class="pt"/>
+
+  <path d="M 898 420 L 898 408 L 910 408" fill="none" stroke="#333" stroke-width="1.4"/>
+  <text x="916" y="438" class="lbl">C</text>
+  <text x="918" y="250" class="lbl" fill="#15803d">屏幕顶 (+H/2)</text>
+  <text x="918" y="598" class="lbl" fill="#15803d">屏幕底 (-H/2)</text>
+
+  <line x1="730" y1="420" x2="910" y2="260" stroke="#15803d" stroke-width="2" stroke-dasharray="6 4"/>
+  <line x1="730" y1="420" x2="910" y2="580" stroke="#15803d" stroke-width="1.6" stroke-dasharray="6 4"/>
+
+  <line x1="928" y1="260" x2="928" y2="420" stroke="#15803d" stroke-width="1.8" marker-start="url(#arrGreen)" marker-end="url(#arrGreen)"/>
+  <text x="936" y="340" class="lbl" fill="#15803d">H/2 (半屏高)</text>
+
+  <line x1="730" y1="615" x2="910" y2="615" stroke="#333" stroke-width="1.8" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text x="805" y="608" class="lbl">f (焦距)</text>
+
+  <path d="M 795 420 A 65 65 0 0 0 785 386" fill="none" stroke="#15803d" stroke-width="2"/>
+  <text x="742" y="370" class="lbl" fill="#15803d">θ_y = FOV_y / 2</text>
+
+  <line x1="1170" y1="160" x2="1170" y2="670" stroke="#1f77b4" stroke-width="5"/>
+  <text x="1095" y="152" class="lbl" fill="#1d4ed8">固定墙截面</text>
+
+  <line x1="730" y1="420" x2="1170" y2="260" stroke="#ff7f0e" stroke-width="2"/>
+  <circle cx="1170" cy="260" r="5.5" fill="#ff7f0e" class="pt"/>
+  <circle cx="910" cy="353.6" r="4.5" fill="#ff7f0e" class="pt"/>
+  <line x1="910" y1="420" x2="910" y2="353.6" stroke="#ff7f0e" stroke-width="3.5"/>
+  <text x="922" y="388" class="lbl" fill="#c2410c">Δy (屏幕偏移)</text>
+
+  <line x1="1152" y1="260" x2="1152" y2="420" stroke="#0f766e" stroke-width="1.8" marker-start="url(#arrTeal)" marker-end="url(#arrTeal)"/>
+  <text x="1075" y="345" class="lbl" fill="#0f766e">h_wall</text>
+
+  <line x1="730" y1="650" x2="1170" y2="650" stroke="#6d28d9" stroke-width="2" marker-start="url(#arrPurp)" marker-end="url(#arrPurp)"/>
+  <text x="880" y="668" class="lbl" fill="#6d28d9">d_⊥ = d_wall = 440 (正对相等)</text>
+
+  <rect x="672" y="128" width="275" height="86" class="formula-box"/>
+  <text x="684" y="150" class="formula-step" fill="#15803d">1) 屏幕边缘：tan(FOV_y/2)=(H/2)/f</text>
+  <text x="684" y="174" class="formula-step" fill="#c2410c">2) 墙顶相似：Δy / f = h_wall / d_⊥</text>
+  <text x="684" y="196" class="formula-note">注意：墙顶仰角 φ ≠ FOV_y/2 (除非贴满屏)</text>
+
+  <!-- 1C 右侧公式推导总栏 -->
+  <rect x="1290" y="82" width="515" height="645" class="formula-box"/>
+  <text x="1308" y="114" class="formula-title">1C. 联立推导：屏幕宽高比与投影高度公式</text>
+  <line x1="1308" y1="124" x2="1786" y2="124" stroke="#f59e0b"/>
+
+  <text x="1308" y="156" class="formula-step" fill="#15803d">第一步：俯视图直角三角形 OCE</text>
+  <text x="1326" y="184" class="formula-step">tan(FOV_x / 2) = (W / 2) / f</text>
+  <text x="1326" y="208" class="formula-note">其中 W 为屏幕/显示区域总宽度，CE = W/2</text>
+
+  <text x="1308" y="248" class="formula-step" fill="#15803d">第二步：侧视图直角三角形 OCE_y</text>
+  <text x="1326" y="276" class="formula-step">tan(FOV_y / 2) = (H / 2) / f</text>
+  <text x="1326" y="300" class="formula-note">其中 H 为屏幕总高度，CE_y = H/2</text>
+
+  <text x="1308" y="340" class="formula-step" fill="#1d4ed8">第三步：联立消去焦距 f</text>
+  <text x="1326" y="368" class="formula-step">f = W / [ 2·tan(FOV_x / 2) ]</text>
+  <text x="1326" y="394" class="formula-step">f = H / [ 2·tan(FOV_y / 2) ]</text>
+  <text x="1326" y="426" class="formula-step" fill="#b91c1c">⟹ tan(FOV_x / 2) / tan(FOV_y / 2) = W / H</text>
+  <text x="1326" y="450" class="formula-note">这就是屏幕（显示区域）的宽高比 Aspect Ratio。</text>
+
+  <line x1="1308" y1="470" x2="1786" y2="470" stroke="#f59e0b" stroke-dasharray="4 4"/>
+
+  <text x="1308" y="502" class="formula-step" fill="#6d28d9">第四步：由两个相似三角形求墙顶偏移 Δy</text>
+  <text x="1326" y="530" class="formula-step">Δy / f = h_wall / d_⊥</text>
+  <text x="1326" y="558" class="formula-step">⟹ Δy = f · (h_wall / d_⊥)</text>
+
+  <text x="1308" y="598" class="formula-step" fill="#c2410c">第五步：代入 f 得最终投影公式</text>
+  <text x="1326" y="626" class="formula-step">Δy = [ H / (2·tan(FOV_y / 2)) ] · (h_wall / d_⊥)</text>
+  <text x="1326" y="654" class="formula-step">nCeiling = H/2 − Δy ；nFloor = H/2 + Δy</text>
+  <text x="1326" y="678" class="formula-note">正对墙时 d_⊥ = d_wall；斜看墙时用各自射线 d_⊥ = d_ray·cosα。</text>
+  <text x="1326" y="702" class="formula-note">原代码归一化：取 h_wall 与 tan(FOV_y/2) 为常数，简化为 H / d_⊥。</text>
+
+  <!-- ================= 面板 2：斜墙 12° 对比 ================= -->
+  <rect x="20" y="765" width="1800" height="895" class="panel"/>
+  <text x="40" y="798" class="t-title">2. 对比：当 PlayerAngle 偏航 12°（斜看固定墙面）时，d_⊥ ≠ d_wall，垂足 Q₂ 在墙后</text>
+
+  <!-- 2A 俯视图斜墙 -->
+  <rect x="35" y="815" width="885" height="825" class="drawbox"/>
+  <text x="52" y="842" font-size="15" font-weight="bold" fill="#102a43">2A. 俯视图（偏航 12°）：P₂ 在墙上（橙），光轴垂足 Q₂ 在墙后（紫）</text>
+
+  <line x1="720" y1="890" x2="720" y2="1450" stroke="#1f77b4" stroke-width="5"/>
+  <text x="732" y="915" font-size="13" font-weight="bold" fill="#1d4ed8">物理墙 X = d_wall = 600</text>
+
+  <line x1="120" y1="1350" x2="720" y2="1350" stroke="#0f766e" stroke-width="2.2" stroke-dasharray="7 5" marker-start="url(#arrTeal)" marker-end="url(#arrTeal)"/>
+  <rect x="305" y="1358" width="230" height="24" fill="#ecfdf5" stroke="#0f766e" rx="4"/>
+  <text x="313" y="1375" class="lbl" fill="#0f766e">d_wall = 600（世界法向）</text>
+
+  <circle cx="120" cy="1330" r="6.5" fill="#111" class="pt"/>
+  <text x="52" y="1335" class="lbl">Eye O</text>
+
+  <line x1="120" y1="1330" x2="820" y2="1181.2" stroke="#d62728" stroke-width="2.8" marker-end="url(#arrRed)"/>
+  <text x="705" y="1158" class="lbl" fill="#d62728">光轴 Z_cam (偏航 12°)</text>
+
+  <line x1="259.9" y1="1218.5" x2="293.1" y2="1374.9" stroke="#2ca02c" stroke-width="5"/>
+  <text x="175" y="1180" class="lbl" fill="#15803d">屏幕 Z_cam = f</text>
+
+  <line x1="120" y1="1330" x2="720" y2="1062.9" stroke="#ff7f0e" stroke-width="2.5"/>
+  <circle cx="720" cy="1062.9" r="6" fill="#ff7f0e" class="pt"/>
+  <text x="450" y="1005" class="lbl" fill="#c2410c">P₂：物理墙命中点（橙，在墙上）</text>
+
+  <line x1="720" y1="1062.9" x2="748.3" y2="1196.4" stroke="#6d28d9" stroke-width="2" stroke-dasharray="6 4"/>
+  <circle cx="748.3" cy="1196.4" r="5.5" fill="#6d28d9" class="pt"/>
+  <rect x="765" y="1225" width="150" height="48" fill="#f5f3ff" stroke="#c4b5fd" rx="4"/>
+  <text x="773" y="1244" class="lbl" fill="#6d28d9">Q₂：光轴垂足（紫）</text>
+  <text x="773" y="1262" font-size="11.5" font-weight="bold" fill="#5b21b6">x=748.3 &gt; 720 在墙后</text>
+
+  <line x1="120" y1="1500" x2="748.3" y2="1196.4" stroke="#6d28d9" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.7"/>
+  <rect x="240" y="1475" width="390" height="46" fill="#f5f3ff" stroke="#c4b5fd" rx="4"/>
+  <text x="250" y="1494" class="lbl" fill="#6d28d9">OQ₂ = d_⊥ = d_ray·cosα = 642.4 ≠ d_wall(600)</text>
+  <text x="250" y="1512" class="lbl-sm" fill="#5b21b6">Q₂ 世界横坐标 = 642.4·cos12° = 628.3 &gt; 600</text>
+
+  <!-- ================= 2B：按第二张图修正（蓝带包住紫虚线，P2在蓝带顶边与紫虚线交点） ================= -->
+  <rect x="940" y="815" width="495" height="520" class="drawbox"/>
+  <text x="955" y="842" font-size="15" font-weight="bold" fill="#102a43">2B. 相机局部 Y-Z_cam：等深度面 vs 物理墙带（已修正）</text>
+
+  <!-- Z_cam 红色水平轴 -->
+  <line x1="985" y1="1125" x2="1410" y2="1125" stroke="#d62728" stroke-width="2.2" marker-end="url(#arrRed)"/>
+  <circle cx="985" cy="1125" r="6" fill="#111" class="pt"/>
+  <text x="940" y="1150" class="lbl">Eye O</text>
+
+  <!-- 绿色屏幕 Z_cam = f -->
+  <line x1="1065" y1="1035" x2="1065" y2="1215" stroke="#2ca02c" stroke-width="4.5"/>
+  <text x="1020" y="1022" class="lbl" fill="#15803d">屏幕 Z=f</text>
+
+  <!-- 蓝色物理墙投影带：加宽到 x=1150..1330，包住紫虚线 x=1275 -->
+  <rect x="1150" y="1000" width="180" height="230" fill="#cfe2f3" fill-opacity="0.55" stroke="#1f77b4" stroke-width="2" stroke-dasharray="6 4" rx="2"/>
+  <text x="1146" y="985" font-size="12" font-weight="bold" fill="#1d4ed8">物理墙投影带（偏航12°在Z_cam方向有宽度）</text>
+
+  <!-- 紫色等深度虚线 Z_cam = d_⊥，位于蓝带内部 x=1275 -->
+  <line x1="1275" y1="965" x2="1275" y2="1250" stroke="#6d28d9" stroke-width="2.4" stroke-dasharray="7 5"/>
+  <text x="1286" y="985" class="lbl" fill="#6d28d9">紫虚线 Z_cam = d_⊥</text>
+  <text x="1286" y="1003" class="lbl-sm" fill="#5b21b6">（当前射线等深度面）</text>
+
+  <!-- P2：在蓝带顶边 (y=1000) 与紫虚线 (x=1275) 交点 -->
+  <circle cx="1275" cy="1000" r="5.5" fill="#ff7f0e" class="pt"/>
+  <text x="1286" y="1042" class="lbl-sm" fill="#c2410c">P₂ 投影：蓝带顶边 ∩ 紫虚线</text>
+
+  <!-- 橙色视线 O -> P2 -->
+  <line x1="985" y1="1125" x2="1275" y2="1000" stroke="#ff7f0e" stroke-width="2.2"/>
+  <circle cx="1065" cy="1091.4" r="4.5" fill="#ff7f0e" class="pt"/>
+
+  <!-- h_wall 竖直高度：从红轴 y=1125 到 P2 y=1000 -->
+  <line x1="1304" y1="1000" x2="1304" y2="1125" stroke="#0f766e" stroke-width="2.2" marker-start="url(#arrTeal)" marker-end="url(#arrTeal)"/>
+  <text x="1312" y="1065" class="lbl" fill="#0f766e">h_wall</text>
+
+  <!-- 紫色 d_⊥ 双向尺寸线：Eye O -> 紫虚线 -->
+  <line x1="985" y1="1272" x2="1275" y2="1272" stroke="#6d28d9" stroke-width="2.4" marker-start="url(#arrPurp)" marker-end="url(#arrPurp)"/>
+  <rect x="1045" y="1280" width="175" height="22" fill="#f5f3ff" stroke="#c4b5fd" rx="4"/>
+  <text x="1053" y="1296" class="lbl" fill="#6d28d9">d_⊥ = 642.4（到紫虚线）</text>
+
+  <!-- 2C 右下说明卡 -->
+  <rect x="1455" y="815" width="350" height="520" class="card" stroke="#6d28d9"/>
+  <text x="1472" y="845" font-size="14.5" font-weight="bold" fill="#6d28d9">为什么第二张图对？</text>
+  <text x="1472" y="878" font-size="12.5" fill="#334e68">1. 偏航 12° 后，物理墙在相机深度</text>
+  <text x="1490" y="900" font-size="12.5" fill="#334e68">Z_cam 上展宽成蓝色投影带；</text>
+  <text x="1472" y="934" font-size="12.5" fill="#334e68">2. P₂ 是物理墙上的命中点，必须</text>
+  <text x="1490" y="956" font-size="12.5" fill="#334e68">落在蓝带内/边界上（橙点）；</text>
+  <text x="1472" y="990" font-size="12.5" fill="#334e68">3. 同时 P₂ 的深度为 d_⊥=642.4，</text>
+  <text x="1490" y="1012" font-size="12.5" fill="#6d28d9">所以紫虚线必须切过蓝带并经过 P₂；</text>
+  <text x="1472" y="1046" font-size="12.5" fill="#334e68">4. 第一张图把紫线和 P₂ 画在蓝带</text>
+  <text x="1490" y="1068" font-size="12.5" fill="#b91c1c">外面，等于命中点不在墙上，错误；</text>
+  <text x="1472" y="1104" font-size="12.5" fill="#334e68">5. h_wall 是从眼高轴到蓝带顶边 P₂</text>
+  <text x="1490" y="1126" font-size="12.5" fill="#334e68">的竖直高度；d_⊥ 是到紫线水平距；</text>
+  <text x="1472" y="1162" font-size="12.5" fill="#334e68">6. 透视缩放仍满足：</text>
+  <text x="1490" y="1188" font-size="13" font-weight="bold" fill="#b91c1c">Δy / f = h_wall / d_⊥</text>
+  <text x="1490" y="1214" font-size="13" font-weight="bold" fill="#b91c1c">Δy = [H/(2tan(FOV_y/2))]·(h_wall/d_⊥)</text>
+  <text x="1472" y="1250" font-size="12.5" fill="#334e68">7. 正对墙时蓝带收缩成单线，</text>
+  <text x="1490" y="1272" font-size="12.5" fill="#0f766e">此时 d_⊥ = d_wall。</text>
+</svg>

@@ -13,6 +13,9 @@
     <ClCompile Include="E:\WorkSpace\Coding\CppGames\src\common\raygui_impl.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="E:\WorkSpace\Coding\CppGames\src\game\fps\fps.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
     <ClCompile Include="E:\WorkSpace\Coding\CppGames\src\game\tetris\render.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
@@ -37,6 +40,9 @@
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="E:\WorkSpace\Coding\CppGames\src\common\utils.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\WorkSpace\Coding\CppGames\src\game\fps\fps.hpp">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="E:\WorkSpace\Coding\CppGames\src\game\tetris\assets.hpp">

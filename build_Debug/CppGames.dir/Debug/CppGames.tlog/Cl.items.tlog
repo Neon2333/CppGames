@@ -2,5 +2,6 @@ E:\WorkSpace\Coding\CppGames\src\main.cpp;E:\WorkSpace\Coding\CppGames\build_Deb
 E:\WorkSpace\Coding\CppGames\src\common\logger.cpp;E:\WorkSpace\Coding\CppGames\build_Debug\CppGames.dir\Debug\logger.obj
 E:\WorkSpace\Coding\CppGames\src\common\utils.cpp;E:\WorkSpace\Coding\CppGames\build_Debug\CppGames.dir\Debug\utils.obj
 E:\WorkSpace\Coding\CppGames\src\common\raygui_impl.cpp;E:\WorkSpace\Coding\CppGames\build_Debug\CppGames.dir\Debug\raygui_impl.obj
+E:\WorkSpace\Coding\CppGames\src\game\fps\fps.cpp;E:\WorkSpace\Coding\CppGames\build_Debug\CppGames.dir\Debug\fps.obj
 E:\WorkSpace\Coding\CppGames\src\game\tetris\render.cpp;E:\WorkSpace\Coding\CppGames\build_Debug\CppGames.dir\Debug\render.obj
 E:\WorkSpace\Coding\CppGames\src\game\tetris\tetris.cpp;E:\WorkSpace\Coding\CppGames\build_Debug\CppGames.dir\Debug\tetris.obj

@@ -1,8 +1,9 @@
 #include <iostream>
-#include "./game/tetris/tetris.hpp"
 #include "./common/logger.hpp"
 #include <raygui.h>
 #include "config.hpp"
+#include "./game/tetris/tetris.hpp"
+#include "./game/fps/fps.hpp"
 
 int main(int argc, char** argv)
 {
@@ -56,6 +57,8 @@ int main(int argc, char** argv)
             break;
         case CurSys::Fps:
             // FPS
+            InitFps();
+            FpsMainLoop();
             break;
         default:
             break;
