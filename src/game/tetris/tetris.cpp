@@ -222,19 +222,19 @@ void TetrisMainLoop()
       switch(shapeNext.GetType())
       {
       case Shape::ShapeType::L:
-         nextShapeColor=  BLUE;
+         nextShapeColor=  RED;
          break;
       case Shape::ShapeType::I:
          nextShapeColor=  GREEN;
          break;
       case Shape::ShapeType::O:
-         nextShapeColor=  BROWN;
+         nextShapeColor=  DARKBLUE;
          break;
       case Shape::ShapeType::T:
-         nextShapeColor=  PINK;
+         nextShapeColor=  YELLOW;
          break;
       case Shape::ShapeType::Z:
-         nextShapeColor=  YELLOW;
+         nextShapeColor=  DARKGREEN;
          break;
       default:
          Assert(false,"wrong shape..");

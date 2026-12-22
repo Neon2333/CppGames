@@ -23,51 +23,53 @@ int main(int argc, char** argv)
     int activeGameIndex = -1;
     while(!WindowShouldClose())    
     {
-        BeginDrawing();
-        ClearBackground(WHITE); 
+        // BeginDrawing();
+        // ClearBackground(WHITE); 
 
-        GuiSetStyle(DEFAULT, TEXT_SIZE, 22);    // raygui设置全局字体
+        // GuiSetStyle(DEFAULT, TEXT_SIZE, 22);    // raygui设置全局字体
 
-        // 菜单
-        const float halfWidth = configMain::WINDOW_WIDTH*0.5;
-        const float halfHeight = configMain::WINDOW_HEIGHT*0.5;
-        // DrawText("Choose Game", halfWidth-75, halfHeight-300, 20, BLACK);
-        DrawText("Choose Game", configMain::LISTPOSX+configMain::LIST_WIDTH*0.5, configMain::LISTPOSY-50, 20, BLACK);
-        int scrollIndex = 0;
-        GuiListView(
-            {configMain::LISTPOSX, configMain::LISTPOSY, configMain::LIST_WIDTH, configMain::LIST_HEIGHT}, 
-            "Tetris;Fps", &scrollIndex, &activeGameIndex);
-        if(activeGameIndex>=0)
-        {
-            cursys = (CurSys)activeGameIndex;
-            EndDrawing();
-            // break;
-        }
-        else
-            EndDrawing();
+        // // 菜单
+        // const float halfWidth = configMain::WINDOW_WIDTH*0.5;
+        // const float halfHeight = configMain::WINDOW_HEIGHT*0.5;
+        // // DrawText("Choose Game", halfWidth-75, halfHeight-300, 20, BLACK);
+        // DrawText("Choose Game", configMain::LISTPOSX+configMain::LIST_WIDTH*0.5, configMain::LISTPOSY-50, 20, BLACK);
+        // int scrollIndex = 0;
+        // GuiListView(
+        //     {configMain::LISTPOSX, configMain::LISTPOSY, configMain::LIST_WIDTH, configMain::LIST_HEIGHT}, 
+        //     "Tetris;Fps", &scrollIndex, &activeGameIndex);
+        // if(activeGameIndex>=0)
+        // {
+        //     cursys = (CurSys)activeGameIndex;
+        //     EndDrawing();
+        //     // break;
+        // }
+        // else
+        //     EndDrawing();
 
 
-        // 进入游戏
-        switch(cursys)
-        {
-        case CurSys::Tetris:
-            // Tetris
-            InitTetris();
-            TetrisMainLoop();
-            break;
-        case CurSys::Fps:
-            // FPS
+        // // 进入游戏
+        // switch(cursys)
+        // {
+        // case CurSys::Tetris:
+        //     // Tetris
+        //     InitTetris();
+        //     TetrisMainLoop();
+        //     break;
+        // case CurSys::Fps:
+        //     // FPS
+        //     InitFps();
+        //     FpsMainLoop();
+        //     break;
+        // default:
+        //     break;
+        // }
+
+
+        // // q退出游戏
+        // cursys = CurSys::None;
+        // activeGameIndex = -1;
             InitFps();
             FpsMainLoop();
-            break;
-        default:
-            break;
-        }
-
-
-        // q退出游戏
-        cursys = CurSys::None;
-        activeGameIndex = -1;
     }
 
     return 0;

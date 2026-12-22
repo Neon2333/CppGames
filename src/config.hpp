@@ -51,17 +51,23 @@ namespace configTetris
 
 namespace configFps
 {
+    const float FPSPOSX = 5;
+    const float FPSPOSY = 5;
+
     const float BLOCKSIZE = configMain::GRIDSIZE;
+
     const float GAMEAREA_POSX = BLOCKSIZE;
     const float GAMEAREA_POSY = BLOCKSIZE;
-    const int GAMEAREA_WIDTH_GRID_COUNT=34;
-    const int GAMEAREA_HEIGHT_GRID_COUNT=22;
-    const int GAMEAREA_WIDTH = BLOCKSIZE * GAMEAREA_WIDTH_GRID_COUNT;
-    const int GAMEAREA_HEIGHT = BLOCKSIZE * GAMEAREA_HEIGHT_GRID_COUNT;
-    const int MAP_WIDTH = 5;
-    const int MAP_HEIGHT = 10;
+    const int GAMEAREA_WIDTH = BLOCKSIZE * 34;
+    const int GAMEAREA_HEIGHT = BLOCKSIZE * 22;
+    
+    const float MAP_POSX = 30 * BLOCKSIZE;
+    const float MAP_POSY = 13 * BLOCKSIZE;
+    const int MAP_WIDTH_BLOCK_COUNT = 5;
+    const int MAP_HEIGHT_BLOCK_COUNT = 10;
 
-    const float fov = PI * 0.25f;
+    const float HWALL_BLOCK_COUNT = 0.25f;   //墙高
+    const float FOVX = PI * 0.25f;
 
 }
 

@@ -6,136 +6,25 @@
 #include "config.hpp"
 #include "render.hpp"
 #include <raymath.h>
-
-// ----------------------------------------------侧视图------------------------------------------------
-
-//                    墙面 
-                   
-//                    ● 墙顶 (物理高度 h_wall)
-//                   /|
-//                  / |
-//                 /  |
-//     射线       /    |
-//              /      |
-//             /       |
-//            ●        |
-//           /|        |
-//          / |Δy      |
-//        / f |        |
-// 眼睛 ●-----+--------+------------------ 水平中心线 (地平线 / 光轴)
-//  O   |\    |        |
-//      | \   |        |
-//      |  \  |        |
-//      |   \ |        |
-//      |    \|        |
-//      |     ● 屏幕下边 (半高 H/2)
-//      |
-
-// * 这里简化假设了视野上限通过屏幕上界正好到达墙顶（3点一线，实际上，和墙的交点未必在墙顶、墙面分界线）
-// * f:        眼睛距离屏幕
-// * delta_y:  眼睛与墙顶连线与屏幕交点到水平中心线的垂直距离
-// * h_wall:   墙顶距离水平中心线高度
-// * d⊥:        眼睛距离墙面的垂直距离 
-// * 由两个三角形相似   ==>    delta_y/f=h_wall/d⊥
-
-// ------------------------------------------------把左侧小三角形单独拿出来------------------------------------
-
-//                        ● 屏幕顶部
-//                       /|
-//                      / |
-//                     /  |
-//         f (像素)   /   | H/2 (像素)
-//                   /    |
-//                  /  θ  |
-// 眼睛 ●----------+------+  水平中心线
-//                  \  θ  |
-//                   \    | H/2 (像素)
-//                    \   |
-//                     \  |
-//                      \ |
-//                       ● 屏幕底部
-
-// * θ = FOV_y / 2
-// * FOV_y是视线上下可以看的范围，FOV_x是视线左右可以看的范围
-// * tan_θ = tan(FOV_y/2) = (H/2) / f
-// 综上可得， delta_y = (H / (2tan(FOV_y/2))) * (h_wall / d⊥)
-
-// ---------------------------------------------俯视图------------------------------------------------
-
-//                      ● 视线和墙面交点
-//                     /|
-//                    / |
-//                   /  |
-//                  /   |
-//                 /    |
-//                /     |
-//               /      |
-//     d_ray    /       |
-//             /        |
-//            /         |
-//           /          |
-//          /           墙面
-//         /            |
-//        /             |
-//       /              | 
-//      /      d        |
-// 眼睛 ●----------------| 
-//     \                |
-//      \               |
-//       \              |
-//        \             |
-// 相机光轴（player正前方）|
-//          \           |
-//           \          |
-//            \         |
-//             \        |
-//              \       |
-//               \      |
-//                \     |
-//                 \    |
-//                  \   | 
-//                   \  |
-//                    \ |
-//                     \|
-//                      ● 交点
-
-
-// 几何关系：
-// d_⊥ = d_ray · cos α
-// distancePlayerAndWall应该是d_ray，而不是直接视作d_⊥，否则会造成鱼眼畸变（越靠屏幕左右边缘，导致墙面看起来呈桶形弯曲）
-// 乘以cosα是为了将射线方向的长度投影到相机光轴方向（player相机正朝向）
-// * d_ray:    视线碰撞到墙体的射线的长度
-// * d_⊥:     相机轴向深度（视线和墙体交点在相机正向上的投影交点与相机的距离）
-
-// -------------------------------------------补充FOV_x----------------------------------------------------
-//                     E (屏幕右边缘)
-//                    /●
-//                  /  |
-//                /    |  W/2
-//      视线    /      |
-//            / θ_x    |
-//           /         |
-//    O ●---+----------+ C (直角)
-//           光轴  f
-
-// * tan(FOV_x/2) = (W/2) / f
-// * 由先前的tan(FOV_y/2) = (H/2) / f，联立可消去f，
-// * 得：tan(FOV_x / 2) / tan(FOV_y / 2) = W / H，这就是屏幕(显示区域)的宽高比
+#include <chrono>
+#include <algorithm>
+#include <sstream>
 
 void InitFps()
 {
-   Map::InitMap(Vector2{configFps::GAMEAREA_POSX,configFps::GAMEAREA_POSY}, 
-      configFps::GAMEAREA_HEIGHT_GRID_COUNT, configFps::GAMEAREA_WIDTH_GRID_COUNT, configFps::BLOCKSIZE);
+   Map::InitMap(Vector2{0.0f, 0.0f}, 
+      configFps::MAP_WIDTH_BLOCK_COUNT, configFps::MAP_HEIGHT_BLOCK_COUNT, configFps::BLOCKSIZE);
+   SetTargetFPS(60);
 }
 
 void FpsMainLoop()
 {
     // map
-    bool strMap[configFps::MAP_WIDTH][configFps::MAP_HEIGHT]
+    bool strMap[configFps::MAP_WIDTH_BLOCK_COUNT * configFps::MAP_HEIGHT_BLOCK_COUNT]
     {
         1, 1, 1, 1, 1,
         1, 0, 0, 0, 1,
-        1, 0, 0, 0, 1,
+        1, 0, 0, 1, 1,
         1, 0, 1, 0, 1,
         1, 0, 0, 0, 1,
 
@@ -143,68 +32,78 @@ void FpsMainLoop()
         1, 0, 0, 0, 1,
         1, 1, 0, 0, 1,
         1, 0, 0, 0, 1,
-        1, 0, 0, 0, 1
+        1, 1, 1, 1, 1
    };
 
-    for(int r = 0; r < configFps::MAP_HEIGHT; ++r)
+    for(int r = 0; r < configFps::MAP_HEIGHT_BLOCK_COUNT; ++r)
     {
-        for(int c = 0; c < configFps::MAP_WIDTH; ++c)
+        for(int c = 0; c < configFps::MAP_WIDTH_BLOCK_COUNT; ++c)
         {
-            int index = c + configFps::MAP_WIDTH * r;
+            int index = c + configFps::MAP_WIDTH_BLOCK_COUNT * r;
             if(strMap[index])
+            {
                 Map::GetInstance().SetBlockStatus(index, true);
+            }
         }
     } 
 
 
+    auto tBeginFPS = std::chrono::steady_clock::now();
+    auto tEndFPS = std::chrono::steady_clock::now();
+    
+    Vector2 playerPosInMap{3.0f, 6.0f};
+    float playerAngle = 0.0f;
+    const float eyeStep = 0.1f; // 单位:block
+    const float eyeRayDepthMax = configFps::MAP_HEIGHT_BLOCK_COUNT;
 
-    Vector2 playerPos{5.0f, 2.0f};
-    float playerAngle;
 
-    const float eyeStep = 0.1f;
-    float distancePlayerAndWall = 0.0f;
-    float eyeBoundaryAngleLeft;
-    // float eyeBoundaryAngleRight;
 
-    const float eyeRayMaxDepth = configFps::MAP_HEIGHT;
-    bool eyeRayHitWall = false;
 
     while(!WindowShouldClose())
     {
         BeginDrawing();
         ClearBackground(WHITE);
 
-        // calculate boundary of the field of vision
-        eyeBoundaryAngleLeft = playerAngle - 0.5 * configFps::fov;
-        // eyeBoundaryAngleRight = playerAngle + 0.5 * configFps::fov;
+        // calculate FPS
+        tEndFPS =  std::chrono::steady_clock::now();
+        auto elapsedTimeMS = std::chrono::duration_cast<std::chrono::milliseconds>(tEndFPS - tBeginFPS);   //ms
+        tBeginFPS = tEndFPS;
+        auto FPS = 1000.0f / elapsedTimeMS.count();
+        std::stringstream oss;
+        oss << "fps:" << FPS << "\nPlayer=(" << playerPosInMap.x << "," << playerPosInMap.y << "), PlayerA=" << playerAngle << " rad";
+        DrawText(oss.str().c_str() ,configFps::FPSPOSX,configFps::FPSPOSY, 10, BLACK);
 
-
-        // eye ray direction, scan the field of vision, not the map
-        for(int mapColIndex = 0; mapColIndex < configFps::GAMEAREA_WIDTH; ++mapColIndex) 
+        // eye ray direction, scan the field of vision on each pixel column, not the map
+        for(float screenX = configFps::GAMEAREA_POSX; screenX < (configFps::GAMEAREA_POSX+configFps::GAMEAREA_WIDTH); ++screenX) 
         {
-            // DDA, eye ray step
-            while(!eyeRayHitWall && distancePlayerAndWall < eyeRayMaxDepth)
+            float distanceEyeRay = 0.0f; // reset distance before calculate each eye ray
+            bool eyeRayHitWall = false;
+            float eyeRayAngle = 0.0f;
+
+            while(!eyeRayHitWall && distanceEyeRay < eyeRayDepthMax)
             {
-                distancePlayerAndWall += eyeStep;
-                float eyeRayAngle = eyeBoundaryAngleLeft + configFps::fov * (mapColIndex / configFps::MAP_WIDTH);
+                // DDA, eye ray step
+                distanceEyeRay += eyeStep;
+                eyeRayAngle = playerAngle - 0.5 * configFps::FOVX + configFps::FOVX * (screenX / configFps::GAMEAREA_WIDTH);
+                // std::cout<<"distanceEyeRay="<< distanceEyeRay <<",  eyeRayAngle="<<eyeRayAngle<<std::endl;
                 Vector2 eyeRay{cosf(eyeRayAngle), sinf(eyeRayAngle)};
-                // Vector2 mapHitPoint = Vector2Add(playerPos, Vector2Scale(eyeRay, distancePlayerAndWall));
                 Vector2 mapHitPoint;
-                mapHitPoint.x = (int)(playerPos.x + distancePlayerAndWall * eyeRay.x);
-                mapHitPoint.y = (int)(playerPos.y + distancePlayerAndWall * eyeRay.y);
+                mapHitPoint.x = (int)(playerPosInMap.x + distanceEyeRay * eyeRay.x);
+                mapHitPoint.y = (int)(playerPosInMap.y + distanceEyeRay * eyeRay.y);
 
                 // check the end point of each eye ray
-                if(mapHitPoint.x <= 0 || mapHitPoint.x >= configFps::MAP_WIDTH 
-                    || mapHitPoint.y <= 0 || mapHitPoint.y >= configFps::MAP_HEIGHT)
+                if(mapHitPoint.x <= 0 || mapHitPoint.x >= configFps::MAP_WIDTH_BLOCK_COUNT 
+                    || mapHitPoint.y <= 0 || mapHitPoint.y >= configFps::MAP_HEIGHT_BLOCK_COUNT)
                 {
                     // hit map boundary
                     eyeRayHitWall = true;
-                    distancePlayerAndWall = eyeRayMaxDepth;
+                    distanceEyeRay = eyeRayDepthMax;
                 }
                 else
                 {
                     // inside the map and check block
-                    if(Map::GetInstance().GetBlockStatus(mapHitPoint.x + mapHitPoint.y * configFps::MAP_WIDTH))
+                    auto blockStatus = Map::GetInstance().GetBlockStatus(mapHitPoint.x + mapHitPoint.y * configFps::MAP_WIDTH_BLOCK_COUNT);
+                    if(blockStatus.value())
                     {
                         // stop current eye ray step and judge that if there is a block
                         eyeRayHitWall = true;
@@ -212,17 +111,129 @@ void FpsMainLoop()
                 }
             }
 
+
+            // moving control 
+            float xMoveTmp = playerPosInMap.x;
+            float yMoveTmp = playerPosInMap.y;
+            float elapsedTimeS = elapsedTimeMS.count() / 1000.0f;
+            if(IsKeyDown(KEY_W)) 
+            {
+                xMoveTmp = (int)(xMoveTmp - 1 * sin(playerAngle) * elapsedTimeS);  // 每帧移动量=速度*一帧时间
+                yMoveTmp = (int)(yMoveTmp - 1 * cos(playerAngle) * elapsedTimeS);  
+                // std::cout<<"xMoveTmp="<<xMoveTmp<<std::endl;
+                // std::cout<<"yMoveTmp="<<yMoveTmp<<std::endl;
+                // std::cout<<"playerA="<<playerAngle<<std::endl;
+                // std::cout<<"elapsedTimeS="<<elapsedTimeS<<std::endl;
+                // if(!Map::GetInstance().GetBlockStatus(xMoveTmp + yMoveTmp * configFps::MAP_WIDTH_BLOCK_COUNT))
+                {
+                    // not (wall collision and rollback)
+                    playerPosInMap.x = xMoveTmp;
+                    playerPosInMap.y = yMoveTmp;
+                }
+            }
+            if(IsKeyDown(KEY_S)) 
+            {
+                xMoveTmp = (int)(xMoveTmp + 1 * sin(playerAngle) * elapsedTimeS);  // 每帧移动量=速度*一帧时间
+                yMoveTmp = (int)(yMoveTmp + 1 * cos(playerAngle) * elapsedTimeS);  
+                // std::cout<<"xMoveTmp="<<xMoveTmp<<std::endl;
+                // std::cout<<"yMoveTmp="<<yMoveTmp<<std::endl;
+                // std::cout<<"playerA="<<playerAngle<<std::endl;
+                // std::cout<<"elapsedTimeS="<<elapsedTimeS<<std::endl;
+                // if(!Map::GetInstance().GetBlockStatus(xMoveTmp + yMoveTmp * configFps::MAP_WIDTH_BLOCK_COUNT))
+                {
+                    playerPosInMap.x = xMoveTmp;
+                    playerPosInMap.y = yMoveTmp;
+                }
+ 
+            }
+            if(IsKeyDown(KEY_A)) 
+            {
+                playerAngle -= 0.1f * elapsedTimeS;  // anticlock
+            //     std::cout<<"xMoveTmp="<<xMoveTmp<<std::endl;
+            //     std::cout<<"yMoveTmp="<<yMoveTmp<<std::endl;
+            //     std::cout<<"playerA="<<playerAngle<<std::endl;
+            //     std::cout<<"elapsedTimeS="<<elapsedTimeS<<std::endl;
+            }
+            if(IsKeyDown(KEY_D)) 
+            {
+                playerAngle += 0.1f * elapsedTimeS;
+            //     std::cout<<"xMoveTmp="<<xMoveTmp<<std::endl;
+            //     std::cout<<"yMoveTmp="<<yMoveTmp<<std::endl;
+            //     std::cout<<"playerA="<<playerAngle<<std::endl;
+            //     std::cout<<"elapsedTimeS="<<elapsedTimeS<<std::endl;
+            }
+            int n = playerAngle / (2.0f*PI);
+            playerAngle = playerAngle - n * (2.0f*PI);
+
+
             // calculate floor and ceiling
-             
+            float f = (configFps::GAMEAREA_WIDTH / 2) / tan(configFps::FOVX / 2);
+            float distanceEyeRayPrjOnScreenDir = (distanceEyeRay * cos(eyeRayAngle - playerAngle));
+            float ceilingPrjOnScreen = f * (configFps::HWALL_BLOCK_COUNT / distanceEyeRayPrjOnScreenDir);
+            float ceilingPosY = configFps::GAMEAREA_HEIGHT / 2 - ceilingPrjOnScreen;
+            float floorPosY = configFps::GAMEAREA_HEIGHT - ceilingPosY;
+
+            // LOGGER_INFO<<"ceilingPrjOnScreen="<<ceilingPrjOnScreen;
+            // LOGGER_INFO<< "ceilingPosY="<<ceilingPosY; 
 
 
+            // render wall, floor and ceiling
+            Color nearColor = {210, 240, 255, 255};  
+            Color farColor  = {50, 110, 180, 255}; 
+            float t = std::clamp(distanceEyeRay / eyeRayDepthMax, 0.0f, 1.0f);  //calculate wall color by d_ray
+            unsigned char r = static_cast<unsigned char>((1 - t)*nearColor.r + t*farColor.r);
+            unsigned char g = static_cast<unsigned char>((1 - t)*nearColor.g + t*farColor.g);
+            unsigned char b = static_cast<unsigned char>((1 - t)*nearColor.b + t*farColor.b);
+            Color colorWall{r, g, b, 255};
+
+            for(int screenY = configFps::GAMEAREA_POSY; screenY < (configFps::GAMEAREA_POSY+configFps::GAMEAREA_HEIGHT); ++screenY)
+            {
+                // if(-screenY < ceilingPosY)
+                if(screenY < ceilingPosY)
+                {
+                    // ceiling
+                    DrawPixel(screenX, screenY , SKYBLUE);
+                }
+                // else if(-screenY > floorPosY)
+                else if(screenY > floorPosY)
+                {
+                    // floor
+                    DrawPixel(screenX, screenY , BROWN);
+                }
+                else 
+                {
+                    // wall
+                    DrawPixel(screenX, screenY , GRAY);
+                }
+            }
+
+
+            
         }
 
 
+        // render map
+        for(int mapRowIndex = 0; mapRowIndex < configFps::MAP_HEIGHT_BLOCK_COUNT; ++mapRowIndex)
+        {
+            for(int mapColIndex = 0; mapColIndex < configFps::MAP_WIDTH_BLOCK_COUNT; ++mapColIndex)
+            {
+                if(Map::GetInstance().GetBlockStatus(mapColIndex + mapRowIndex*configFps::MAP_WIDTH_BLOCK_COUNT))
+                {
+                    DrawText("#", 
+                        configFps::MAP_POSX + mapColIndex * configFps::BLOCKSIZE,
+                        configFps::MAP_POSY + mapRowIndex * configFps::BLOCKSIZE, 
+                        10, ORANGE);
+                }
+            }
+        }
 
+        DrawText("P", 
+            configFps::MAP_POSX + playerPosInMap.x * configFps::BLOCKSIZE, 
+            configFps::MAP_POSY + playerPosInMap.y * configFps::BLOCKSIZE,
+        20, RED);
+        
 
         // RenderWalls(Map::GetInstance(), GREEN, GRAY);
-
         EndDrawing();
     }
 }

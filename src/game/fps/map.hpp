@@ -42,7 +42,7 @@ public:
 
     std::optional<Vector2> GetBlockPos(int blockIndex) const
     {
-        Assert(initDone_, "Block doesn't initialize..\n");
+        Assert(initDone_, "Block doesn't initialize..");
         if(blockIndex<0 || blockIndex > rowCount_*colCount_)
             return std::nullopt;
 
@@ -53,7 +53,7 @@ public:
 
     std::optional<int> GetBlockIndex(const Vector2& pos) const
     {
-        Assert(initDone_, "Block doesn't initialize..\n");
+        Assert(initDone_, "Block doesn't initialize..");
         if(pos.x<pos_.x || pos.y<pos_.y 
             || pos.x >= pos_.x+blockSize_*colCount_ || pos.y >= pos_.y+blockSize_*rowCount_)
             return std::nullopt;
@@ -67,6 +67,7 @@ public:
     {
         if(!initDone_)
             return std::nullopt;
+        Assert(blockIndex>=0 && blockIndex<rowCount_*colCount_, "blockIndex out of range..");
         auto [index,blockStatus] = blocks_.at(blockIndex);
         return blockStatus;
     }
