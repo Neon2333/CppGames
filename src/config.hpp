@@ -51,24 +51,39 @@ namespace configTetris
 
 namespace configFps
 {
-    const float FPSPOSX = 5;
-    const float FPSPOSY = 5;
-
-    const float BLOCKSIZE = configMain::GRIDSIZE;
-
-    const float GAMEAREA_POSX = BLOCKSIZE;
-    const float GAMEAREA_POSY = BLOCKSIZE;
-    const int GAMEAREA_WIDTH = BLOCKSIZE * 34;
-    const int GAMEAREA_HEIGHT = BLOCKSIZE * 22;
+    const float BLOCKSIZE = 30;
+    // canvas
+    const float CANVAS_POSX = BLOCKSIZE;
+    const float CANVAS_POSY = BLOCKSIZE;
+    const float CANVAS_CENTERX = BLOCKSIZE * 18;
+    const float CANVAS_CENTERY = BLOCKSIZE * 12;
+    const int CANVAS_WIDTH = BLOCKSIZE * 34;
+    const int CANVAS_HEIGHT = BLOCKSIZE * 22;
     
     const float MAP_POSX = 30 * BLOCKSIZE;
     const float MAP_POSY = 13 * BLOCKSIZE;
+
+    const float FPSPOSX = 5;
+    const float FPSPOSY = 5;
+
+    // camera
+    inline float CAMERA_ZOOM = 1.0f;   // canvas和相机取景框尺寸之比
+    const float CAMERA_WIDTH = CANVAS_WIDTH / CAMERA_ZOOM;  // 相机取景框尺寸，受到zoom影响
+    const float CAMERA_HEIGHT = CANVAS_HEIGHT / CAMERA_ZOOM;
+
+    // map
+    const float MAP_TILESIZE = 100;    // map一格对应世界坐标
     const int MAP_WIDTH_BLOCK_COUNT = 5;
     const int MAP_HEIGHT_BLOCK_COUNT = 10;
 
-    const float HWALL_BLOCK_COUNT = 0.25f;   //墙高
-    const float FOVX = PI * 0.25f;
+    // world
+    const float WORLD_HALFWALL = 1.0f;  //墙高
+    const float WORLD_FOVX = PI * 0.25f;
+    const int WORLD_EYE_RAY_COUNT = CANVAS_WIDTH; // 射线数量取屏幕列数，性能瓶颈
+    const float WORLD_EYE_RAY_DEPTH_MAX = MAP_HEIGHT_BLOCK_COUNT;   // 最远可视距离？
 
+    inline float WORLD_CAMERA_POSX = 0.0f;
+    inline float WORLD_CAMERA_POSY = 0.0f;
 }
 
 #endif

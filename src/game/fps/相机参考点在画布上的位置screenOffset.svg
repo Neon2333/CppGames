@@ -1,0 +1,147 @@
+<svg width="960" height="720" viewBox="0 0 960 720"
+     xmlns="http://www.w3.org/2000/svg"
+     font-family="Arial, 'Microsoft YaHei', sans-serif">
+
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3"
+            orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#333"/>
+    </marker>
+    <marker id="ab" markerWidth="10" markerHeight="10" refX="8" refY="3"
+            orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#2563eb"/>
+    </marker>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="3"
+            orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="720" fill="#fff"/>
+
+  <text x="480" y="34" text-anchor="middle" font-size="22" font-weight="bold" fill="#111">
+    只需要一个概念：screenOffsetX 是相机参考点在“绘制区域”里的 x
+  </text>
+
+  <!-- ================= 上半部分：世界空间 ================= -->
+  <text x="40" y="78" font-size="17" font-weight="bold" fill="#111">
+    ① 世界空间：相机参考点在哪儿？要画的点在哪儿？
+  </text>
+
+  <rect x="40" y="92" width="880" height="150" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+
+  <line x1="80" y1="190" x2="880" y2="190" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+  <text x="888" y="195" font-size="13" fill="#333">世界 X</text>
+
+  <!-- cameraX -->
+  <line x1="340" y1="190" x2="340" y2="130" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="340" cy="190" r="6" fill="#2563eb"/>
+  <text x="340" y="122" text-anchor="middle" font-size="13" fill="#2563eb" font-weight="bold">
+    cameraX = 100
+  </text>
+  <text x="340" y="212" text-anchor="middle" font-size="11" fill="#2563eb">
+    相机参考点
+  </text>
+
+  <!-- worldX -->
+  <line x1="510" y1="190" x2="510" y2="130" stroke="#dc2626" stroke-width="2"/>
+  <circle cx="510" cy="190" r="6" fill="#dc2626"/>
+  <text x="510" y="122" text-anchor="middle" font-size="13" fill="#dc2626" font-weight="bold">
+    worldX = 150
+  </text>
+  <text x="510" y="212" text-anchor="middle" font-size="11" fill="#dc2626">
+    要画的点
+  </text>
+
+  <line x1="340" y1="165" x2="510" y2="165" stroke="#333" stroke-width="2"
+        marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="425" y="157" text-anchor="middle" font-size="12" fill="#333">
+    worldX - cameraX = 50
+  </text>
+
+  <!-- 向下箭头：缩放 -->
+  <line x1="480" y1="255" x2="480" y2="305" stroke="#333" stroke-width="3" marker-end="url(#a)"/>
+  <text x="495" y="285" font-size="14" fill="#111" font-weight="bold">
+    × zoom = 2
+  </text>
+
+  <!-- ================= 下半部分：绘制区域 ================= -->
+  <text x="40" y="340" font-size="17" font-weight="bold" fill="#111">
+    ② 绘制区域：相机参考点被画到哪，要画的点就跟着偏移多少
+  </text>
+
+  <!-- 绘制区域框 -->
+  <rect x="40" y="355" width="880" height="230" rx="10" fill="#eef2ff" stroke="#6366f1" stroke-width="2"/>
+  <text x="60" y="382" font-size="13" fill="#4338ca" font-weight="bold">
+    绘制区域（可以是整块屏幕、Canvas、或屏幕里的一块，这里宽 400）
+  </text>
+
+  <!-- 绘制区域本体 -->
+  <rect x="80" y="400" width="400" height="160" rx="4" fill="#fff" stroke="#64748b" stroke-width="2"/>
+
+  <!-- 坐标轴 -->
+  <line x1="80" y1="540" x2="470" y2="540" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+  <text x="478" y="545" font-size="12" fill="#333">绘制区域 X</text>
+  <text x="80" y="562" font-size="11" fill="#64748b">0</text>
+  <text x="460" y="562" font-size="11" fill="#64748b">400</text>
+
+  <!-- screenOffsetX -->
+  <line x1="280" y1="540" x2="280" y2="420" stroke="#2563eb" stroke-width="2" stroke-dasharray="6 4"/>
+  <circle cx="280" cy="540" r="6" fill="#2563eb"/>
+  <text x="280" y="415" text-anchor="middle" font-size="14" fill="#2563eb" font-weight="bold">
+    screenOffsetX = 200
+  </text>
+  <text x="280" y="562" text-anchor="middle" font-size="11" fill="#2563eb">
+    相机参考点画在这里
+  </text>
+
+  <!-- screenX -->
+  <line x1="380" y1="540" x2="380" y2="420" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+  <circle cx="380" cy="540" r="6" fill="#dc2626"/>
+  <text x="380" y="415" text-anchor="middle" font-size="14" fill="#dc2626" font-weight="bold">
+    screenX = 300
+  </text>
+  <text x="380" y="562" text-anchor="middle" font-size="11" fill="#dc2626">
+    要画的点画在这里
+  </text>
+
+  <!-- 距离 (worldX-cameraX)*zoom = 100 -->
+  <line x1="280" y1="490" x2="380" y2="490" stroke="#2563eb" stroke-width="3"
+        marker-start="url(#ab)" marker-end="url(#ab)"/>
+  <text x="330" y="482" text-anchor="middle" font-size="12" fill="#2563eb" font-weight="bold">
+    (worldX - cameraX) × zoom = 50 × 2 = 100
+  </text>
+
+  <!-- 右侧说明框 -->
+  <rect x="530" y="400" width="370" height="160" rx="8" fill="#fff7ed" stroke="#fdba74"/>
+  <text x="550" y="428" font-size="15" font-weight="bold" fill="#9a3412">
+    这张图里你只需要认两个数
+  </text>
+  <text x="550" y="458" font-size="13" fill="#111">
+    screenOffsetX = 200
+  </text>
+  <text x="565" y="478" font-size="12" fill="#475569">
+    相机参考点被放在绘制区域的 x=200
+  </text>
+  <text x="550" y="505" font-size="13" fill="#111">
+    (worldX - cameraX) × zoom = 100
+  </text>
+  <text x="565" y="525" font-size="12" fill="#475569">
+    要画的点相对相机参考点，向右 100 像素
+  </text>
+  <text x="550" y="550" font-size="13" fill="#dc2626" font-weight="bold">
+    所以 screenX = 200 + 100 = 300
+  </text>
+
+  <!-- 底部：绘制区域不一定等于屏幕 -->
+  <rect x="40" y="605" width="880" height="95" rx="10" fill="#f1f5f9" stroke="#94a3b8"/>
+  <text x="60" y="632" font-size="15" font-weight="bold" fill="#111">
+    ③ “绘制区域”不一定等于物理屏幕，但这不影响公式
+  </text>
+  <text x="60" y="658" font-size="13" fill="#333">
+    如果绘制区域是整块屏幕 → screenOffsetX 按屏幕算
+  </text>
+  <text x="60" y="680" font-size="13" fill="#333">
+    如果绘制区域是屏幕中间一块（黑边/分屏/UI 边距）→ screenOffsetX 按那块区域算，公式照样成立
+  </text>
+</svg>

@@ -1,0 +1,72 @@
+<svg width="860" height="430" viewBox="0 0 860 430"
+     xmlns="http://www.w3.org/2000/svg"
+     font-family="Arial, 'Microsoft YaHei', sans-serif">
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3"
+            orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#333"/>
+    </marker>
+  </defs>
+
+  <rect width="860" height="430" fill="#fff"/>
+  <text x="430" y="30" text-anchor="middle" font-size="19" font-weight="bold" fill="#111">
+    俯视图：透视投影 = 相似三角形
+  </text>
+
+  <!-- 坐标轴：Z 向右，X 向上（俯视图里画成垂直方向） -->
+  <line x1="90" y1="330" x2="800" y2="330" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+  <text x="808" y="335" font-size="12" fill="#333">Z（深度，相机朝前）</text>
+
+  <line x1="90" y1="330" x2="90" y2="110" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+  <text x="70" y="105" font-size="12" fill="#333">X（横向）</text>
+
+  <!-- 相机 -->
+  <circle cx="90" cy="330" r="7" fill="#111"/>
+  <text x="60" y="355" font-size="12" fill="#111" font-weight="bold">相机 O</text>
+
+  <!-- 屏幕：Z = f = 100 -->
+  <line x1="220" y1="110" x2="220" y2="330" stroke="#2ca02c" stroke-width="4"/>
+  <text x="220" y="100" text-anchor="middle" font-size="12" fill="#15803d" font-weight="bold">
+    屏幕 Z = f = 100
+  </text>
+
+  <!-- 世界点 P：cx=50, cz=200 → 屏幕上位置按比例映射到图里 -->
+  <!-- 图里：1 世界单位 = 2.5 px（Z），1 世界单位 = 2.2 px（X）粗略 -->
+  <!-- 相机 O 在 (90,330)，Z 轴向右：cz=200 → x=90+200*2.5=590 -->
+  <!-- cx=50 向上：y=330-50*2.2=220 -->
+  <circle cx="590" cy="220" r="7" fill="#dc2626"/>
+  <text x="605" y="215" font-size="13" fill="#dc2626" font-weight="bold">
+    P (cx=50, cz=200)
+  </text>
+
+  <!-- 投影射线 O -> P -->
+  <line x1="90" y1="330" x2="590" y2="220" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+
+  <!-- 射线与屏幕交点：cz=100, cx=25 → x=90+100*2.5=340, y=330-25*2.2=275 -->
+  <circle cx="340" cy="275" r="6" fill="#2563eb"/>
+  <text x="355" y="290" font-size="12" fill="#2563eb" font-weight="bold">
+    屏幕点 S (sx=25)
+  </text>
+
+  <!-- 相似三角形标注 -->
+  <!-- 小三角形：O(90,330), 屏幕底(220,330), S(340,275) -->
+  <line x1="90" y1="355" x2="340" y2="355" stroke="#2563eb" stroke-width="1.5" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="215" y="372" text-anchor="middle" font-size="11" fill="#2563eb">f = 100</text>
+
+  <line x1="360" y1="330" x2="360" y2="275" stroke="#2563eb" stroke-width="1.5" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="375" y="305" font-size="11" fill="#2563eb">sx = 25</text>
+
+  <!-- 大三角形：O, P 到 Z 轴垂足，cx -->
+  <line x1="590" y1="330" x2="590" y2="220" stroke="#dc2626" stroke-width="1.5" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="605" y="280" font-size="11" fill="#dc2626">cx = 50</text>
+
+  <line x1="90" y1="390" x2="590" y2="390" stroke="#dc2626" stroke-width="1.5" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="340" y="408" text-anchor="middle" font-size="11" fill="#dc2626">cz = 200</text>
+
+  <!-- 相似三角形公式 -->
+  <rect x="620" y="80" width="220" height="100" rx="8" fill="#fff7ed" stroke="#fdba74"/>
+  <text x="635" y="105" font-size="13" font-weight="bold" fill="#9a3412">相似三角形</text>
+  <text x="635" y="130" font-size="12" fill="#111">sx / f = cx / cz</text>
+  <text x="635" y="152" font-size="12" fill="#111">sx = f · cx / cz</text>
+  <text x="635" y="174" font-size="11" fill="#475569">= 100 · 50 / 200 = 25</text>
+</svg>
