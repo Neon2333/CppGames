@@ -23,20 +23,24 @@ void RenderMapOnScreen(const Vector2& canvas_mapOriginPos)
     {
         for(int mapColIndex = 0; mapColIndex < configFps::MAP_WIDTH_BLOCK_COUNT; ++mapColIndex)
         {
-            int tileIndex = mapColIndex + mapRowIndex*configFps::MAP_WIDTH_BLOCK_COUNT;//数据中的index
+            int map_tileIndex = mapColIndex + mapRowIndex * configFps::MAP_WIDTH_BLOCK_COUNT;//从原点开始数的index
             float map_tileX = mapColIndex * configFps::BLOCKSIZE;
-            float map_tileY = (configFps::MAP_HEIGHT_BLOCK_COUNT - mapRowIndex) * configFps::BLOCKSIZE;
-            if(Map::GetInstance().GetTileStatus(tileIndex).value())
+            float map_tileY = mapRowIndex * configFps::BLOCKSIZE;
+            if(Map::GetInstance().GetTileStatus(map_tileIndex).value())
             {
                 Vector2 screen_tilePos
                 {
                     screen_mapOriginPos.x + map_tileX,
                     screen_mapOriginPos.y - map_tileY
                 };
-                DrawText("#", 
+
+                DrawRectangleLines(
                     static_cast<int>(screen_tilePos.x),
-                    static_cast<int>(screen_tilePos.y),
-                    10, ORANGE);
+                    static_cast<int>(screen_tilePos.y) - configFps::BLOCKSIZE,
+                    configFps::BLOCKSIZE,
+                    configFps::BLOCKSIZE,
+                    BLACK
+                );
             }
         }
     }
@@ -76,10 +80,12 @@ void RenderPlayerOnScreen(const Vector2& world_playerPos, float world_playerAngl
     float cx = -w * k / 6.0f * c - w * 0.5f * s;
     float cy = -w * k / 6.0f * s + w * 0.5f * c;
 
-    Vector2 vertex1 = Canvas2Screen(Vector2{canvas_vertexCenter.x + ax, canvas_vertexCenter.y + ay}, canvasOriginScreen);
-    Vector2 vertex2 = Canvas2Screen(Vector2{canvas_vertexCenter.x + bx, canvas_vertexCenter.y + by}, canvasOriginScreen);
-    Vector2 vertex3 = Canvas2Screen(Vector2{canvas_vertexCenter.x + cx, canvas_vertexCenter.y + cy}, canvasOriginScreen);
-    DrawTriangle(vertex1, vertex3, vertex2, ORANGE);
+    Vector2 screen_vertexCenter = Canvas2Screen(canvas_vertexCenter, canvasOriginScreen);
+    Vector2 screen_vertex1 = Canvas2Screen(Vector2{canvas_vertexCenter.x + ax, canvas_vertexCenter.y + ay}, canvasOriginScreen);
+    Vector2 screen_vertex2 = Canvas2Screen(Vector2{canvas_vertexCenter.x + bx, canvas_vertexCenter.y + by}, canvasOriginScreen);
+    Vector2 screen_vertex3 = Canvas2Screen(Vector2{canvas_vertexCenter.x + cx, canvas_vertexCenter.y + cy}, canvasOriginScreen);
+    DrawCircle(screen_vertexCenter.x, screen_vertexCenter.y, 2, BLACK);
+    DrawTriangle(screen_vertex1, screen_vertex3, screen_vertex2, ORANGE);
 }
 
 void InitFps()
@@ -99,7 +105,7 @@ void FpsMainLoop()
     // 3. camera参考点在canvas中心
     // 4. DDA射线使用中心采样
 
-    // map
+    // init map
     bool strMap[configFps::MAP_WIDTH_BLOCK_COUNT * configFps::MAP_HEIGHT_BLOCK_COUNT]
     {
         1, 1, 1, 1, 1,
@@ -114,6 +120,7 @@ void FpsMainLoop()
         1, 0, 0, 0, 1,
         1, 1, 1, 1, 1
     };
+    // 按照相对于原点的index作为数组的index，从strMap的最后一行开始存
     for(int r = configFps::MAP_HEIGHT_BLOCK_COUNT - 1; r >= 0 ; --r)
     {
         for(int c = 0; c < configFps::MAP_WIDTH_BLOCK_COUNT; ++c)
@@ -311,8 +318,9 @@ void FpsMainLoop()
         }
         int map_x = std::floor((world_playerPos.x + world_xMoveTmp) / configFps::MAP_TILESIZE);
         int map_y = std::floor((world_playerPos.y + world_yMoveTmp) / configFps::MAP_TILESIZE);
-        int tileIndex = map_x + (configFps::MAP_HEIGHT_BLOCK_COUNT - 1 -map_y) * configFps::MAP_WIDTH_BLOCK_COUNT;
-        auto status = Map::GetInstance().GetTileStatus(tileIndex);
+        // int tileIndex = map_x + (configFps::MAP_HEIGHT_BLOCK_COUNT - 1 -map_y) * configFps::MAP_WIDTH_BLOCK_COUNT;
+        int map_tileIndex = map_x + map_y * configFps::MAP_WIDTH_BLOCK_COUNT;
+        auto status = Map::GetInstance().GetTileStatus(map_tileIndex);
         if(!status.has_value())
             break;
         if(!status.value())
@@ -376,11 +384,9 @@ void FpsMainLoop()
                     // 在map内部，查询tile状态
                     int map_tileX = std::floor(map_hitPoint.x);  // 约定了map上tile坐标为左下角点坐标
                     int map_tileY = std::floor(map_hitPoint.y);
-                    // map_tileIndex是从map_origin开始数的index，这里仅仅用作和tileIndex的对比，无其他用处
-                    int map_tileIndex = map_tileX + (map_tileY - 1) * configFps::MAP_WIDTH_BLOCK_COUNT;
-                    int tileIndex = map_tileX + (configFps::MAP_HEIGHT_BLOCK_COUNT - 1 - map_tileY) * configFps::MAP_WIDTH_BLOCK_COUNT;
+                    int map_tileIndex = map_tileX + map_tileY * configFps::MAP_WIDTH_BLOCK_COUNT;
 
-                    auto isTileBlock = Map::GetInstance().GetTileStatus(tileIndex); // query the tile on map
+                    auto isTileBlock = Map::GetInstance().GetTileStatus(map_tileIndex); // query the tile on map
                     if(isTileBlock.value())
                     {
                         isEyeRayHitWall = true;
