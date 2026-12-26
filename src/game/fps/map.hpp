@@ -26,7 +26,7 @@ public:
         map.SetPos(pos);
         map.SetRowCount(rowCount);
         map.SetColCount(colCount);
-        map.SetBlockSize(blockSize);
+        map.SetTileSize(blockSize);
 
         for(int i=0; i<rowCount; ++i)
         {
@@ -40,9 +40,9 @@ public:
 
     ~Map()=default;
 
-    std::optional<Vector2> GetBlockPos(int blockIndex) const
+    std::optional<Vector2> GetTilePos(int blockIndex) const
     {
-        Assert(initDone_, "Block doesn't initialize..");
+        Assert(initDone_, "Tile doesn't initialize..");
         if(blockIndex<0 || blockIndex > rowCount_*colCount_)
             return std::nullopt;
 
@@ -51,9 +51,9 @@ public:
         return Vector2{blockSize_*colC, blockSize_*rowC};
     }
 
-    std::optional<int> GetBlockIndex(const Vector2& pos) const
+    std::optional<int> GetTileIndex(const Vector2& pos) const
     {
-        Assert(initDone_, "Block doesn't initialize..");
+        Assert(initDone_, "Tile doesn't initialize..");
         if(pos.x<pos_.x || pos.y<pos_.y 
             || pos.x >= pos_.x+blockSize_*colCount_ || pos.y >= pos_.y+blockSize_*rowCount_)
             return std::nullopt;
@@ -63,7 +63,7 @@ public:
         return colCount_*rowC+colC; 
     }
 
-    std::optional<bool> GetBlockStatus(int blockIndex) const
+    std::optional<bool> GetTileStatus(int blockIndex) const
     {
         if(!initDone_)
             return std::nullopt;
@@ -72,7 +72,7 @@ public:
         return blockStatus;
     }
 
-    void SetBlockStatus(int blockIndex, bool status)
+    void SetTileStatus(int blockIndex, bool status)
     {
         Assert(blockIndex>=0 && blockIndex<rowCount_*colCount_, "blockIndex out of range..");
         std::get<1>(blocks_.at(blockIndex)) = status;
@@ -86,17 +86,17 @@ public:
     Vector2 GetPos() const  {return pos_;}
     int GetRowCount() const {return rowCount_;}
     int GetColCount() const {return colCount_;}
-    float GetBlockSize() const  {return blockSize_;}
-    std::vector<std::tuple<Vector2,bool>> GetBlocks() const {return blocks_;}
-    float GetBlockWidth() const  {return blockSize_*colCount_;}
-    float GetBlockHeight() const {return blockSize_*rowCount_;}
+    float GetTileSize() const  {return blockSize_;}
+    std::vector<std::tuple<Vector2,bool>> GetTiles() const {return blocks_;}
+    float GetTileWidth() const  {return blockSize_*colCount_;}
+    float GetTileHeight() const {return blockSize_*rowCount_;}
 
 private:
     Map()=default;
     void SetPos(Vector2 pos)    {pos_ = pos;}
     void SetRowCount(int rowCount)  {rowCount_ = rowCount;}
     void SetColCount(int colCount)  {colCount_ = colCount;}
-    void SetBlockSize(float blockSize)  {blockSize_ = blockSize;}
+    void SetTileSize(float blockSize)  {blockSize_ = blockSize;}
 
 private:
     bool initDone_{false};

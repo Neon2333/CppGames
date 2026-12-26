@@ -6,8 +6,8 @@ namespace configMain
     const int GRIDSIZE = 30;
     const int WINDOW_WIDTH_GRID_COUNT=36;
     const int WINDOW_HEIGHT_GRID_COUNT=24;
-    const float WINDOW_WIDTH = GRIDSIZE*WINDOW_WIDTH_GRID_COUNT;
-    const float WINDOW_HEIGHT = GRIDSIZE*WINDOW_HEIGHT_GRID_COUNT;
+    const float WINDOW_WIDTH = GRIDSIZE*WINDOW_WIDTH_GRID_COUNT;    //1080
+    const float WINDOW_HEIGHT = GRIDSIZE*WINDOW_HEIGHT_GRID_COUNT;  //720
 
     const float LISTPOSX = 0.5*WINDOW_WIDTH-140;
     const float LISTPOSY = 0.5*WINDOW_HEIGHT-250;
@@ -52,38 +52,46 @@ namespace configTetris
 namespace configFps
 {
     const float BLOCKSIZE = 30;
+    // screen
+    const float SCREEN_FPSPOSX = 5;
+    const float SCREEN_FPSPOSY = 5;
     // canvas
-    const float CANVAS_POSX = BLOCKSIZE;
-    const float CANVAS_POSY = BLOCKSIZE;
-    const float CANVAS_CENTERX = BLOCKSIZE * 18;
-    const float CANVAS_CENTERY = BLOCKSIZE * 12;
-    const int CANVAS_WIDTH = BLOCKSIZE * 34;
-    const int CANVAS_HEIGHT = BLOCKSIZE * 22;
-    
-    const float MAP_POSX = 30 * BLOCKSIZE;
-    const float MAP_POSY = 13 * BLOCKSIZE;
+    const float SCREEN_CANVAS_ORIGIN_POSX = BLOCKSIZE;
+    const float SCREEN_CANVAS_ORIGIN_POSY = 23 * BLOCKSIZE;    // 画布原点在屏幕上的位置
+    const float SCREEN_CANVAS_CENTERX = BLOCKSIZE * 18;
+    const float SCREEN_CANVAS_CENTERY = BLOCKSIZE * 12;
 
-    const float FPSPOSX = 5;
-    const float FPSPOSY = 5;
+    const float SCREEN_CANVAS_WIDTH = BLOCKSIZE * 34;
+    const float SCREEN_CANVAS_HEIGHT = BLOCKSIZE * 22;
+    
+
 
     // camera
     inline float CAMERA_ZOOM = 1.0f;   // canvas和相机取景框尺寸之比
-    const float CAMERA_WIDTH = CANVAS_WIDTH / CAMERA_ZOOM;  // 相机取景框尺寸，受到zoom影响
-    const float CAMERA_HEIGHT = CANVAS_HEIGHT / CAMERA_ZOOM;
+    const float WORLD_CAMERA_WIDTH = SCREEN_CANVAS_WIDTH / CAMERA_ZOOM;  // 相机取景框尺寸，受到zoom影响
+    const float WORLD_CAMERA_HEIGHT = SCREEN_CANVAS_HEIGHT / CAMERA_ZOOM;
 
     // map
-    const float MAP_TILESIZE = 100;    // map一格对应世界坐标
+    const float MAP_TILESIZE = 10;    // map一格对应世界坐标
     const int MAP_WIDTH_BLOCK_COUNT = 5;
     const int MAP_HEIGHT_BLOCK_COUNT = 10;
+    const float CANVAS_MAP_ORIGIN_POSX = 29 * BLOCKSIZE;   // 地图原点在画布上的坐标
+    const float CANVAS_MAP_ORIGIN_POSY = BLOCKSIZE;
 
     // world
     const float WORLD_HALFWALL = 1.0f;  //墙高
     const float WORLD_FOVX = PI * 0.25f;
-    const int WORLD_EYE_RAY_COUNT = CANVAS_WIDTH; // 射线数量取屏幕列数，性能瓶颈
+    const int WORLD_EYE_RAY_COUNT = SCREEN_CANVAS_WIDTH; // 射线数量取屏幕列数，性能瓶颈
     const float WORLD_EYE_RAY_DEPTH_MAX = MAP_HEIGHT_BLOCK_COUNT;   // 最远可视距离？
 
     inline float WORLD_CAMERA_POSX = 0.0f;
     inline float WORLD_CAMERA_POSY = 0.0f;
+
+    // player
+    const float MAP_PLAYERPOSX_INIT = 3.0f;
+    const float MAP_PLAYERPOSY_INIT = 6.0f;
+    inline float WORLD_PLAYER_VELOCITY = 5.0f; 
+    inline float WORLD_PLAYER_ANGULAR_VELOCITY = 2.0f; 
 }
 
 #endif

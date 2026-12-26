@@ -1,0 +1,61 @@
+<svg width="860" height="360" viewBox="0 0 860 360"
+     xmlns="http://www.w3.org/2000/svg"
+     font-family="Arial, 'Microsoft YaHei', sans-serif">
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3"
+            orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#333"/>
+    </marker>
+  </defs>
+
+  <rect width="860" height="360" fill="#fff"/>
+  <text x="430" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#111">
+    相机空间原点 = 眼睛；取景框中心 = 光轴与像平面的交点
+  </text>
+
+  <!-- 相机空间坐标轴 -->
+  <line x1="100" y1="250" x2="760" y2="250" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+  <text x="770" y="255" font-size="12" fill="#333">forward / 深度 cz</text>
+
+  <line x1="100" y1="250" x2="100" y2="100" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+  <text x="85" y="95" font-size="12" fill="#333">up / cy</text>
+
+  <!-- 原点 = 眼睛 -->
+  <circle cx="100" cy="250" r="7" fill="#dc2626"/>
+  <text x="60" y="280" font-size="12" fill="#dc2626" font-weight="bold">
+    原点 (0,0,0)
+  </text>
+  <text x="60" y="298" font-size="11" fill="#475569">
+    相机参考点 / 眼睛
+  </text>
+
+  <!-- 光轴 -->
+  <line x1="100" y1="250" x2="760" y2="250" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="6 4"/>
+
+  <!-- 像平面/取景框 在 cz=f -->
+  <line x1="360" y1="110" x2="360" y2="290" stroke="#16a34a" stroke-width="4"/>
+  <text x="360" y="98" text-anchor="middle" font-size="13" fill="#15803d" font-weight="bold">
+    像平面 / 取景框（cz = f）
+  </text>
+
+  <!-- 取景框中心 -->
+  <circle cx="360" cy="250" r="7" fill="#16a34a"/>
+  <text x="375" y="235" font-size="12" fill="#15803d" font-weight="bold">
+    取景框中心 (0, 0, f)
+  </text>
+  <text x="375" y="272" font-size="11" fill="#475569">
+    光轴穿过它 → 投影到 cameraOriginCanvas
+  </text>
+
+  <!-- 取景框边界 -->
+  <line x1="360" y1="140" x2="360" y2="110" stroke="#16a34a" stroke-width="2"/>
+  <line x1="360" y1="290" x2="360" y2="320" stroke="#16a34a" stroke-width="2"/>
+  <text x="390" y="128" font-size="11" fill="#15803d">+H/2</text>
+  <text x="390" y="318" font-size="11" fill="#15803d">−H/2</text>
+
+  <!-- f 标注 -->
+  <line x1="100" y1="330" x2="360" y2="330" stroke="#333" stroke-width="1.5" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="230" y="348" text-anchor="middle" font-size="12" fill="#111">
+    f（眼睛到像平面的距离，像素）
+  </text>
+</svg>
