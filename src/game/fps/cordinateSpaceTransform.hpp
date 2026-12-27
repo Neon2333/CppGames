@@ -78,7 +78,7 @@ inline Vector3 Camera2World(const Vector3& vecCamera, const Vector3& cameraOrigi
 /// @param f 焦距（像素）：相机参考点/眼睛到取景框的世界距离，(canvasWidth/2) / tan(FOV_x/2)
 /// @param zoom 1世界单位=zoom个像素
 /// @return 
-inline Vector2 Camera2Canvas(const Vector3& vecCamera, const Vector2& cameraOriginCanvas, float f, float zoom)
+inline std::optional<Vector2> Camera2Canvas(const Vector3& vecCamera, const Vector2& cameraOriginCanvas, float f, float zoom)
 {
     float cx = vecCamera.x; // right
     float cy = vecCamera.y; // up
@@ -87,7 +87,7 @@ inline Vector2 Camera2Canvas(const Vector3& vecCamera, const Vector2& cameraOrig
     // 相机背后无法透视投影，调用方应做裁剪
     if (cz <= 0.0f)
     {
-        return Vector2{ NAN, NAN }; 
+        return std::nullopt;
     }
 
     float canvasX = cameraOriginCanvas.x + zoom * f * (cx / cz);

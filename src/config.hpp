@@ -81,7 +81,7 @@ namespace configFps
     // world
     const float WORLD_HALFWALL = 1.0f;  //墙高
     const float WORLD_FOVX = PI * 0.25f;
-    const int WORLD_EYE_RAY_COUNT = SCREEN_CANVAS_WIDTH; // 射线数量取屏幕列数，性能瓶颈
+    const int WORLD_EYE_RAY_COUNT = SCREEN_CANVAS_WIDTH / 2; // 射线数量取屏幕列数，性能瓶颈
     const float WORLD_EYE_RAY_DEPTH_MAX = MAP_HEIGHT_BLOCK_COUNT;   // 最远可视距离？
 
     inline float WORLD_CAMERA_POSX = 0.0f;

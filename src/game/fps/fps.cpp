@@ -1,92 +1,15 @@
 #include "fps.hpp"
-#include "./common/utils.hpp"
-#include "./common/logger.hpp"
+#include "utils.hpp"
+#include "logger.hpp"
 #include <raylib.h>
 #include "map.hpp"
 #include "config.hpp"
 #include <raymath.h>
 #include <chrono>
 #include <algorithm>
-#include <sstream>
 #include "cordinateSpaceTransform.hpp"
+#include "render.hpp"
 
-void RenderMapOnScreen(const Vector2& canvas_mapOriginPos)
-{
-    const Vector2 canvasOriginScreen
-    {
-        configFps::SCREEN_CANVAS_ORIGIN_POSX,
-        configFps::SCREEN_CANVAS_ORIGIN_POSY 
-    };
-    Vector2 screen_mapOriginPos = Canvas2Screen(canvas_mapOriginPos, canvasOriginScreen);
-    //以mapOrigin向上为mapRowIndex增加方向
-    for(int mapRowIndex = 0; mapRowIndex < configFps::MAP_HEIGHT_BLOCK_COUNT; ++mapRowIndex)
-    {
-        for(int mapColIndex = 0; mapColIndex < configFps::MAP_WIDTH_BLOCK_COUNT; ++mapColIndex)
-        {
-            int map_tileIndex = mapColIndex + mapRowIndex * configFps::MAP_WIDTH_BLOCK_COUNT;//从原点开始数的index
-            float map_tileX = mapColIndex * configFps::BLOCKSIZE;
-            float map_tileY = mapRowIndex * configFps::BLOCKSIZE;
-            if(Map::GetInstance().GetTileStatus(map_tileIndex).value())
-            {
-                Vector2 screen_tilePos
-                {
-                    screen_mapOriginPos.x + map_tileX,
-                    screen_mapOriginPos.y - map_tileY
-                };
-
-                DrawRectangleLines(
-                    static_cast<int>(screen_tilePos.x),
-                    static_cast<int>(screen_tilePos.y) - configFps::BLOCKSIZE,
-                    configFps::BLOCKSIZE,
-                    configFps::BLOCKSIZE,
-                    BLACK
-                );
-            }
-        }
-    }
-}
-
-void RenderPlayerOnScreen(const Vector2& world_playerPos, float world_playerAngle, Vector2 canvas_mapOriginPos)
-{
-    const Vector2 canvasOriginScreen
-    {
-        configFps::SCREEN_CANVAS_ORIGIN_POSX,
-        configFps::SCREEN_CANVAS_ORIGIN_POSY 
-    };
-    const float w = 10.0f;
-    // 在map上的坐标
-    Vector2 map_vertexCenter
-    {
-        (world_playerPos.x / configFps::MAP_TILESIZE) * configFps::BLOCKSIZE,
-        (world_playerPos.y / configFps::MAP_TILESIZE) * configFps::BLOCKSIZE
-    };
-    // 在canvas上的坐标
-    Vector2 canvas_vertexCenter
-    {
-        map_vertexCenter.x + canvas_mapOriginPos.x,
-        map_vertexCenter.y + canvas_mapOriginPos.y
-    };
-
-    float s = sinf(world_playerAngle);
-    float c = cosf(world_playerAngle);
-    float k = 2.0f + sqrtf(3.0f);   // tan(75°)
-
-    float ax =  w * k / 3.0f * c;
-    float ay =  w * k / 3.0f * s;
-
-    float bx = -w * k / 6.0f * c + w * 0.5f * s;
-    float by = -w * k / 6.0f * s - w * 0.5f * c;
-
-    float cx = -w * k / 6.0f * c - w * 0.5f * s;
-    float cy = -w * k / 6.0f * s + w * 0.5f * c;
-
-    Vector2 screen_vertexCenter = Canvas2Screen(canvas_vertexCenter, canvasOriginScreen);
-    Vector2 screen_vertex1 = Canvas2Screen(Vector2{canvas_vertexCenter.x + ax, canvas_vertexCenter.y + ay}, canvasOriginScreen);
-    Vector2 screen_vertex2 = Canvas2Screen(Vector2{canvas_vertexCenter.x + bx, canvas_vertexCenter.y + by}, canvasOriginScreen);
-    Vector2 screen_vertex3 = Canvas2Screen(Vector2{canvas_vertexCenter.x + cx, canvas_vertexCenter.y + cy}, canvasOriginScreen);
-    DrawCircle(screen_vertexCenter.x, screen_vertexCenter.y, 2, BLACK);
-    DrawTriangle(screen_vertex1, screen_vertex3, screen_vertex2, ORANGE);
-}
 
 void InitFps()
 {
@@ -156,149 +79,12 @@ void FpsMainLoop()
         auto elapsedTimeMS = std::chrono::duration_cast<std::chrono::milliseconds>(tEndFPS - tBeginFPS);   //ms
         tBeginFPS = tEndFPS;
         auto FPS = 1000.0f / elapsedTimeMS.count();
-        std::stringstream oss;
-        oss << "fps:" << FPS << "\nPlayer=(" << world_playerPos.x << "," 
-        << world_playerPos.y << "), PlayerA=" << world_playerAngle << " rad";
-        DrawText(oss.str().c_str() ,configFps::SCREEN_FPSPOSX,configFps::SCREEN_FPSPOSY, 10, BLACK);
-
-        // // moving control 
-        // float xMoveTmp = 0.0f;
-        // float yMoveTmp = 0.0f;
-        // float elapsedTimeS = elapsedTimeMS.count() / 1000.0f;
-        // if(IsKeyDown(KEY_W)) 
-        // {
-        //     xMoveTmp = 1 * sin(playerAngle) * elapsedTimeS;  // 每帧移动量=速度*一帧时间
-        //     yMoveTmp = 1 * cos(playerAngle) * elapsedTimeS;  
-        //     int xMapBlock = static_cast<int>(playerPosInMap.x + xMoveTmp);
-        //     int yMapBlock = static_cast<int>(playerPosInMap.y + yMoveTmp);
-        //     // LOGGER_INFO<<"xMoveTmp="<<xMoveTmp;
-        //     // LOGGER_INFO<<"yMoveTmp="<<yMoveTmp;
-        //     // LOGGER_INFO<<"elapsedTimeS="<<elapsedTimeS;
-        //     auto status = Map::GetInstance().GetBlockStatus(xMapBlock + yMapBlock * configFps::MAP_WIDTH_BLOCK_COUNT);
-        //     if(!status.has_value())
-        //         break;
-        //     if(!status.value())
-        //     {
-        //         // not (wall collision and rollback)
-        //         playerPosInMap.x += xMoveTmp;
-        //         playerPosInMap.y += yMoveTmp;
-        //     }
-        // }
-        // if(IsKeyDown(KEY_S)) 
-        // {
-        //     xMoveTmp = 1 * sin(playerAngle) * elapsedTimeS;  // 每帧移动量=速度*一帧时间
-        //     yMoveTmp = 1 * cos(playerAngle) * elapsedTimeS;  
-        //     int xMapBlock = static_cast<int>(playerPosInMap.x - xMoveTmp);
-        //     int yMapBlock = static_cast<int>(playerPosInMap.y - yMoveTmp);
-        //     // LOGGER_INFO<<"xMoveTmp="<<xMoveTmp;
-        //     // LOGGER_INFO<<"yMoveTmp="<<yMoveTmp;
-        //     // LOGGER_INFO<<"elapsedTimeS="<<elapsedTimeS;
-        //     auto status = Map::GetInstance().GetBlockStatus(xMapBlock + yMapBlock * configFps::MAP_WIDTH_BLOCK_COUNT);
-        //     if(!status.has_value())
-        //         break;
-        //     if(!status.value())
-        //     {
-        //         // not (wall collision and rollback)
-        //         playerPosInMap.x -= xMoveTmp;
-        //         playerPosInMap.y -= yMoveTmp;
-        //     }
-        // }
-        // if(IsKeyDown(KEY_A)) 
-        // {
-        //     playerAngle -= 0.5f * elapsedTimeS;  // anticlock
-        // }
-        // if(IsKeyDown(KEY_D)) 
-        // {
-        //     playerAngle += 0.5f * elapsedTimeS;
-        // }
-        // int n = playerAngle / (2.0f*PI);
-        // playerAngle = playerAngle - n * (2.0f*PI);
+        RenderInfo(FPS, world_playerPos, world_playerAngle);
 
 
-
-
-        // eye ray direction, scan the field of vision on each pixel column, not the map
-        // for(float screenX = configFps::GAMEAREA_POSX; screenX < (configFps::GAMEAREA_POSX+configFps::GAMEAREA_WIDTH); ++screenX) 
-        // {
-        //     float distanceEyeRay = 0.0f; // reset distance before calculate each eye ray
-        //     bool eyeRayHitWall = false;
-        //     float eyeRayAngle = 0.0f;
-
-        //     while(!eyeRayHitWall && distanceEyeRay < configFps::eyeRayDepthMax)
-        //     {
-        //         // DDA, eye ray step
-        //         distanceEyeRay += eyeStep;
-        //         eyeRayAngle = playerAngleWorld - 0.5 * configFps::FOVX + configFps::FOVX * (screenX / configFps::GAMEAREA_WIDTH);
-        //         // std::cout<<"distanceEyeRay="<< distanceEyeRay <<",  eyeRayAngle="<<eyeRayAngle<<std::endl;
-        //         Vector2 eyeRay{sinf(eyeRayAngle), cosf(eyeRayAngle)};
-        //         Vector2 mapHitPoint;
-        //         mapHitPoint.x = (int)(playerPosWorld.x + distanceEyeRay * eyeRay.x);
-        //         mapHitPoint.y = (int)(playerPosWorld.y + distanceEyeRay * eyeRay.y);
-
-        //         // check the end point of each eye ray
-        //         if(mapHitPoint.x <= 0 || mapHitPoint.x >= configFps::MAP_WIDTH_BLOCK_COUNT 
-        //             || mapHitPoint.y <= 0 || mapHitPoint.y >= configFps::MAP_HEIGHT_BLOCK_COUNT)
-        //         {
-        //             // hit map boundary
-        //             eyeRayHitWall = true;
-        //             distanceEyeRay = configFps::eyeRayDepthMax;
-        //         }
-        //         else
-        //         {
-        //             // inside the map and check block
-        //             auto blockStatus = Map::GetInstance().GetBlockStatus(mapHitPoint.x + mapHitPoint.y * configFps::MAP_WIDTH_BLOCK_COUNT);
-        //             if(blockStatus.value())
-        //             {
-        //                 // stop current eye ray step and judge that if there is a block
-        //                 eyeRayHitWall = true;
-        //             }
-        //         }
-        //     }
-
-            
-        //     // calculate floor and ceiling
-        //     float f = (configFps::GAMEAREA_WIDTH / 2) / tan(configFps::FOVX / 2);
-        //     float distanceEyeRayPrjOnScreenDir = (distanceEyeRay * cos(eyeRayAngle - playerAngleWorld));
-        //     float ceilingPrjOnScreen = f * (configFps::HWALL_BLOCK_COUNT / distanceEyeRayPrjOnScreenDir);
-        //     float ceilingPosY = configFps::GAMEAREA_HEIGHT / 2 - ceilingPrjOnScreen;
-        //     float floorPosY = configFps::GAMEAREA_HEIGHT - ceilingPosY;
-
-        //     // LOGGER_INFO<<"ceilingPrjOnScreen="<<ceilingPrjOnScreen;
-        //     // LOGGER_INFO<< "ceilingPosY="<<ceilingPosY; 
-
-
-        //     // render wall, floor and ceiling
-        //     Color nearColor = {210, 240, 255, 255};  
-        //     Color farColor  = {50, 110, 180, 255}; 
-        //     float t = std::clamp(distanceEyeRay / configFps::eyeRayDepthMax, 0.0f, 1.0f);  //calculate wall color by d_ray
-        //     unsigned char r = static_cast<unsigned char>((1 - t)*nearColor.r + t*farColor.r);
-        //     unsigned char g = static_cast<unsigned char>((1 - t)*nearColor.g + t*farColor.g);
-        //     unsigned char b = static_cast<unsigned char>((1 - t)*nearColor.b + t*farColor.b);
-        //     Color colorWall{r, g, b, 255};
-
-        //     for(int screenY = configFps::GAMEAREA_POSY; screenY < (configFps::GAMEAREA_POSY+configFps::GAMEAREA_HEIGHT); ++screenY)
-        //     {
-        //         if(screenY < ceilingPosY)
-        //         {
-        //             // ceiling
-        //             DrawPixel(screenX, screenY , SKYBLUE);
-        //         }
-        //         else if(screenY > floorPosY)
-        //         {
-        //             // floor
-        //             DrawPixel(screenX, screenY , BROWN);
-        //         }
-        //         else 
-        //         {
-        //             // wall
-        //             DrawPixel(screenX, screenY , colorWall);
-        //         }
-        //     }
-        // }
-
-
-
-        // moving control 
+        /**
+         * moving control
+         */
         float world_xMoveTmp = 0.0f;
         float world_yMoveTmp = 0.0f;
         float elapsedTimeS = elapsedTimeMS.count() / 1000.0f;
@@ -420,40 +206,60 @@ void FpsMainLoop()
             Color colorWall{r, g, b, 255};
 
             
-            // ceiling和floor的画布坐标到屏幕坐标
-            Vector2 canvas_ceilingPos
+            // ceiling和floor顶端在画布上的投影点坐标，转屏幕坐标
+            // Vector2 canvas_ceilingRayPosCenter   // canvasRayLeft  < canvasRayCenter < canvasRayRight
+            // {
+            //     // 射线宽度 eyeRayWidth = SCREEN_CANVAS_WIDTH / WORLD_EYE_RAY_COUNT
+            //     configFps::SCREEN_CANVAS_WIDTH * ((static_cast<float>(eyeRayIndex) + 0.5f) / configFps::WORLD_EYE_RAY_COUNT), 
+            //     canvas_ceilingPosY
+            // };
+            Vector2 canvas_ceilingRayPosLeft
             {
-                configFps::SCREEN_CANVAS_WIDTH * (1.0f * eyeRayIndex / configFps::WORLD_EYE_RAY_COUNT), 
+                configFps::SCREEN_CANVAS_WIDTH * (static_cast<float>(eyeRayIndex) / configFps::WORLD_EYE_RAY_COUNT), 
                 canvas_ceilingPosY
             };
-            Vector2 canvas_floorPos
+            Vector2 canvas_ceilingRayPosRight
             {
-                //同一条射线（扇形面）与画布的两个交点的x坐标相同
-                configFps::SCREEN_CANVAS_WIDTH * (1.0f * eyeRayIndex / configFps::WORLD_EYE_RAY_COUNT), 
+                configFps::SCREEN_CANVAS_WIDTH * (static_cast<float>(eyeRayIndex + 1) / configFps::WORLD_EYE_RAY_COUNT), 
+                canvas_ceilingPosY
+            };
+            Vector2 screen_ceilingRayLeft = Canvas2Screen(canvas_ceilingRayPosLeft, canvasOriginScreen);
+            Vector2 screen_ceilingRayRight = Canvas2Screen(canvas_ceilingRayPosRight, canvasOriginScreen);
+
+            Vector2 canvas_floorRayPosLeft
+            {
+                configFps::SCREEN_CANVAS_WIDTH * (static_cast<float>(eyeRayIndex) / configFps::WORLD_EYE_RAY_COUNT), 
                 canvas_floorPosY
             };
-            Vector2 screen_ceilingPos = Canvas2Screen(canvas_ceilingPos, canvasOriginScreen);
-            Vector2 screen_floorPos = Canvas2Screen(canvas_floorPos, canvasOriginScreen);
+            Vector2 canvas_floorRayPosRight
+            {
+                configFps::SCREEN_CANVAS_WIDTH * (static_cast<float>(eyeRayIndex + 1) / configFps::WORLD_EYE_RAY_COUNT), 
+                canvas_floorPosY
+            };
+            Vector2 screen_floorRayLeft = Canvas2Screen(canvas_floorRayPosLeft, canvasOriginScreen);
+            Vector2 screen_floorRayRight = Canvas2Screen(canvas_floorRayPosRight, canvasOriginScreen);
 
 
             // 该射线在屏幕上投影的x坐标
-            // float screenX = configFps::CANVAS_POSX + (eyeRayIndex / configFps::WORLD_EYE_RAY_COUNT) * configFps::CANVAS_WIDTH;
             for(int screenY = configFps::SCREEN_CANVAS_ORIGIN_POSY; screenY >= configFps::SCREEN_CANVAS_ORIGIN_POSY - configFps::SCREEN_CANVAS_HEIGHT; --screenY)
             {
-                if(screenY < screen_ceilingPos.y)
+                if(screenY < screen_ceilingRayLeft.y)
                 {
                     // ceiling
-                    DrawPixel(screen_ceilingPos.x, screenY, SKYBLUE);
+                    // DrawPixel(screen_ceilingRayLeft.x, screenY, SKYBLUE);
+                    DrawLine(screen_ceilingRayLeft.x, screenY, screen_ceilingRayRight.x, screenY, SKYBLUE);
                 }
-                else if(screenY > screen_floorPos.y)
+                else if(screenY > screen_floorRayLeft.y)
                 {
                     // floor
-                    DrawPixel(screen_floorPos.x, screenY, BROWN);
+                    // DrawPixel(screen_floorRayLeft.x, screenY, BROWN);
+                    DrawLine(screen_floorRayLeft.x, screenY, screen_floorRayRight.x, screenY, BROWN);
                 }
                 else 
                 {
                     // wall
-                    DrawPixel(screen_floorPos.x, screenY, colorWall);
+                    // DrawPixel(screen_ceilingRayLeft.x, screenY, colorWall);
+                    DrawLine(screen_ceilingRayLeft.x, screenY, screen_floorRayRight.x, screenY, colorWall);
                 }
             }
 
