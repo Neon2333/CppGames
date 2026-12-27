@@ -8,12 +8,12 @@
 #include "cordinateSpaceTransform.hpp"
 
 
-inline void RenderInfo(float fps, const Vector2& world_playerPos, float world_playerAngle)
+inline void RenderRunningInfo(float fps, const Vector2& world_playerPos, float world_playerAngle)
 {
     std::stringstream oss;
     oss << "fps:" << fps << "\nPlayer=(" << world_playerPos.x << "," 
     << world_playerPos.y << "), PlayerA=" << world_playerAngle << " rad";
-    DrawText(oss.str().c_str(), configFps::SCREEN_FPSPOSX,configFps::SCREEN_FPSPOSY, 10, BLACK);
+    DrawText(oss.str().c_str(), configFps::SCREEN_FPSPOSX, configFps::SCREEN_FPSPOSY, 10, BLACK);
 }
 
 inline void RenderMapOnScreen(const Vector2& canvas_mapOriginPos)
@@ -23,6 +23,7 @@ inline void RenderMapOnScreen(const Vector2& canvas_mapOriginPos)
         configFps::SCREEN_CANVAS_ORIGIN_POSX,
         configFps::SCREEN_CANVAS_ORIGIN_POSY 
     };
+    // 直接先map原点在屏幕上的距离，而不是在循环中计算map坐标相对于canvas坐标再转screen，可在循环最内层减少1次坐标变换
     Vector2 screen_mapOriginPos = Canvas2Screen(canvas_mapOriginPos, canvasOriginScreen);
     //以mapOrigin向上为mapRowIndex增加方向
     for(int mapRowIndex = 0; mapRowIndex < configFps::MAP_HEIGHT_BLOCK_COUNT; ++mapRowIndex)
@@ -61,17 +62,18 @@ void RenderPlayerOnScreen(const Vector2& world_playerPos, float world_playerAngl
         configFps::SCREEN_CANVAS_ORIGIN_POSY 
     };
     const float w = 10.0f;
-    // 在map上的坐标
+    // player在map上的坐标
+    // Vector2 map_vertexCenter = World2Map(world_playerPos, configFps::MAP_TILESIZE);//若用World2Map得到的是index坐标而非浮点坐标，用于显示player位置不精确
     Vector2 map_vertexCenter
     {
-        (world_playerPos.x / configFps::MAP_TILESIZE) * configFps::BLOCKSIZE,
-        (world_playerPos.y / configFps::MAP_TILESIZE) * configFps::BLOCKSIZE
-    };
+        world_playerPos.x / configFps::MAP_TILESIZE,
+        world_playerPos.y / configFps::MAP_TILESIZE
+    };  
     // 在canvas上的坐标
     Vector2 canvas_vertexCenter
     {
-        map_vertexCenter.x + canvas_mapOriginPos.x,
-        map_vertexCenter.y + canvas_mapOriginPos.y
+        canvas_mapOriginPos.x + configFps::BLOCKSIZE * map_vertexCenter.x,
+        canvas_mapOriginPos.y + configFps::BLOCKSIZE * map_vertexCenter.y
     };
 
     float s = sinf(world_playerAngle);

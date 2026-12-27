@@ -90,6 +90,7 @@ namespace configFps
     // player
     const float MAP_PLAYERPOSX_INIT = 1.0f;
     const float MAP_PLAYERPOSY_INIT = 1.0f;
+    const float WORLD_PLAYER_ANGLE_INIT = 3.1415926 / 4;
     inline float WORLD_PLAYER_VELOCITY = 5.0f; 
     inline float WORLD_PLAYER_ANGULAR_VELOCITY = 2.0f; 
 }

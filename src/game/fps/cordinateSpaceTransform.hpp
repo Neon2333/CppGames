@@ -11,13 +11,13 @@
 */
 
 
-/// @brief 网格映射，世界坐标转地图坐标（约定：地图原点为左下角，地图坐标轴正向同世界坐标轴，地图网格坐标以格子左下角点为准）
-/// @param vecWorld 
-/// @param tileSize 
-/// @return 
+/// @brief 网格映射，世界坐标转地图坐标
+/// @param vecWorld 世界地图
+/// @param tileSize 一个瓦片对应世界地图尺寸
+/// @return 返回地图上的精确浮点坐标
 inline Vector2 World2Map(const Vector2& vecWorld, float tileSize)
 {
-    return Vector2{std::floor(vecWorld.x / tileSize), std::floor(vecWorld.y / tileSize)};
+    return Vector2{vecWorld.x / tileSize, vecWorld.y / tileSize};
 }
 
 /// @brief 地图坐标转世界坐标

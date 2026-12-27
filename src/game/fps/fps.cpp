@@ -10,24 +10,18 @@
 #include "cordinateSpaceTransform.hpp"
 #include "render.hpp"
 
+namespace
+{
+    Vector2 world_playerPos
+    {
+        configFps::MAP_PLAYERPOSX_INIT * configFps::MAP_TILESIZE, 
+        configFps::MAP_PLAYERPOSY_INIT * configFps::MAP_TILESIZE, 
+    };
+    float world_playerAngle = configFps::WORLD_PLAYER_ANGLE_INIT;  // 摄像机取景框法向量（光轴方向）
+}
 
 void InitFps()
 {
-   Map::InitMap(Vector2{0.0f, 0.0f}, 
-      configFps::MAP_WIDTH_BLOCK_COUNT, configFps::MAP_HEIGHT_BLOCK_COUNT, configFps::BLOCKSIZE);
-   SetTargetFPS(60);
-}
-
-void FpsMainLoop()
-{
-    // 2.5D ray_casting
-
-    // 约定：
-    // 1. map左下角对应世界坐标(0,0)，map向右向上分别为世界坐标的x和y正向，以格子左下角坐标作为格子坐标
-    // 2. playerAngle为与x轴正向夹角，逆时针为正（角度增大）
-    // 3. camera参考点在canvas中心
-    // 4. DDA射线使用中心采样
-
     // init map
     bool strMap[configFps::MAP_WIDTH_BLOCK_COUNT * configFps::MAP_HEIGHT_BLOCK_COUNT]
     {
@@ -43,28 +37,25 @@ void FpsMainLoop()
         1, 0, 0, 0, 1,
         1, 1, 1, 1, 1
     };
-    // 按照相对于原点的index作为数组的index，从strMap的最后一行开始存
-    for(int r = configFps::MAP_HEIGHT_BLOCK_COUNT - 1; r >= 0 ; --r)
-    {
-        for(int c = 0; c < configFps::MAP_WIDTH_BLOCK_COUNT; ++c)
-        {
-            int index = c + configFps::MAP_WIDTH_BLOCK_COUNT * r;
-            if(strMap[index])
-            {
-                Map::GetInstance().SetTileStatus(index, true);
-            }
-        }
-    } 
 
+    Map::InitMap(Vector2{-1.0f, -1.0f}, // pos不用
+        configFps::MAP_HEIGHT_BLOCK_COUNT, configFps::MAP_WIDTH_BLOCK_COUNT, strMap, configFps::MAP_TILESIZE);
+
+    SetTargetFPS(60); 
+}
+
+void FpsMainLoop()
+{
+    // 2.5D ray_casting
+
+    // 约定：
+    // 1. map左下角对应世界坐标(0,0)，map向右向上分别为世界坐标的x和y正向，以格子左下角坐标作为格子坐标
+    // 2. playerAngle为与x轴正向夹角，逆时针为正（角度增大）
+    // 3. camera参考点在canvas中心
+    // 4. DDA射线使用中心采样
 
     
-    Vector2 world_playerPos
-    {
-        configFps::MAP_PLAYERPOSX_INIT * configFps::MAP_TILESIZE, 
-        configFps::MAP_PLAYERPOSY_INIT * configFps::MAP_TILESIZE, 
-    };
-    float world_playerAngle = 0.0f;  // 摄像机取景框法向量（光轴方向）
-    const float map_eyeStep = 0.1f;  // 1次步进1格
+    const float map_eyeStep = 0.1f;  // 1次步进0.1格
 
 
     auto tBeginFPS = std::chrono::steady_clock::now();
@@ -79,41 +70,42 @@ void FpsMainLoop()
         auto elapsedTimeMS = std::chrono::duration_cast<std::chrono::milliseconds>(tEndFPS - tBeginFPS);   //ms
         tBeginFPS = tEndFPS;
         auto FPS = 1000.0f / elapsedTimeMS.count();
-        RenderInfo(FPS, world_playerPos, world_playerAngle);
+        RenderRunningInfo(FPS, world_playerPos, world_playerAngle);
 
 
         /**
          * moving control
          */
-        float world_xMoveTmp = 0.0f;
-        float world_yMoveTmp = 0.0f;
+        Vector2 world_playerMoveTmp{0.0f, 0.0f};
         float elapsedTimeS = elapsedTimeMS.count() / 1000.0f;
 
         if(IsKeyDown(KEY_W))    //前进
         {
-            world_xMoveTmp = configFps::WORLD_PLAYER_VELOCITY * cos(world_playerAngle) * elapsedTimeS;  // 每帧移动量=速度*一帧时间
-            world_yMoveTmp = configFps::WORLD_PLAYER_VELOCITY * sin(world_playerAngle) * elapsedTimeS;  
-            // LOGGER_INFO<<"world_xMoveTmp="<<world_xMoveTmp;
-            // LOGGER_INFO<<"world_yMoveTmp="<<world_yMoveTmp;
-            // LOGGER_INFO<<"elapsedTimeS="<<elapsedTimeS;
+            // 每帧移动量=速度*一帧时间
+            world_playerMoveTmp = 
+            {
+                configFps::WORLD_PLAYER_VELOCITY * cos(world_playerAngle) * elapsedTimeS,
+                configFps::WORLD_PLAYER_VELOCITY * sin(world_playerAngle) * elapsedTimeS
+            };
         }
         if(IsKeyDown(KEY_S))    //后退
         {
-            world_xMoveTmp = -configFps::WORLD_PLAYER_VELOCITY * cos(world_playerAngle) * elapsedTimeS;  // 每帧移动量=速度*一帧时间
-            world_yMoveTmp = -configFps::WORLD_PLAYER_VELOCITY * sin(world_playerAngle) * elapsedTimeS;
+            world_playerMoveTmp = 
+            {
+                -configFps::WORLD_PLAYER_VELOCITY * cos(world_playerAngle) * elapsedTimeS,
+                -configFps::WORLD_PLAYER_VELOCITY * sin(world_playerAngle) * elapsedTimeS
+            };
         }
-        int map_x = std::floor((world_playerPos.x + world_xMoveTmp) / configFps::MAP_TILESIZE);
-        int map_y = std::floor((world_playerPos.y + world_yMoveTmp) / configFps::MAP_TILESIZE);
-        // int tileIndex = map_x + (configFps::MAP_HEIGHT_BLOCK_COUNT - 1 -map_y) * configFps::MAP_WIDTH_BLOCK_COUNT;
-        int map_tileIndex = map_x + map_y * configFps::MAP_WIDTH_BLOCK_COUNT;
+        // Vector2 map_playerPos = World2Map(Vector2Add(world_playerPos, world_playerMoveTmp), configFps::MAP_TILESIZE);
+        // int map_tileIndex = map_playerPos.x + map_playerPos.y * configFps::MAP_WIDTH_BLOCK_COUNT;
+        int map_tileIndex = Map::GetInstance().GetTileIndex(
+            World2Map(Vector2Add(world_playerPos, world_playerMoveTmp), configFps::MAP_TILESIZE)).value();
         auto status = Map::GetInstance().GetTileStatus(map_tileIndex);
         if(!status.has_value())
             break;
         if(!status.value())
         {
-            // not (wall collision and rollback)
-            world_playerPos.x += world_xMoveTmp;
-            world_playerPos.y += world_yMoveTmp;
+            world_playerPos = Vector2Add(world_playerPos, world_playerMoveTmp);
         }
 
         float angularVelocity = 0; 
@@ -126,7 +118,7 @@ void FpsMainLoop()
             angularVelocity = -configFps::WORLD_PLAYER_ANGULAR_VELOCITY;
         }
         world_playerAngle += angularVelocity * elapsedTimeS;
-        int n = world_playerAngle / (2.0f*PI);
+        int n = world_playerAngle / (2.0f*PI); // 限制在[-pi,pi]
         world_playerAngle = world_playerAngle - n * (2.0f*PI);
 
 
@@ -155,8 +147,11 @@ void FpsMainLoop()
 
                 // 到map上进行射线碰撞检测
                 Vector2 map_hitPoint;
-                map_hitPoint.x = (world_playerPos.x / configFps::MAP_TILESIZE + map_distanceEyeRay * world_eyeRayNorm.x); // 单位向量表示方向无量纲
-                map_hitPoint.y = (world_playerPos.y / configFps::MAP_TILESIZE + map_distanceEyeRay * world_eyeRayNorm.y); 
+                map_hitPoint = Vector2Add(
+                    World2Map(world_playerPos, configFps::MAP_TILESIZE),
+                    Vector2Scale(world_eyeRayNorm, map_distanceEyeRay));
+                // map_hitPoint.x = (world_playerPos.x / configFps::MAP_TILESIZE + map_distanceEyeRay * world_eyeRayNorm.x); // 单位向量表示方向无量纲
+                // map_hitPoint.y = (world_playerPos.y / configFps::MAP_TILESIZE + map_distanceEyeRay * world_eyeRayNorm.y); 
 
                 // 检查每一条射线的碰撞点是否在map内部
                 if(map_hitPoint.x <= 0 || map_hitPoint.x >= configFps::MAP_WIDTH_BLOCK_COUNT 
@@ -171,6 +166,7 @@ void FpsMainLoop()
                     int map_tileX = std::floor(map_hitPoint.x);  // 约定了map上tile坐标为左下角点坐标
                     int map_tileY = std::floor(map_hitPoint.y);
                     int map_tileIndex = map_tileX + map_tileY * configFps::MAP_WIDTH_BLOCK_COUNT;
+                    // int map_tileIndex = Map::GetInstance().GetTileIndex()
 
                     auto isTileBlock = Map::GetInstance().GetTileStatus(map_tileIndex); // query the tile on map
                     if(isTileBlock.value())
@@ -193,8 +189,6 @@ void FpsMainLoop()
             float canvas_ceilingPosY = world_ceilingPrjOnCamera + configFps::SCREEN_CANVAS_HEIGHT / 2;
             float canvas_floorPosY = configFps::SCREEN_CANVAS_HEIGHT / 2 - world_ceilingPrjOnCamera; 
 
-            // LOGGER_INFO<<"ceilingPrjOnScreen="<<ceilingPrjOnScreen;
-            // LOGGER_INFO<< "ceilingPosY="<<ceilingPosY; 
 
             // render wall, floor and ceiling
             Color nearColor = {205, 100, 75, 255};  
