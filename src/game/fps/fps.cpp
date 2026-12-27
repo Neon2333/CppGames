@@ -76,25 +76,20 @@ void FpsMainLoop()
         /**
          * moving control
          */
-        Vector2 world_playerMoveTmp{0.0f, 0.0f};
+        // 每帧移动量=速度*一帧时间
+        Vector2 world_playerMoveTmp
+        {
+            configFps::WORLD_PLAYER_VELOCITY * cos(world_playerAngle) * elapsedTimeS,
+            configFps::WORLD_PLAYER_VELOCITY * sin(world_playerAngle) * elapsedTimeS
+        };
         float elapsedTimeS = elapsedTimeMS.count() / 1000.0f;
 
         if(IsKeyDown(KEY_W))    //前进
         {
-            // 每帧移动量=速度*一帧时间
-            world_playerMoveTmp = 
-            {
-                configFps::WORLD_PLAYER_VELOCITY * cos(world_playerAngle) * elapsedTimeS,
-                configFps::WORLD_PLAYER_VELOCITY * sin(world_playerAngle) * elapsedTimeS
-            };
         }
         if(IsKeyDown(KEY_S))    //后退
         {
-            world_playerMoveTmp = 
-            {
-                -configFps::WORLD_PLAYER_VELOCITY * cos(world_playerAngle) * elapsedTimeS,
-                -configFps::WORLD_PLAYER_VELOCITY * sin(world_playerAngle) * elapsedTimeS
-            };
+            world_playerMoveTmp = Vector2Scale(world_playerMoveTmp, -1.0f);
         }
         // Vector2 map_playerPos = World2Map(Vector2Add(world_playerPos, world_playerMoveTmp), configFps::MAP_TILESIZE);
         // int map_tileIndex = map_playerPos.x + map_playerPos.y * configFps::MAP_WIDTH_BLOCK_COUNT;
@@ -108,14 +103,13 @@ void FpsMainLoop()
             world_playerPos = Vector2Add(world_playerPos, world_playerMoveTmp);
         }
 
-        float angularVelocity = 0; 
+        float angularVelocity = configFps::WORLD_PLAYER_ANGULAR_VELOCITY; 
         if(IsKeyDown(KEY_A))    // 逆时针转
         {
-            angularVelocity = configFps::WORLD_PLAYER_ANGULAR_VELOCITY;
         }
         if(IsKeyDown(KEY_D))    //顺时针转 
         {
-            angularVelocity = -configFps::WORLD_PLAYER_ANGULAR_VELOCITY;
+            angularVelocity = -angularVelocity;
         }
         world_playerAngle += angularVelocity * elapsedTimeS;
         int n = world_playerAngle / (2.0f*PI); // 限制在[-pi,pi]
@@ -147,11 +141,11 @@ void FpsMainLoop()
 
                 // 到map上进行射线碰撞检测
                 Vector2 map_hitPoint;
+                // map_hitPoint.x = (world_playerPos.x / configFps::MAP_TILESIZE + map_distanceEyeRay * world_eyeRayNorm.x); // 单位向量表示方向无量纲
+                // map_hitPoint.y = (world_playerPos.y / configFps::MAP_TILESIZE + map_distanceEyeRay * world_eyeRayNorm.y); 
                 map_hitPoint = Vector2Add(
                     World2Map(world_playerPos, configFps::MAP_TILESIZE),
                     Vector2Scale(world_eyeRayNorm, map_distanceEyeRay));
-                // map_hitPoint.x = (world_playerPos.x / configFps::MAP_TILESIZE + map_distanceEyeRay * world_eyeRayNorm.x); // 单位向量表示方向无量纲
-                // map_hitPoint.y = (world_playerPos.y / configFps::MAP_TILESIZE + map_distanceEyeRay * world_eyeRayNorm.y); 
 
                 // 检查每一条射线的碰撞点是否在map内部
                 if(map_hitPoint.x <= 0 || map_hitPoint.x >= configFps::MAP_WIDTH_BLOCK_COUNT 
