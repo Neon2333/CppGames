@@ -77,19 +77,24 @@ void FpsMainLoop()
          * moving control
          */
         // 每帧移动量=速度*一帧时间
-        Vector2 world_playerMoveTmp
-        {
-            configFps::WORLD_PLAYER_VELOCITY * cos(world_playerAngle) * elapsedTimeS,
-            configFps::WORLD_PLAYER_VELOCITY * sin(world_playerAngle) * elapsedTimeS
-        };
         float elapsedTimeS = elapsedTimeMS.count() / 1000.0f;
+        Vector2 world_playerMoveTmp{0.0f,0.0f};
 
         if(IsKeyDown(KEY_W))    //前进
         {
+            world_playerMoveTmp = 
+            {
+                configFps::WORLD_PLAYER_VELOCITY * cos(world_playerAngle) * elapsedTimeS,
+                configFps::WORLD_PLAYER_VELOCITY * sin(world_playerAngle) * elapsedTimeS
+            };
         }
         if(IsKeyDown(KEY_S))    //后退
         {
-            world_playerMoveTmp = Vector2Scale(world_playerMoveTmp, -1.0f);
+            world_playerMoveTmp = 
+            {
+                -configFps::WORLD_PLAYER_VELOCITY * cos(world_playerAngle) * elapsedTimeS,
+                -configFps::WORLD_PLAYER_VELOCITY * sin(world_playerAngle) * elapsedTimeS
+            };
         }
         // Vector2 map_playerPos = World2Map(Vector2Add(world_playerPos, world_playerMoveTmp), configFps::MAP_TILESIZE);
         // int map_tileIndex = map_playerPos.x + map_playerPos.y * configFps::MAP_WIDTH_BLOCK_COUNT;
@@ -103,13 +108,14 @@ void FpsMainLoop()
             world_playerPos = Vector2Add(world_playerPos, world_playerMoveTmp);
         }
 
-        float angularVelocity = configFps::WORLD_PLAYER_ANGULAR_VELOCITY; 
+        float angularVelocity = 0.0f;
         if(IsKeyDown(KEY_A))    // 逆时针转
         {
+            angularVelocity = configFps::WORLD_PLAYER_ANGULAR_VELOCITY; 
         }
         if(IsKeyDown(KEY_D))    //顺时针转 
         {
-            angularVelocity = -angularVelocity;
+            angularVelocity = -configFps::WORLD_PLAYER_ANGULAR_VELOCITY; 
         }
         world_playerAngle += angularVelocity * elapsedTimeS;
         int n = world_playerAngle / (2.0f*PI); // 限制在[-pi,pi]
