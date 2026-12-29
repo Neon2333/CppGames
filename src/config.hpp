@@ -72,15 +72,15 @@ namespace configFps
     const float WORLD_CAMERA_HEIGHT = SCREEN_CANVAS_HEIGHT / CAMERA_ZOOM;
 
     // map
-    const float MAP_TILESIZE = 10;    // map一格对应世界坐标
-    const int MAP_WIDTH_BLOCK_COUNT = 5;
-    const int MAP_HEIGHT_BLOCK_COUNT = 10;
-    const float CANVAS_MAP_ORIGIN_POSX = 29 * BLOCKSIZE;   // 地图原点在画布上的坐标
+    const float MAP_TILESIZE = 3;    // map一格对应世界坐标
+    const int MAP_WIDTH_BLOCK_COUNT = 15;
+    const int MAP_HEIGHT_BLOCK_COUNT = 15;
+    const float CANVAS_MAP_ORIGIN_POSX = 27 * BLOCKSIZE;   // 地图原点在画布上的坐标
     const float CANVAS_MAP_ORIGIN_POSY = BLOCKSIZE;
 
     // world
     const float WORLD_HALFWALL = 1.0f;  //墙高
-    const float WALL_DIVIDING_LINE_ANGLE_THRESHOLD= 0.0001f;
+    const float WALL_DIVIDING_LINE_ANGLE_THRESHOLD= 0.00001f;
     const float WORLD_FOVX = PI * 0.25f;
     const int WORLD_EYE_RAY_COUNT = SCREEN_CANVAS_WIDTH / 2; // 射线数量取屏幕列数，性能瓶颈
     const float WORLD_EYE_RAY_DEPTH_MAX = MAP_HEIGHT_BLOCK_COUNT;   // 最远可视距离？
@@ -93,8 +93,8 @@ namespace configFps
     const float MAP_PLAYERPOSX_INIT = 1.0f;
     const float MAP_PLAYERPOSY_INIT = 1.0f;
     const float WORLD_PLAYER_ANGLE_INIT = 3.1415926 / 4;
-    inline float WORLD_PLAYER_VELOCITY = 5.0f; 
-    inline float WORLD_PLAYER_ANGULAR_VELOCITY = 2.0f; 
+    inline float WORLD_PLAYER_VELOCITY = 10.0f; 
+    inline float WORLD_PLAYER_ANGULAR_VELOCITY = 4.0f; 
 }
 
 #endif

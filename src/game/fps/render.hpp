@@ -16,7 +16,7 @@ inline void RenderRunningInfo(float fps, const Vector2& world_playerPos, float w
     DrawText(oss.str().c_str(), configFps::SCREEN_FPSPOSX, configFps::SCREEN_FPSPOSY, 10, BLACK);
 }
 
-inline void RenderMapOnScreen(const Vector2& canvas_mapOriginPos)
+inline void RenderMapOnScreen(const Vector2& canvas_mapOriginPos, float mapTileSize)
 {
     const Vector2 canvasOriginScreen
     {
@@ -31,8 +31,8 @@ inline void RenderMapOnScreen(const Vector2& canvas_mapOriginPos)
         for(int mapColIndex = 0; mapColIndex < configFps::MAP_WIDTH_BLOCK_COUNT; ++mapColIndex)
         {
             int map_tileIndex = mapColIndex + mapRowIndex * configFps::MAP_WIDTH_BLOCK_COUNT;//从map原点开始数的index
-            float map_tileX = mapColIndex * configFps::BLOCKSIZE;
-            float map_tileY = mapRowIndex * configFps::BLOCKSIZE;
+            float map_tileX = mapColIndex * mapTileSize;
+            float map_tileY = mapRowIndex * mapTileSize;
             if(Map::GetInstance().GetTileStatus(map_tileIndex).value())
             {
                 Vector2 screen_tilePos
@@ -43,9 +43,9 @@ inline void RenderMapOnScreen(const Vector2& canvas_mapOriginPos)
 
                 DrawRectangleLines(
                     static_cast<int>(screen_tilePos.x),
-                    static_cast<int>(screen_tilePos.y) - configFps::BLOCKSIZE,
-                    configFps::BLOCKSIZE,
-                    configFps::BLOCKSIZE,
+                    static_cast<int>(screen_tilePos.y) - mapTileSize,
+                    mapTileSize,
+                    mapTileSize,
                     BLACK
                 );
             }
@@ -54,7 +54,7 @@ inline void RenderMapOnScreen(const Vector2& canvas_mapOriginPos)
 }
 
 
-void RenderPlayerOnScreen(const Vector2& world_playerPos, float world_playerAngle, Vector2 canvas_mapOriginPos)
+void RenderPlayerOnScreen(const Vector2& world_playerPos, float world_playerAngle, Vector2 canvas_mapOriginPos, float mapTileSize)
 {
     const Vector2 canvasOriginScreen
     {
@@ -72,8 +72,10 @@ void RenderPlayerOnScreen(const Vector2& world_playerPos, float world_playerAngl
     // 在canvas上的坐标
     Vector2 canvas_vertexCenter
     {
-        canvas_mapOriginPos.x + configFps::BLOCKSIZE * map_vertexCenter.x,
-        canvas_mapOriginPos.y + configFps::BLOCKSIZE * map_vertexCenter.y
+        // canvas_mapOriginPos.x + configFps::BLOCKSIZE * map_vertexCenter.x,
+        // canvas_mapOriginPos.y + configFps::BLOCKSIZE * map_vertexCenter.y
+        canvas_mapOriginPos.x + mapTileSize * map_vertexCenter.x,
+        canvas_mapOriginPos.y + mapTileSize * map_vertexCenter.y
     };
 
     float s = sinf(world_playerAngle);

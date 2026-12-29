@@ -26,17 +26,32 @@ void InitFps()
     // init map
     bool strMap[configFps::MAP_WIDTH_BLOCK_COUNT * configFps::MAP_HEIGHT_BLOCK_COUNT]
     {
-        1, 1, 1, 1, 1,
-        1, 0, 0, 0, 1,
-        1, 0, 0, 1, 1,
-        1, 0, 1, 0, 1,
-        1, 0, 0, 0, 1,
+        // 1, 1, 1, 1, 1,
+        // 1, 0, 0, 0, 1,
+        // 1, 0, 0, 1, 1,
+        // 1, 0, 1, 0, 1,
+        // 1, 0, 0, 0, 1,
 
-        1, 0, 0, 0, 1,
-        1, 0, 0, 0, 1,
-        1, 1, 0, 0, 1,
-        1, 0, 0, 0, 1,
-        1, 1, 1, 1, 1
+        // 1, 0, 0, 0, 1,
+        // 1, 0, 0, 0, 1,
+        // 1, 1, 0, 0, 1,
+        // 1, 0, 0, 0, 1,
+        // 1, 1, 1, 1, 1
+        1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+        1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,
+        1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,
+        1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,
+        1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,
+        1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,
+        1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,
+        1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,
+        1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,
+        1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,
+        1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,
+        1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,
+        1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,
+        1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,
+        1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
     };
 
     Map::InitMap(Vector2{-1.0f, -1.0f}, // pos不用
@@ -192,9 +207,9 @@ void FpsMainLoop()
                             return val1.first < val2.first;
                         });
                         // tile上距离player最近的两个点
-                        if(1.0f - world_tileVertexPlayerVec.at(0).second < configFps::WALL_BORDER_ANGLE_THRESHOLD)
+                        if(1.0f - world_tileVertexPlayerVec.at(0).second < configFps::WALL_DIVIDING_LINE_ANGLE_THRESHOLD)
                             isEyeRayHitWallDividingLine = true;
-                        if(1.0f - world_tileVertexPlayerVec.at(1).second < configFps::WALL_BORDER_ANGLE_THRESHOLD)
+                        if(1.0f - world_tileVertexPlayerVec.at(1).second < configFps::WALL_DIVIDING_LINE_ANGLE_THRESHOLD)
                             isEyeRayHitWallDividingLine = true;
                     }
                 }
@@ -288,9 +303,13 @@ void FpsMainLoop()
 
 
         // render map on canvas 
-        RenderMapOnScreen(Vector2{configFps::CANVAS_MAP_ORIGIN_POSX, configFps::CANVAS_MAP_ORIGIN_POSY});
+        RenderMapOnScreen(
+                        Vector2{configFps::CANVAS_MAP_ORIGIN_POSX, configFps::CANVAS_MAP_ORIGIN_POSY}, 
+                        configFps::BLOCKSIZE*0.5f);
         // render player
-        RenderPlayerOnScreen(world_playerPos, world_playerAngle, Vector2{configFps::CANVAS_MAP_ORIGIN_POSX, configFps::CANVAS_MAP_ORIGIN_POSY});
+        RenderPlayerOnScreen(world_playerPos, world_playerAngle, 
+                            Vector2{configFps::CANVAS_MAP_ORIGIN_POSX, configFps::CANVAS_MAP_ORIGIN_POSY},
+                            configFps::BLOCKSIZE*0.5f);
 
         EndDrawing();
     }

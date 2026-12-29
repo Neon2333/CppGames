@@ -32,7 +32,7 @@ int main(int argc, char** argv)
         const float halfWidth = configMain::WINDOW_WIDTH*0.5;
         const float halfHeight = configMain::WINDOW_HEIGHT*0.5;
         // DrawText("Choose Game", halfWidth-75, halfHeight-300, 20, BLACK);
-        DrawText("Choose Game", configMain::LISTPOSX+configMain::LIST_WIDTH*0.5, configMain::LISTPOSY-50, 20, BLACK);
+        DrawText("Choose Game", configMain::LISTPOSX+configMain::LIST_WIDTH*0.3, configMain::LISTPOSY-50, 20, BLACK);
         int scrollIndex = 0;
         GuiListView(
             {configMain::LISTPOSX, configMain::LISTPOSY, configMain::LIST_WIDTH, configMain::LIST_HEIGHT}, 
