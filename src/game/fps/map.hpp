@@ -87,10 +87,10 @@ public:
         return Vector2{tileSize_* map_tilePosX, tileSize_* map_tilePosY};
     }
 
-    /// @brief 通过map内的浮点坐标获取tile坐标（网格index）
-    /// @param map_floatPos map内的浮点坐标（非网格index）
-    /// @return 该浮点坐标隶属于哪个网格
-    std::optional<int> GetTileIndex(const Vector2& map_floatPos) const
+    /// @brief 通过map内的浮点坐标获取tile坐标（整数网格index）
+    /// @param map_floatPos map内的浮点坐标（非整数）
+    /// @return 该浮点坐标隶属于哪个网格，网格的indexX和indexY
+    std::optional<std::pair<int,int>> GetTileIndexXY(const Vector2& map_floatPos) const
     {
         Assert(initDone_, "Tile doesn't initialize..");
         if(map_floatPos.x < 0.0f || map_floatPos.y < 0.0f
@@ -99,9 +99,25 @@ public:
         
         int map_tileIndexX = std::floor(map_floatPos.x);  // 约定了map上tile坐标为左下角点坐标
         int map_tileIndexY = std::floor(map_floatPos.y);
-        return map_tileIndexX + map_tileIndexY * colCount_;
+        // return map_tileIndexX + map_tileIndexY * colCount_;
+        return std::make_pair(map_tileIndexX, map_tileIndexY);
     }
 
+    /// @brief 通过map内的浮点坐标获取tile在map数组中的index（整数网格index）
+    /// @param map_floatPos 
+    /// @return 在浮点坐标隶属于哪个网格，网格在map数组中的index
+    std::optional<int> GetTileIndex(const Vector2& map_floatPos) const
+    {
+        Assert(initDone_, "Tile doesn't initialize..");
+        if(map_floatPos.x < 0.0f || map_floatPos.y < 0.0f
+            || map_floatPos.x >= colCount_ || map_floatPos.y >= rowCount_) 
+            return std::nullopt;
+
+        int map_tileIndexX = std::floor(map_floatPos.x);  
+        int map_tileIndexY = std::floor(map_floatPos.y);
+        return map_tileIndexX + map_tileIndexY * colCount_;
+    }
+    
     std::optional<bool> GetTileStatus(int tileIndex) const
     {
         if(!initDone_)

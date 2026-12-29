@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" width="100%" height="100%" style="background:#ffffff; font-family: 'Segoe UI', 'Microsoft YaHei', system-ui, sans-serif;">
+  <defs>
+    <marker id="arrowViewA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arrowViewB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowCorner" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ea580c"/>
+    </marker>
+    <linearGradient id="wallBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 纯白背景 -->
+  <rect width="1200" height="820" fill="#ffffff"/>
+
+  <!-- 顶部标题 -->
+  <text x="600" y="36" fill="#0f172a" font-size="22" font-weight="bold" text-anchor="middle">
+    Raycasting：墙壁边界检测原理（bBoundary）
+  </text>
+  <text x="600" y="62" fill="#475569" font-size="14" text-anchor="middle">
+    对按距离排序后的最近两个角 p[0]、p[1]，检查「当前视线向量 (fEyeX, fEyeY)」与「玩家→该角向量」的夹角：若 acos(dot) &lt; 0.05 rad (≈2.86°) 则判定为边界并涂黑 'I'
+  </text>
+
+  <!-- 左面板：情况 A -->
+  <g>
+    <rect x="30" y="85" width="555" height="505" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="52" y="118" fill="#15803d" font-size="16" font-weight="bold">
+      情况 A：光线打在墙面中间 → bBoundary = false
+    </text>
+
+    <polygon points="105,445 365,290 365,155" fill="#fef3c7" opacity="0.55"/>
+
+    <rect x="365" y="155" width="135" height="135" fill="url(#wallBg)" stroke="#334155" stroke-width="2.5"/>
+    <text x="432" y="214" fill="#1e293b" font-size="14" font-weight="bold" text-anchor="middle">墙壁方块 Cell</text>
+    <text x="432" y="234" fill="#475569" font-size="12" text-anchor="middle">(nTestX, nTestY)</text>
+    <text x="432" y="254" fill="#64748b" font-size="12" text-anchor="middle">map[...] == '#'</text>
+
+    <circle cx="365" cy="290" r="5.5" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
+    <text x="378" y="316" fill="#c2410c" font-size="12" font-weight="bold">角A (tx=0,ty=0) · p[0] 最近</text>
+    <text x="378" y="333" fill="#64748b" font-size="11">距离 d ≈ 303</text>
+
+    <circle cx="365" cy="155" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
+    <text x="352" y="146" fill="#c2410c" font-size="12" font-weight="bold" text-anchor="end">角B (tx=0,ty=1) · p[1]</text>
+    <text x="352" y="163" fill="#64748b" font-size="11" text-anchor="end">距离 d ≈ 390</text>
+
+    <circle cx="500" cy="290" r="4" fill="#94a3b8"/>
+    <text x="512" y="294" fill="#64748b" font-size="12">角C p[2] (远端)</text>
+    <circle cx="500" cy="155" r="4" fill="#94a3b8"/>
+    <text x="512" y="159" fill="#64748b" font-size="12">角D p[3] (远端)</text>
+
+    <circle cx="105" cy="445" r="7.5" fill="#0284c7" stroke="#ffffff" stroke-width="2"/>
+    <text x="105" y="472" fill="#0369a1" font-size="13" font-weight="bold" text-anchor="middle">Player O</text>
+
+    <line x1="105" y1="445" x2="360" y2="292" stroke="#ea580c" stroke-width="1.8" stroke-dasharray="6,4" marker-end="url(#arrowCorner)"/>
+    <line x1="105" y1="445" x2="360" y2="158" stroke="#ea580c" stroke-width="1.8" stroke-dasharray="6,4" marker-end="url(#arrowCorner)"/>
+
+    <line x1="105" y1="445" x2="360" y2="225" stroke="#d97706" stroke-width="3" marker-end="url(#arrowViewA)"/>
+    <rect x="218" y="376" width="150" height="22" rx="4" fill="#ffffff" opacity="0.92" stroke="#fde68a" stroke-width="1"/>
+    <text x="293" y="392" fill="#b45309" font-size="12" font-weight="bold" text-anchor="middle">当前视线 (fEyeX, fEyeY)</text>
+
+    <path d="M 208.1 383.5 A 120 120 0 0 0 196.2 367.0" fill="none" stroke="#d97706" stroke-width="2.5"/>
+    <path d="M 196.2 367.0 A 120 120 0 0 0 185.1 355.7" fill="none" stroke="#d97706" stroke-width="2.5"/>
+
+    <rect x="44" y="195" width="230" height="28" rx="5" fill="#ffffff" stroke="#f59e0b" stroke-width="1.2"/>
+    <text x="54" y="214" fill="#b45309" font-size="12" font-weight="bold">θ_B ≈ 7.6° (0.13 rad) &gt; 2.86°</text>
+    <line x1="274" y1="209" x2="191" y2="361" stroke="#f59e0b" stroke-width="1.2" stroke-dasharray="3,3"/>
+
+    <rect x="44" y="232" width="230" height="28" rx="5" fill="#ffffff" stroke="#f59e0b" stroke-width="1.2"/>
+    <text x="54" y="251" fill="#b45309" font-size="12" font-weight="bold">θ_A ≈ 9.8° (0.17 rad) &gt; 2.86°</text>
+    <line x1="274" y1="246" x2="204" y2="378" stroke="#f59e0b" stroke-width="1.2" stroke-dasharray="3,3"/>
+
+    <rect x="48" y="510" width="519" height="62" rx="7" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5"/>
+    <text x="64" y="535" fill="#065f46" font-size="13" font-weight="bold">
+      按距离排序后最近两角：p[0]=A (d≈303), p[1]=B (d≈390)
+    </text>
+    <text x="64" y="557" fill="#047857" font-size="13">
+      两个夹角都 &gt; 2.86° → bBoundary = false（正常渲染墙面，不涂黑）
+    </text>
+  </g>
+
+  <!-- 右面板：情况 B -->
+  <g>
+    <rect x="615" y="85" width="555" height="505" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="637" y="118" fill="#b91c1c" font-size="16" font-weight="bold">
+      情况 B：光线擦过墙角 → bBoundary = true（涂黑 'I'）
+    </text>
+
+    <polygon points="690,445 950,290 950,155" fill="#fee2e2" opacity="0.55"/>
+
+    <rect x="950" y="155" width="135" height="135" fill="url(#wallBg)" stroke="#334155" stroke-width="2.5"/>
+    <text x="1017" y="214" fill="#1e293b" font-size="14" font-weight="bold" text-anchor="middle">墙壁方块 Cell</text>
+    <text x="1017" y="234" fill="#475569" font-size="12" text-anchor="middle">(nTestX, nTestY)</text>
+    <text x="1017" y="254" fill="#64748b" font-size="12" text-anchor="middle">map[...] == '#'</text>
+
+    <circle cx="950" cy="290" r="7.5" fill="#dc2626" stroke="#ffffff" stroke-width="2"/>
+    <text x="963" y="316" fill="#b91c1c" font-size="12" font-weight="bold">角A (tx=0,ty=0) · p[0] 最近（被擦中）</text>
+    <text x="963" y="333" fill="#dc2626" font-size="11">夹角 θ_A ≈ 0° &lt; 2.86°</text>
+
+    <circle cx="950" cy="155" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
+    <text x="937" y="146" fill="#c2410c" font-size="12" font-weight="bold" text-anchor="end">角B (tx=0,ty=1) · p[1]</text>
+    <text x="937" y="163" fill="#64748b" font-size="11" text-anchor="end">夹角 θ_B ≈ 17.3°</text>
+
+    <circle cx="1085" cy="290" r="4" fill="#94a3b8"/>
+    <text x="1097" y="294" fill="#64748b" font-size="12">角C p[2] (远端)</text>
+    <circle cx="1085" cy="155" r="4" fill="#94a3b8"/>
+    <text x="1097" y="159" fill="#64748b" font-size="12">角D p[3] (远端)</text>
+
+    <circle cx="690" cy="445" r="7.5" fill="#0284c7" stroke="#ffffff" stroke-width="2"/>
+    <text x="690" y="472" fill="#0369a1" font-size="13" font-weight="bold" text-anchor="middle">Player O</text>
+
+    <line x1="690" y1="445" x2="945" y2="158" stroke="#ea580c" stroke-width="1.8" stroke-dasharray="6,4" marker-end="url(#arrowCorner)"/>
+
+    <line x1="690" y1="445" x2="945" y2="292" stroke="#dc2626" stroke-width="3.2" marker-end="url(#arrowViewB)"/>
+    <rect x="752" y="386" width="190" height="22" rx="4" fill="#ffffff" opacity="0.94" stroke="#fecaca" stroke-width="1"/>
+    <text x="847" y="402" fill="#b91c1c" font-size="12" font-weight="bold" text-anchor="middle">当前视线正好擦过角A</text>
+
+    <path d="M 793.1 383.5 A 120 120 0 0 0 770.1 355.7" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+
+    <rect x="629" y="195" width="230" height="28" rx="5" fill="#ffffff" stroke="#f59e0b" stroke-width="1.2"/>
+    <text x="639" y="214" fill="#b45309" font-size="12" font-weight="bold">θ_B ≈ 17.3° (0.30 rad) &gt; 2.86°</text>
+    <line x1="859" y1="209" x2="778" y2="364" stroke="#f59e0b" stroke-width="1.2" stroke-dasharray="3,3"/>
+
+    <rect x="629" y="232" width="230" height="28" rx="5" fill="#ffffff" stroke="#dc2626" stroke-width="1.2"/>
+    <text x="639" y="251" fill="#b91c1c" font-size="12" font-weight="bold">θ_A ≈ 0° (0.00 rad) &lt; 2.86°</text>
+    <line x1="859" y1="246" x2="791" y2="380" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="3,3"/>
+
+    <rect x="633" y="510" width="519" height="62" rx="7" fill="#fef2f2" stroke="#ef4444" stroke-width="1.5"/>
+    <text x="649" y="535" fill="#991b1b" font-size="13" font-weight="bold">
+      acos(p[0].second) ≈ 0.00 rad &lt; fBound (0.05)
+    </text>
+    <text x="649" y="557" fill="#b91c1c" font-size="13">
+      触发 bBoundary = true → nShade = 'I'（该像素列涂黑形成墙角黑边）
+    </text>
+  </g>
+
+  <!-- 底部面板 -->
+  <g>
+    <rect x="30" y="610" width="1140" height="195" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="52" y="640" fill="#1e293b" font-size="15" font-weight="bold">
+      补充说明：一个方块在屏幕上占多列，只有擦过边缘的少数列会触发黑边
+    </text>
+
+    <g>
+      <text x="55" y="668" fill="#475569" font-size="12" font-weight="bold">俯视图：多列光线同时扫过同一个墙块</text>
+      <rect x="230" y="675" width="75" height="55" fill="url(#wallBg)" stroke="#334155" stroke-width="2"/>
+      <circle cx="230" cy="730" r="4.5" fill="#dc2626"/>
+      <circle cx="305" cy="730" r="4.5" fill="#dc2626"/>
+      <circle cx="230" cy="675" r="3.5" fill="#64748b"/>
+      <circle cx="305" cy="675" r="3.5" fill="#64748b"/>
+
+      <circle cx="267.5" cy="772" r="5.5" fill="#0284c7"/>
+      <text x="267.5" y="790" fill="#0369a1" font-size="11" text-anchor="middle">Player</text>
+
+      <line x1="267.5" y1="772" x2="230" y2="730" stroke="#dc2626" stroke-width="2"/>
+      <line x1="267.5" y1="772" x2="247" y2="730" stroke="#16a34a" stroke-width="1.6"/>
+      <line x1="267.5" y1="772" x2="267.5" y2="730" stroke="#16a34a" stroke-width="1.6"/>
+      <line x1="267.5" y1="772" x2="288" y2="730" stroke="#16a34a" stroke-width="1.6"/>
+      <line x1="267.5" y1="772" x2="305" y2="730" stroke="#dc2626" stroke-width="2"/>
+    </g>
+
+    <g>
+      <text x="465" y="668" fill="#475569" font-size="12" font-weight="bold">对应屏幕像素列渲染结果：</text>
+
+      <rect x="465" y="682" width="52" height="68" fill="#1e293b" stroke="#dc2626" stroke-width="2"/>
+      <text x="491" y="722" fill="#f87171" font-size="20" font-weight="bold" text-anchor="middle">'I'</text>
+      <text x="491" y="768" fill="#b91c1c" font-size="11" text-anchor="middle">黑边(左角)</text>
+
+      <rect x="517" y="682" width="200" height="68" fill="#94a3b8" stroke="#16a34a" stroke-width="2"/>
+      <text x="617" y="715" fill="#ffffff" font-size="14" font-weight="bold" text-anchor="middle">正常墙面着色</text>
+      <text x="617" y="735" fill="#f8fafc" font-size="12" text-anchor="middle">bBoundary = false</text>
+      <text x="617" y="768" fill="#15803d" font-size="11" text-anchor="middle">中间光线夹角都 &gt; 2.86°</text>
+
+      <rect x="717" y="682" width="52" height="68" fill="#1e293b" stroke="#dc2626" stroke-width="2"/>
+      <text x="743" y="722" fill="#f87171" font-size="20" font-weight="bold" text-anchor="middle">'I'</text>
+      <text x="743" y="768" fill="#b91c1c" font-size="11" text-anchor="middle">黑边(右角)</text>
+    </g>
+
+    <g>
+      <rect x="805" y="656" width="345" height="126" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+      <text x="820" y="680" fill="#0f172a" font-size="12" font-weight="bold">关键逻辑总结：</text>
+      <text x="820" y="703" fill="#334155" font-size="12">1. tx, ty ∈ {0,1} 遍历当前墙块 4 个顶点</text>
+      <text x="820" y="725" fill="#334155" font-size="12">2. 按距离 d 排序，p[0]、p[1] 是朝向玩家的近端两角</text>
+      <text x="820" y="747" fill="#334155" font-size="12">3. 背面 p[2]、p[3] 被墙体挡住，无需检查夹角</text>
+      <text x="820" y="769" fill="#334155" font-size="12">4. 阈值 fBound = 0.05 rad ≈ 2.86°（用于判定擦角）</text>
+    </g>
+  </g>
+</svg>

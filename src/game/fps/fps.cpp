@@ -9,6 +9,7 @@
 #include <algorithm>
 #include "cordinateSpaceTransform.hpp"
 #include "render.hpp"
+#include <execution>
 
 namespace
 {
@@ -135,6 +136,7 @@ void FpsMainLoop()
             float world_eyeRayAngle = 0.0f;
             float map_distanceEyeRay = 0.0f; // reset distance before calculate each eye ray
             bool isEyeRayHitWall = false;
+            bool isEyeRayHitWallDividingLine = false;   // 射线是否射中墙壁方块分隔线
 
             while(!isEyeRayHitWall && map_distanceEyeRay < configFps::WORLD_EYE_RAY_DEPTH_MAX)
             {
@@ -146,10 +148,9 @@ void FpsMainLoop()
                 Vector2 world_eyeRayNorm{cosf(world_eyeRayAngle), sinf(world_eyeRayAngle)};
 
                 // 到map上进行射线碰撞检测
-                Vector2 map_hitPoint;
                 // map_hitPoint.x = (world_playerPos.x / configFps::MAP_TILESIZE + map_distanceEyeRay * world_eyeRayNorm.x); // 单位向量表示方向无量纲
                 // map_hitPoint.y = (world_playerPos.y / configFps::MAP_TILESIZE + map_distanceEyeRay * world_eyeRayNorm.y); 
-                map_hitPoint = Vector2Add(
+                Vector2 map_hitPoint = Vector2Add(
                     World2Map(world_playerPos, configFps::MAP_TILESIZE),
                     Vector2Scale(world_eyeRayNorm, map_distanceEyeRay));
 
@@ -163,15 +164,38 @@ void FpsMainLoop()
                 else
                 {
                     // 在map内部，查询tile状态
-                    int map_tileX = std::floor(map_hitPoint.x);  // 约定了map上tile坐标为左下角点坐标
-                    int map_tileY = std::floor(map_hitPoint.y);
-                    int map_tileIndex = map_tileX + map_tileY * configFps::MAP_WIDTH_BLOCK_COUNT;
-                    // int map_tileIndex = Map::GetInstance().GetTileIndex()
-
-                    auto isTileBlock = Map::GetInstance().GetTileStatus(map_tileIndex); // query the tile on map
+                    // int map_tileX = std::floor(map_hitPoint.x);  // 约定了map上tile坐标为左下角点坐标
+                    // int map_tileY = std::floor(map_hitPoint.y);
+                    // int map_tileIndex = map_tileX + map_tileY * configFps::MAP_WIDTH_BLOCK_COUNT;
+                    int map_tileIndex = Map::GetInstance().GetTileIndex(map_hitPoint).value();
+                    auto isTileBlock = Map::GetInstance().GetTileStatus(map_tileIndex);
                     if(isTileBlock.value())
                     {
+                        // 碰撞到map内某个墙壁
                         isEyeRayHitWall = true;
+                        // 判断该射线是否正中墙壁分隔线
+                        std::vector<std::pair<float,float>> world_tileVertexPlayerVec;    
+                        world_tileVertexPlayerVec.reserve(4);
+                        auto tileXY = Map::GetInstance().GetTileIndexXY(map_hitPoint).value();
+                        for(int map_vertexX = tileXY.first; map_vertexX <= tileXY.first + 1; ++map_vertexX)
+                        {
+                            for(int map_vertexY = tileXY.second; map_vertexY <= tileXY.second + 1; ++map_vertexY)
+                            {
+                                Vector2 world_tileVertex{map_vertexX * configFps::MAP_TILESIZE, map_vertexY * configFps::MAP_TILESIZE};
+                                Vector2 world_vertexPlayerVec = Vector2Subtract(world_tileVertex, world_playerPos);
+                                float world_distanceTileVertexPlayer = Vector2Length(world_vertexPlayerVec);
+                                float world_tileVertexPlayerEyeRayAngle = Vector2DotProduct(Vector2Normalize(world_vertexPlayerVec),world_eyeRayNorm);
+                                world_tileVertexPlayerVec.push_back({world_distanceTileVertexPlayer, world_tileVertexPlayerEyeRayAngle});
+                            }
+                        }
+                        std::sort(std::execution::par, world_tileVertexPlayerVec.begin(), world_tileVertexPlayerVec.end(), [](std::pair<float,float> val1, std::pair<float,float> val2){
+                            return val1.first < val2.first;
+                        });
+                        // tile上距离player最近的两个点
+                        if(1.0f - world_tileVertexPlayerVec.at(0).second < configFps::WALL_BORDER_ANGLE_THRESHOLD)
+                            isEyeRayHitWallDividingLine = true;
+                        if(1.0f - world_tileVertexPlayerVec.at(1).second < configFps::WALL_BORDER_ANGLE_THRESHOLD)
+                            isEyeRayHitWallDividingLine = true;
                     }
                 }
             }
@@ -253,7 +277,10 @@ void FpsMainLoop()
                 {
                     // wall
                     // DrawPixel(screen_ceilingRayLeft.x, screenY, colorWall);
-                    DrawLine(screen_ceilingRayLeft.x, screenY, screen_floorRayRight.x, screenY, colorWall);
+                    if(isEyeRayHitWallDividingLine)
+                        DrawLine(screen_floorRayLeft.x, screenY, screen_floorRayRight.x, screenY, BLACK);//墙壁方块分隔线
+                    else
+                        DrawLine(screen_ceilingRayLeft.x, screenY, screen_floorRayRight.x, screenY, colorWall);
                 }
             }
 
